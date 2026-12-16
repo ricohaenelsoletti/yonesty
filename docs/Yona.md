@@ -30,12 +30,34 @@ Yona zeigt ausschließlich Informationen an, auf die die jeweilige Person Zugrif
 
 ## Wo steht Yona zur Verfügung?
 
-Yona ist auf zwei Wegen nutzbar:
+yonesty ist offen gebaut. Yona ist auf mehreren Wegen nutzbar:
 
 - **In der yonesty-Webanwendung:** direkt dort, wo Rollen, Prozesse, Ziele und Aktivitäten gepflegt werden.
-- **In Claude über MCP:** Über das Model Context Protocol (MCP) lässt sich Yona als Konnektor in Claude einbinden. So steht das Wissen aus yonesty auch dort zur Verfügung, wo im Alltag ohnehin mit KI gearbeitet wird.
+- **In KI-Assistenten über MCP:** Über das Model Context Protocol (MCP) lässt sich Yona in jeden KI-Assistenten einbinden, der MCP unterstützt. Erprobt sind **Claude**, **ChatGPT** und **Microsoft Copilot**. So steht das Wissen aus yonesty dort zur Verfügung, wo im Alltag ohnehin mit KI gearbeitet wird.
+- **In anderen Programmen über die API:** Über die Schnittstelle lassen sich weitere Systeme anbinden, zum Beispiel ERP-Systeme wie **SAP** oder **Microsoft Dynamics 365**.
 
-In beiden Fällen gilt: Yona sieht nur die Daten, die die Person auch in yonesty sieht. Wie die Einrichtung in Claude funktioniert, steht unter [Yona in Claude (MCP)](MCP.md).
+Die Personen in yonesty werden mit **Microsoft 365 Entra ID** synchronisiert.
+
+<figure>
+    <img src="/screenshots/yonesty-Yona-Anbindungen.svg">
+    <figcaption>yonesty mit Yona im Zentrum: KI-Assistenten über MCP, ERP-Systeme über die API, Personen-Sync mit Microsoft 365</figcaption>
+</figure>
+
+### Zugriffsrechte gelten immer
+
+Egal ob in der Webanwendung, über MCP oder über die API: **Es gelten immer die Zugriffsrechte der Person, die mit yonesty arbeitet.** Niemand sieht oder ändert über eine KI oder eine Schnittstelle mehr, als er in yonesty selbst darf. Das ist die Grundlage für Datensicherheitsprüfungen und für die Abstimmung mit dem Betriebsrat.
+
+Die technischen Details stehen unter [Yona in Claude (MCP)](MCP.md), der Personen-Sync unter [Microsoft Azure Synchronisation Personen](Administration.md).
+
+## Wie Wissen in yonesty kommt: gesteuerte Interviews
+
+Der beste Weg, Informationen in yonesty zu bringen, sind **gesteuerte Interviews mit Yona**. Yona kennt die Datenstruktur von yonesty und
+
+- fragt gezielt nach,
+- weist auf Lücken hin,
+- macht Widersprüche sichtbar.
+
+So entsteht Schritt für Schritt ein vollständiges und stimmiges Bild der Organisation. Gerade weil Organisationen so viele Daten haben, werden Entscheidungen auf Basis von Daten mit KI-Unterstützung wichtig und zugleich einfach.
 
 ## Anwendungsbeispiele
 

@@ -2,8 +2,8 @@
 
 **Yona in Claude – Einrichtung Version 1 (API-Token)**
 
-> Stand: November 2026 · yonesty powered by soletti
-> Version 1: Anmeldung per API-Token im Request-Header, Yona arbeitet lesend.
+> Stand: Dezember 2026 · yonesty powered by soletti
+> Version 1: Anmeldung per API-Token im Request-Header. Yona arbeitet vor allem lesend, ausgewählte Aktivitäten auch schreibend.
 > Version 2 (geplant): Benutzeranmeldung mit Authentifizierung und MFA.
 
 ---
@@ -22,9 +22,39 @@ Das bringt dir:
 - **Deine Rechte gelten auch hier:** Yona sieht in Claude nur die Daten, die du auch als Nutzerin oder Nutzer in yonesty siehst.
 - **Transparent und steuerbar:** Der Zugriff läuft über einen persönlichen Token mit Ablaufdatum. In Claude legst du fest, welche Werkzeuge der Konnektor nutzen darf.
 
-**Yona wächst Schritt für Schritt mit:** Zum Start arbeitet Yona lesend. Nach und nach wird Yona zu mehr aktiver Mitarbeit befähigt, zum Beispiel Fortschritte aktualisieren oder Feedbacks hinterlegen.
+**Yona wächst Schritt für Schritt mit:** Yona arbeitet vor allem lesend. Ausgewählte Aktivitäten stehen bereits schreibend zur Verfügung, und nach und nach wird Yona zu mehr aktiver Mitarbeit befähigt.
 
 Yona trifft keine Entscheidungen, sondern hilft Menschen, bessere Entscheidungen zu treffen. **Your next step with honesty.**
+
+---
+
+## MCP und API im Zusammenspiel
+
+<figure>
+    <img src="/screenshots/yonesty-Yona-Anbindungen.svg">
+    <figcaption>yonesty mit Yona im Zentrum: KI-Assistenten über MCP, ERP-Systeme über die API, Personen-Sync mit Microsoft 365</figcaption>
+</figure>
+
+yonesty bietet zwei Schnittstellen: den **MCP-Server** für KI-Assistenten und eine **API** für Programme.
+
+**MCP für KI-Assistenten.** Der MCP-Server funktioniert mit jedem KI-Assistenten, der MCP unterstützt. Erprobt sind **Claude**, **ChatGPT** und **Microsoft Copilot**. Diese Anleitung beschreibt die Einrichtung in Claude. Der MCP kennt die Datenstruktur von yonesty, also Ziele, Prozesse, Rollen, Verantwortlichkeiten und ihre Zusammenhänge. Deshalb ist er besonders stark bei der **Auskunft**: Fragen beantworten, Zusammenhänge erklären, Reportings und Auswertungen erstellen, schnell und selbstständig, ohne eigenes BI-Werkzeug.
+
+**API für Programme.** Für klare Schreibbefehle wie Anlegen oder Ändern ist die API der passende Weg. Sie arbeitet direkt und ressourcenschonend. Die Logik, *was* geschrieben werden soll, kann aus dem Dialog mit Yona kommen, geschrieben wird dann über die API.
+
+**Anbindung an ERP-Systeme.** Die Anbindung an ERP-Systeme wie **SAP** oder **Microsoft Dynamics 365** ist technisch vorbereitet. Sie wird je Organisation individuell eingerichtet, am besten über einen kleinen Konnektor.
+
+> **Beispiel:** Umsatzmeldungen aus dem ERP fließen automatisch als Fortschritt in das Ziele-Management. So sieht man in yonesty jederzeit, wo ein Umsatzziel steht, ohne Zahlen von Hand zu übertragen.
+
+| | MCP | API |
+|---|---|---|
+| Stärke | Auskunft mit Verständnis der Zusammenhänge | Klare Befehle wie Anlegen oder Ändern |
+| Typische Nutzer | Menschen im Dialog mit einem KI-Assistenten | Programme und Konnektoren |
+| Lesen | ja | ja |
+| Schreiben | ausgewählte Aktivitäten | ja |
+
+> **Für beide Wege gilt:** Es gelten immer die Zugriffsrechte der Person, die über MCP oder API mit yonesty arbeitet.
+
+**Personen-Sync.** Unabhängig von MCP und API gleicht yonesty die Personen mit **Microsoft 365 Entra ID** ab. Die Einrichtung steht unter [Microsoft Azure Synchronisation Personen](Administration.md).
 
 ---
 
@@ -91,7 +121,7 @@ Der Token wird in der KI-Chatanwendung als HTTP-Header **`x-api-token`** angegeb
 
 ## Schritt 4: Berechtigungen für den Konnektor einrichten
 
-Nach dem Hinzufügen zeigt Claude die Werkzeuge (Tools), die der yonesty-MCP-Server bereitstellt. In Version 1 sind das **lesende Werkzeuge**, z. B. für Ziele, Aktivitäten, Rollen, Prozesse, Teams, Fähigkeiten, RACI und News.
+Nach dem Hinzufügen zeigt Claude die Werkzeuge (Tools), die der yonesty-MCP-Server bereitstellt. In Version 1 sind das vor allem **lesende Werkzeuge**, z. B. für Ziele, Aktivitäten, Rollen, Prozesse, Teams, Fähigkeiten, RACI und News, sowie ausgewählte **schreibende Werkzeuge**.
 
 In den Konnektor-Einstellungen von Claude legst du je Werkzeug fest, ob Claude es ohne Rückfrage nutzen darf, vorher fragen soll oder es gar nicht nutzen darf.
 
@@ -152,7 +182,7 @@ In Claude Team und Enterprise fügt ein **Owner** benutzerdefinierte Konnektoren
 - Absicherung mit Multi-Faktor-Authentifizierung (MFA)
 
 **Yona wird aktiver:**
-- Schrittweise mehr Mitarbeit über reines Lesen hinaus, z. B. Fortschritte aktualisieren oder Feedbacks hinterlegen
+- Schrittweise mehr schreibende Mitarbeit über die bereits verfügbaren Aktivitäten hinaus
 
 ---
 
