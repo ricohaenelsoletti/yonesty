@@ -113,6 +113,19 @@ Ein Administrator fragt:
 
 Yona analysiert die verfügbaren Organisationsdaten und beantwortet die Frage aus administrativer Sicht.
 
+## Was Yona kann: Beispiel GLUE 2030
+
+Wie weit Yona trägt, zeigt das Demo-Unternehmen [Hammer und Nagel GmbH](demo-hammer-und-nagel-gmbh.md). Dort wurde mit Yona das komplette Zielemanagement zur Strategie **GLUE 2030** in yonesty abgebildet. Yona hat in jedem Schritt mitgearbeitet:
+
+1. **Strategie:** Vision, sechs Durchbruchsziele, sechs strategische Initiativen und 24 Handlungsfelder, strukturiert in yonesty erfasst.
+2. **Dashboard:** strategische Initiativen und Handlungsfelder, darunter je Handlungsfeld die Definitions of Done, mit Jahresfilter. Plan und Ist kommen live aus yonesty.
+3. **Umsetzungslogik:** Je Handlungsfeld gibt es Definitions of Done. Um sie zu erreichen und zu verfolgen, gibt es auf der nächsten Ebene Objectives mit Key Results, darunter die Zwei-Wochen-Aufgaben mit Ergebnis, Risiken, Entscheidungen und Ampel.
+4. **Kommunikation:** zwei Folien für die Betriebsversammlung und eine Roadmap „Neue Märkte 2030“, direkt aus den Daten in yonesty.
+
+**Der nächste Schritt:** In den Handlungsfeldern werden die Zwei-Wochen-Aufgaben als Aktivitäten zu den Key Results hinterlegt. So wird der Fortschritt bis auf die Aufgabenebene messbar und zahlt sichtbar auf die großen strategischen Initiativen ein.
+
+Das Ergebnis: eine Strategie, die nicht in PowerPoint und Excel verstreut ist, sondern als lebendiges Modell in yonesty steht, von der Vision bis zur Aufgabe.
+
 ## Das Selbstverständnis von Yona
 
 Yona trifft keine Entscheidungen.
