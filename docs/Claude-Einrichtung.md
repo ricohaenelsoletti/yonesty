@@ -1,3 +1,7 @@
+---
+description: "Schritt für Schritt: Yona als Konnektor in Claude einrichten, mit persönlichem API-Token und den Zugriffsrechten aus yonesty."
+---
+
 # Yona in Claude einrichten
 
 **Einrichtung Version 1 (API-Token)**

@@ -1,3 +1,7 @@
+---
+description: "Yona ist der KI-Assistent in yonesty: kontextbezogen, rollenabhängig und immer innerhalb der Zugriffsrechte. Auch als Yona Agent in Claude, ChatGPT und Copilot."
+---
+
 # Wer ist Yona?
 
 <figure>

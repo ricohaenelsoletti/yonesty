@@ -1,3 +1,7 @@
+---
+description: "Wie Yona technisch arbeitet: lesen und verstehen über den MCP-Server, schreiben über die API, Anbindung an SAP, Dynamics 365 und Microsoft 365."
+---
+
 # Yona, MCP und API
 
 **Wie Yona technisch arbeitet und wie andere Systeme angebunden werden**

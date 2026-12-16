@@ -1,7 +1,10 @@
 site_name: yonesty Dokumentation
+site_url: https://docs.yonesty.cloud/
+site_description: yonesty – das Navigationssystem für Organisationen. Ziele, Prozesse, Rollen und Verantwortlichkeiten transparent steuern, mit Yona als KI-Assistent.
 
 theme:
   name: material
+  custom_dir: overrides
   logo: assets/logo.png
   favicon: assets/favicon.ico
 
