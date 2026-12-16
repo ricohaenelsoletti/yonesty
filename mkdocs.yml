@@ -61,7 +61,8 @@ nav:
       - News: News.md
       - Berechtigungen: Berechtigungen.md
       - Microsoft Azure Synchronisation Personen: Administration.md
-      - Yona in Claude (MCP): MCP.md
+      - Yona, MCP und API: MCP.md
+      - Yona in Claude einrichten: Claude-Einrichtung.md
       - AGB und Mietbedingungen: AGB.md
 
 copyright: >

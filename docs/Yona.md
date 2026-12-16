@@ -47,7 +47,7 @@ Die Personen in yonesty werden mit **Microsoft 365 Entra ID** synchronisiert.
 
 Egal ob in der Webanwendung, über MCP oder über die API: **Es gelten immer die Zugriffsrechte der Person, die mit yonesty arbeitet.** Niemand sieht oder ändert über eine KI oder eine Schnittstelle mehr, als er in yonesty selbst darf. Das ist die Grundlage für Datensicherheitsprüfungen und für die Abstimmung mit dem Betriebsrat.
 
-Die technischen Details stehen unter [Yona in Claude (MCP)](MCP.md), der Personen-Sync unter [Microsoft Azure Synchronisation Personen](Administration.md).
+Die technischen Details stehen unter [Yona, MCP und API](MCP.md), die Einrichtung in Claude unter [Yona in Claude einrichten](Claude-Einrichtung.md), der Personen-Sync unter [Microsoft Azure Synchronisation Personen](Administration.md).
 
 ## Wie Wissen in yonesty kommt: gesteuerte Interviews
 
