@@ -122,6 +122,21 @@ Wie weit Yona trägt, zeigt das Demo-Unternehmen [Hammer und Nagel GmbH](demo-ha
 3. **Umsetzungslogik:** Je Handlungsfeld gibt es Definitions of Done. Um sie zu erreichen und zu verfolgen, gibt es auf der nächsten Ebene Objectives mit Key Results, darunter die Zwei-Wochen-Aufgaben mit Ergebnis, Risiken, Entscheidungen und Ampel.
 4. **Kommunikation:** zwei Folien für die Betriebsversammlung und eine Roadmap „Neue Märkte 2030“, direkt aus den Daten in yonesty.
 
+<figure>
+    <img src="/screenshots/yonesty-Yona-GLUE2030-Betriebsversammlung-1.png">
+    <figcaption>Betriebsversammlung, Folie 1: Herausforderungen, Vision 2030 und die sechs Durchbruchsziele</figcaption>
+</figure>
+
+<figure>
+    <img src="/screenshots/yonesty-Yona-GLUE2030-Betriebsversammlung-2.png">
+    <figcaption>Betriebsversammlung, Folie 2: die sechs strategischen Initiativen mit Fortschritt der Key Results, live aus yonesty</figcaption>
+</figure>
+
+<figure>
+    <img src="/screenshots/yonesty-Yona-GLUE2030-Roadmap-Neue-Maerkte.png">
+    <figcaption>Roadmap „Neue Märkte 2030“: Etappen und Definitions of Done je Handlungsfeld, Quelle yonesty</figcaption>
+</figure>
+
 **Der nächste Schritt:** In den Handlungsfeldern werden die Zwei-Wochen-Aufgaben als Aktivitäten zu den Key Results hinterlegt. So wird der Fortschritt bis auf die Aufgabenebene messbar und zahlt sichtbar auf die großen strategischen Initiativen ein.
 
 Das Ergebnis: eine Strategie, die nicht in PowerPoint und Excel verstreut ist, sondern als lebendiges Modell in yonesty steht, von der Vision bis zur Aufgabe.
