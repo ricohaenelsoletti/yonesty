@@ -8,6 +8,8 @@ description: "Yona ist der KI-Assistent in yonesty: kontextbezogen, rollenabhän
     <img src="/assets/Yona-Icon.png" width="50px" margin="left">
 </figure>
 
+**Yona ist deine KI-Kollegin in yonesty.** Du fragst per Stimme oder im Chat, Yona gibt Auskunft und hilft dir, die Daten deiner Organisation zu verstehen. Willst du Daten pflegen, stellt dir Yona Leitfragen und führt dich durch. Wie ein Navigationssystem, nur dass du nicht alles selbst eintippen musst.
+
 Yona ist die intelligente Orientierungshilfe in yonesty. Immer kontextbezogen, immer rollenabhängig und immer innerhalb der verfügbaren Zugriffsrechte.
 
 Yona unterstützt Menschen in allen Rollen dabei, sich in ihrer Organisation besser zurechtzufinden, Zusammenhänge zu verstehen und fundierte Entscheidungen zu treffen.
