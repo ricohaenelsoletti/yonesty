@@ -32,27 +32,43 @@ Yona trifft keine Entscheidungen, sondern hilft Menschen, bessere Entscheidungen
 
 <figure>
     <img src="/screenshots/yonesty-Yona-Anbindungen.svg">
-    <figcaption>yonesty mit Yona im Zentrum: KI-Assistenten über MCP, ERP-Systeme über die API, Personen-Sync mit Microsoft 365</figcaption>
+    <figcaption>Yona ist Teil von yonesty: lesen und verstehen über den MCP-Server, schreiben über die API. In KI-Umgebungen läuft Yona als Yona Agent.</figcaption>
 </figure>
 
-yonesty bietet zwei Schnittstellen: den **MCP-Server** für KI-Assistenten und eine **API** für Programme.
+### Wo Yona arbeitet
 
-**MCP für KI-Assistenten.** Der MCP-Server funktioniert mit jedem KI-Assistenten, der MCP unterstützt. Erprobt sind **Claude**, **ChatGPT** und **Microsoft Copilot**. Diese Anleitung beschreibt die Einrichtung in Claude. Der MCP kennt die Datenstruktur von yonesty, also Ziele, Prozesse, Rollen, Verantwortlichkeiten und ihre Zusammenhänge. Deshalb ist er besonders stark bei der **Auskunft**: Fragen beantworten, Zusammenhänge erklären, Reportings und Auswertungen erstellen, schnell und selbstständig, ohne eigenes BI-Werkzeug.
+**Yona ist Teil von yonesty.** Technisch ist Yona ein KI-Assistent (Bot), der über den yonesty-MCP-Server auf die Organisationsdaten zugreift. Yona steht direkt in der yonesty-Webanwendung zur Verfügung.
 
-**API für Programme.** Für klare Schreibbefehle wie Anlegen oder Ändern ist die API der passende Weg. Sie arbeitet direkt und ressourcenschonend. Die Logik, *was* geschrieben werden soll, kann aus dem Dialog mit Yona kommen, geschrieben wird dann über die API.
+**Yona als Agent in KI-Umgebungen.** Über den MCP-Server läuft Yona auch in jedem KI-Assistenten, der MCP unterstützt, als **Yona Agent**. Erprobt sind **Claude**, **ChatGPT** und **Microsoft Copilot**. Diese Anleitung beschreibt die Einrichtung in Claude.
 
-**Anbindung an ERP-Systeme.** Die Anbindung an ERP-Systeme wie **SAP** oder **Microsoft Dynamics 365** ist technisch vorbereitet. Sie wird je Organisation individuell eingerichtet, am besten über einen kleinen Konnektor.
+### Lesen und verstehen: über den MCP-Server
+
+Wer etwas über die eigene Organisation wissen oder verstehen will, führt am besten **eine Unterhaltung mit Yona**. Yona nutzt dafür den MCP-Server. Er kennt die Datenstruktur von yonesty, also Ziele, Prozesse, Rollen, Personen, Aktivitäten und ihre Beziehungen untereinander. Yona kann deshalb:
+
+- Fragen im organisatorischen Zusammenhang beantworten,
+- Zusammenhänge über mehrere Bereiche hinweg erklären,
+- Reportings und Auswertungen erstellen, ohne eigenes BI-Werkzeug,
+- in gesteuerten Interviews nachfragen und auf Lücken und Widersprüche hinweisen.
+
+### Schreiben: über die API
+
+Yona kann auch schreiben. Dafür nutzt sie technisch die **API**, denn Schreibvorgänge sind klare, eindeutige Anweisungen wie Anlegen oder Ändern. Das Verständnis, *was* geschrieben werden soll, kommt aus dem Dialog mit Yona. Die Ausführung läuft dann direkt und ressourcenschonend über die API.
+
+### Andere Programme anbinden: über die API
+
+Die API steht auch anderen Programmen offen. Die Anbindung an ERP-Systeme wie **SAP** oder **Microsoft Dynamics 365** ist technisch vorbereitet. Sie wird je Organisation individuell eingerichtet, am besten über einen kleinen Konnektor.
 
 > **Beispiel:** Umsatzmeldungen aus dem ERP fließen automatisch als Fortschritt in das Ziele-Management. So sieht man in yonesty jederzeit, wo ein Umsatzziel steht, ohne Zahlen von Hand zu übertragen.
 
-| | MCP | API |
-|---|---|---|
-| Stärke | Auskunft mit Verständnis der Zusammenhänge | Klare Befehle wie Anlegen oder Ändern |
-| Typische Nutzer | Menschen im Dialog mit einem KI-Assistenten | Programme und Konnektoren |
-| Lesen | ja | ja |
-| Schreiben | ausgewählte Aktivitäten | ja |
+### Überblick
 
-> **Für beide Wege gilt:** Es gelten immer die Zugriffsrechte der Person, die über MCP oder API mit yonesty arbeitet.
+| | MCP-Server | API |
+|---|---|---|
+| Zweck | Lesen und verstehen | Schreiben |
+| Arbeitsweise | Dialog, kennt Datenstruktur und Zusammenhänge | Klare Befehle wie Anlegen oder Ändern |
+| Genutzt von | Yona in yonesty und als Yona Agent in KI-Umgebungen | Yona beim Schreiben, Konnektoren zu ERP und anderen Programmen |
+
+> **Für beide Wege gilt:** Es gelten immer die Zugriffsrechte der Person, die über MCP oder API mit yonesty arbeitet. Niemand sieht oder ändert über eine KI oder eine Schnittstelle mehr, als er in yonesty selbst darf.
 
 **Personen-Sync.** Unabhängig von MCP und API gleicht yonesty die Personen mit **Microsoft 365 Entra ID** ab. Die Einrichtung steht unter [Microsoft Azure Synchronisation Personen](Administration.md).
 

@@ -30,17 +30,17 @@ Yona zeigt ausschließlich Informationen an, auf die die jeweilige Person Zugrif
 
 ## Wo steht Yona zur Verfügung?
 
-yonesty ist offen gebaut. Yona ist auf mehreren Wegen nutzbar:
+Yona ist Teil von yonesty und kann zusätzlich in KI-Umgebungen genutzt werden:
 
 - **In der yonesty-Webanwendung:** direkt dort, wo Rollen, Prozesse, Ziele und Aktivitäten gepflegt werden.
-- **In KI-Assistenten über MCP:** Über das Model Context Protocol (MCP) lässt sich Yona in jeden KI-Assistenten einbinden, der MCP unterstützt. Erprobt sind **Claude**, **ChatGPT** und **Microsoft Copilot**. So steht das Wissen aus yonesty dort zur Verfügung, wo im Alltag ohnehin mit KI gearbeitet wird.
-- **In anderen Programmen über die API:** Über die Schnittstelle lassen sich weitere Systeme anbinden, zum Beispiel ERP-Systeme wie **SAP** oder **Microsoft Dynamics 365**.
+- **Als Yona Agent in KI-Umgebungen:** Über das Model Context Protocol (MCP) läuft Yona in jedem KI-Assistenten, der MCP unterstützt, als Yona Agent. Erprobt sind **Claude**, **ChatGPT** und **Microsoft Copilot**. So steht das Wissen aus yonesty dort zur Verfügung, wo im Alltag ohnehin mit KI gearbeitet wird.
+- **Andere Programme über die API:** Über die Schnittstelle lassen sich weitere Systeme anbinden, zum Beispiel ERP-Systeme wie **SAP** oder **Microsoft Dynamics 365**.
 
 Die Personen in yonesty werden mit **Microsoft 365 Entra ID** synchronisiert.
 
 <figure>
     <img src="/screenshots/yonesty-Yona-Anbindungen.svg">
-    <figcaption>yonesty mit Yona im Zentrum: KI-Assistenten über MCP, ERP-Systeme über die API, Personen-Sync mit Microsoft 365</figcaption>
+    <figcaption>Yona ist Teil von yonesty: lesen und verstehen über den MCP-Server, schreiben über die API. In KI-Umgebungen läuft Yona als Yona Agent.</figcaption>
 </figure>
 
 ### Zugriffsrechte gelten immer
