@@ -117,7 +117,7 @@ Yona analysiert die verfügbaren Organisationsdaten und beantwortet die Frage au
 
 Wie weit Yona trägt, zeigt das Demo-Unternehmen [Hammer und Nagel GmbH](demo-hammer-und-nagel-gmbh.md). Dort wurde mit Yona das komplette Zielemanagement zur Strategie **GLUE 2030** in yonesty abgebildet. Yona hat in jedem Schritt mitgearbeitet:
 
-1. **Strategie:** Vision, sechs Durchbruchsziele, sechs strategische Initiativen und 24 Handlungsfelder, strukturiert in yonesty erfasst.
+1. **Strategie:** Vision, sechs Durchbruchsziele, sechs strategische Initiativen und 24 Handlungsfelder, strukturiert in yonesty erfasst. Siehe [Strategie](Strategie.md).
 2. **Dashboard:** strategische Initiativen und Handlungsfelder, darunter je Handlungsfeld die Definitions of Done, mit Jahresfilter. Plan und Ist kommen live aus yonesty.
 3. **Umsetzungslogik:** Je Handlungsfeld gibt es Definitions of Done. Um sie zu erreichen und zu verfolgen, gibt es auf der nächsten Ebene Objectives mit Key Results, darunter die Zwei-Wochen-Aufgaben mit Ergebnis, Risiken, Entscheidungen und Ampel.
 4. **Kommunikation:** zwei Folien für die Betriebsversammlung und eine Roadmap „Neue Märkte 2030“, direkt aus den Daten in yonesty.

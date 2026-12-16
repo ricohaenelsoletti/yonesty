@@ -4,6 +4,8 @@ Ziele geben Orientierung und machen Entwicklung messbar. In yonesty können Ziel
 
 Nutze Ziele, wenn du sichtbar machen möchtest, woran gearbeitet wird, wie weit ein Thema fortgeschritten ist und welche Personen oder Teams beteiligt sind. Die Baumansicht hilft dabei, größere Zielbilder in kleinere Teilziele zu gliedern.
 
+Grundlage für den Zielebaum ist die [Strategie](Strategie.md): Aus der hinterlegten Strategie wird in der Phase Strategieentfaltung der Zielebaum abgeleitet.
+
 <figure>
     <img src="/screenshots/yonesty-Ziele.png">
     <figcaption>Die Hammer und Nagel GmbH Ziele im Überblick (Baumstruktur)</figcaption>
