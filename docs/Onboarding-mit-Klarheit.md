@@ -4,7 +4,7 @@ description: "Onboarding mit Klarheit: Yona erstellt aus yonesty ein fertiges On
 
 # Onboarding mit Klarheit
 
-**Neue Kolleginnen und Kollegen wissen vom ersten Tag an, worum es geht.** Yona erstellt aus den Daten in yonesty ein fertiges Onboarding-Dokument: Strategie, Ziele, Prozesse, Ansprechpartner, Rollen und Systeme. Auf Knopfdruck, aktuell und ehrlich.
+**Neue Kolleginnen und Kollegen wissen vom ersten Tag an, worum es geht.** Yona erstellt aus den Daten in yonesty ein fertiges Onboarding-Dokument: Strategie, Ziele, Prozesse, Ansprechpartner, Rollen und Systeme. Auf Knopfdruck und aktuell.
 
 ## Das Problem: Onboarding im Nebel
 
@@ -49,15 +49,9 @@ Für das Demo-Unternehmen [Hammer und Nagel GmbH](demo-hammer-und-nagel-gmbh.md)
     <figcaption>Swimlane nach Rollen: Wer macht was? Erzeugt aus der RACI-Matrix in yonesty</figcaption>
 </figure>
 
-## Ehrlich: Yona zeigt auch die Lücken
-
-Besonders wertvoll ist der letzte Abschnitt des Dokuments. Yona benennt offen, wo die Daten in yonesty noch unvollständig sind, zum Beispiel fehlende Teambeschreibungen, fehlende R-, C- und I-Rollen in der RACI-Matrix oder Ziele ohne Ist-Werte.
-
-So wird das Onboarding nebenbei zur Pflegeliste. Mit jedem Onboarding wird yonesty vollständiger und das nächste Onboarding noch besser. **Your next step with honesty.**
-
 <figure>
     <img src="/screenshots/yonesty-Onboarding-HN-Seite-9.png">
-    <figcaption>Systeme sowie Datenstand und offene Punkte: Yona macht sichtbar, was als Nächstes gepflegt werden kann</figcaption>
+    <figcaption>Die Systeme mit Zweck, Einsatz in den Prozessen und System-Owner</figcaption>
 </figure>
 
 ## Beispiel-Prompt
@@ -78,11 +72,9 @@ Gliedere das Dokument so:
 6. Ansprechpartner mit Rolle, Zuständigkeit und „Frag mich zu …“
 7. Was die Rollen voneinander erwarten und welche Fähigkeiten sie brauchen
 8. Die Systeme mit Zweck, Einsatz in den Prozessen und System-Owner
-9. Datenstand und offene Punkte: Wo fehlen in yonesty noch Daten?
 
 Schreibe freundlich und in Du-Form, so dass sich eine neue Person
-in den ersten Wochen gut orientieren kann. Erfinde nichts. Wenn Daten
-fehlen, benenne die Lücke im letzten Abschnitt.
+in den ersten Wochen gut orientieren kann. Erfinde nichts.
 ```
 
 ## Die Begeisterung
@@ -90,7 +82,6 @@ fehlen, benenne die Lücke im letzten Abschnitt.
 - **Schnell:** Ein vollständiges Onboarding-Dokument entsteht in Minuten statt in Tagen.
 - **Aktuell:** Es kommt direkt aus yonesty und zeigt den Stand von heute, nicht den von vor zwei Jahren.
 - **Passgenau:** für jedes Team, jede Rolle oder jede Person einzeln erzeugbar.
-- **Ehrlich:** Lücken werden sichtbar statt versteckt und verbessern yonesty mit jedem Onboarding.
 - **Orientierung von Tag eins:** Neue Kolleginnen und Kollegen wissen, wohin es geht, wie gearbeitet wird und wen sie fragen können.
 
 Was dafür in yonesty gepflegt sein sollte: [Strategie](Strategie.md), [Ziele](Ziele.md), [Prozesse](Prozesse.md), [Rollen](Rollen.md), [Personen und Teams](Personen-und-Teams.md) sowie die [RACI-Matrix](RACI-und-Matrizen.md). Je vollständiger die Daten, desto besser das Onboarding.
