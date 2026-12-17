@@ -25,7 +25,7 @@ In yonesty ist dieser Blumenstrauß der Katalog der [Aktivitätsvorlagen](Aktivi
     <figcaption>Die Aktivitätsvorlagen als Weiterbildungskatalog der Hammer und Nagel GmbH</figcaption>
 </figure>
 
-## In vier Schritten zum passenden Katalog
+## In sechs Schritten vom Katalog zur gelebten Entwicklung
 
 ### 1. Zukunftsbedarf mit Yona ermitteln
 
@@ -49,6 +49,18 @@ Im [Feedbackgespräch](Feedbacks.md) wählen Führungskraft und Mitarbeitende ge
     <img src="/screenshots/yonesty-Weiterbildungen-zugewiesen.png">
     <figcaption>Aus Aktivitätsvorlagen werden konkrete, verbindliche Aktivitäten: Weiterbildungen mit Fälligkeit, Initiator und Empfänger bei der Hammer und Nagel GmbH</figcaption>
 </figure>
+
+### 5. Selbst abschließen, mit Konfetti
+
+Bleibt die Frage: Wer pflegt, wer wann welches Training gemacht hat? Niemand soll Teilnahmebescheinigungen bei HR abgeben müssen, damit dort ein „totes System“ gepflegt wird.
+
+In yonesty schließt die Person ihre Aktivität **selbst ab**. Dann fliegt **Konfetti** über den Bildschirm, weil wieder ein richtiger und wichtiger Schritt gemacht wurde. So bleiben die Daten aktuell, ohne zusätzlichen Pflegeaufwand für HR.
+
+### 6. Wertschätzen und den nächsten Schritt finden
+
+Das offizielle Abschließen passt wunderbar ins nächste Feedbackgespräch mit der Führungskraft. Zuerst braucht das freudige Ereignis persönliche und nicht technische Wertschätzung. Danach geht es um Orientierung: **What's next?** Welche Aktivität aus dem Katalog könnte als nächstes sinnvoll sein?
+
+So schließt sich der Kreis: auswählen, lernen, abschließen, wertschätzen, den nächsten Schritt wählen.
 
 ## Die Begeisterung: kleine Schritte, großer Weg
 
