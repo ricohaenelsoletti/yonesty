@@ -27,41 +27,9 @@ Das Dokument beantwortet die Fragen, die sich jede neue Person stellt:
 
 Für das Demo-Unternehmen [Hammer und Nagel GmbH](demo-hammer-und-nagel-gmbh.md) hat Yona ein persönliches, 15-seitiges Onboarding-Dokument für **Emma Seidel** erstellt, die ab dem 1. Januar 2027 als Marketing Specialist ins Team Marketing kommt. Emma wird direkt angesprochen und erfährt, wie ihre Rolle zu Strategie, Zielen und Prozessen passt. Alle Inhalte stammen aus yonesty.
 
-[Ganzes Dokument als PDF herunterladen](downloads/Onboarding-Emma-Seidel-Marketing-Vertrieb-Hammer-und-Nagel.pdf)
-
 <figure>
-    <img src="/screenshots/yonesty-Onboarding-HN-1.png">
-    <figcaption>Persönliches Deckblatt: Willkommen im Team, Emma!</figcaption>
-</figure>
-
-<figure>
-    <img src="/screenshots/yonesty-Onboarding-HN-2.png">
-    <figcaption>Persönliche Begrüßung, Hammer und Nagel in Zahlen, Mission und Angebot</figcaption>
-</figure>
-
-<figure>
-    <img src="/screenshots/yonesty-Onboarding-HN-4.png">
-    <figcaption>Strategie GLUE 2030 mit Markt-Thesen, Durchbruchszielen und den sechs strategischen Initiativen</figcaption>
-</figure>
-
-<figure>
-    <img src="/screenshots/yonesty-Onboarding-HN-6.png">
-    <figcaption>Die Ziele des Teams mit Handlungsfeld, Status, Fälligkeit und Fortschritt der Key Results</figcaption>
-</figure>
-
-<figure>
-    <img src="/screenshots/yonesty-Onboarding-HN-7.png">
-    <figcaption>Die Prozesse als SIPOC-Tabelle und als Ablauf vom ersten Kontakt zum Auftrag</figcaption>
-</figure>
-
-<figure>
-    <img src="/screenshots/yonesty-Onboarding-HN-10.png">
-    <figcaption>Wer macht was: die Swimlane nach Rollen aus der RACI-Matrix in yonesty</figcaption>
-</figure>
-
-<figure>
-    <img src="/screenshots/yonesty-Onboarding-HN-15.png">
-    <figcaption>Die Systeme mit Zweck, Einsatz in den Prozessen und System-Owner</figcaption>
+    <a href="../downloads/Onboarding-Emma-Seidel-Marketing-Vertrieb-Hammer-und-Nagel.pdf" target="_blank"><img class="off-glb" src="/screenshots/yonesty-Onboarding-Emma-Seidel-Vorschau.png" style="max-width:320px"></a>
+    <figcaption>Klicke auf das Deckblatt, um Emmas Onboarding-Dokument als PDF zu öffnen.</figcaption>
 </figure>
 
 ## Beispiel-Prompt
