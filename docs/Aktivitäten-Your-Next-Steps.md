@@ -12,7 +12,7 @@ Eine Aktivitätsvorlage kann zum Beispiel ein „Englischkurs A1“ vom Anbieter
 
 Der Katalog ist wie ein Blumenstrauß an Möglichkeiten: Mitarbeitende und Führungskräfte können im Feedbackgespräch passende einzelne Blumen auswählen. Wenn wichtige Angebote fehlen, müssen sie zuerst als neue Aktivitätsvorlagen in den Katalog aufgenommen werden. So schafft yonesty nicht nur Transparenz über bestehende Entwicklungsmöglichkeiten, sondern macht sichtbar, wo neue Angebote entstehen sollten.
 
-Damit sind Aktivitätsvorlagen eine wichtige Grundlage für die Anpassungsfähigkeit von Organisationen. Sie ebnen Möglichkeiten und Wege, die im Feedbackgespräch geöffnet werden können. Dort wird gemeinsam entschieden, welche Entwicklung wirklich sinnvoll ist, welche Aktivität zur Person, zur Rolle und zu den Organisationszielen passt und wie der nächste Schritt konkret verfolgt wird.
+Damit sind Aktivitätsvorlagen eine wichtige Grundlage für die Anpassungsfähigkeit von Organisationen. Wie man mit Yona schnell zum passenden Katalog kommt, steht unter [Anpassungsfähig bleiben mit Weiterbildungen](Anpassungsfaehigkeit-Weiterbildungskatalog.md). Sie ebnen Möglichkeiten und Wege, die im Feedbackgespräch geöffnet werden können. Dort wird gemeinsam entschieden, welche Entwicklung wirklich sinnvoll ist, welche Aktivität zur Person, zur Rolle und zu den Organisationszielen passt und wie der nächste Schritt konkret verfolgt wird.
 
 <figure>
     <img src="/screenshots/yonesty-Aktivitaetenvorlagen.png">
