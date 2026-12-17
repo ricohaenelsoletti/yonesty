@@ -46,8 +46,8 @@ yonesty weiß, wie viele Personen in welcher Rolle arbeiten. Daraus lässt sich 
 Im [Feedbackgespräch](Feedbacks.md) wählen Führungskraft und Mitarbeitende gemeinsam die passenden Vorlagen aus. Daraus werden konkrete Aktivitäten mit Verantwortlichen, Fälligkeit und Status, verknüpft mit Rolle, Fähigkeiten und Zielen. **Your next step with honesty.**
 
 <figure>
-    <img src="/screenshots/yonesty-Aktivitaeten.png">
-    <figcaption>Aus Vorlagen werden verbindlich zugewiesene Weiterbildungen für Mitarbeitende der Hammer und Nagel GmbH</figcaption>
+    <img src="/screenshots/yonesty-Weiterbildungen-zugewiesen.png">
+    <figcaption>Aus Aktivitätsvorlagen werden konkrete, verbindliche Aktivitäten: Weiterbildungen mit Fälligkeit, Initiator und Empfänger bei der Hammer und Nagel GmbH</figcaption>
 </figure>
 
 ## Die Begeisterung: kleine Schritte, großer Weg
