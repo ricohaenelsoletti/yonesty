@@ -25,13 +25,18 @@ Das Dokument beantwortet die Fragen, die sich jede neue Person stellt:
 
 ## Beispiel: Onboarding Marketing und Vertrieb bei Hammer und Nagel
 
-Für das Demo-Unternehmen [Hammer und Nagel GmbH](demo-hammer-und-nagel-gmbh.md) hat Yona ein 15-seitiges Onboarding-Dokument für Marketing und Vertrieb erstellt. Alle Inhalte stammen aus yonesty.
+Für das Demo-Unternehmen [Hammer und Nagel GmbH](demo-hammer-und-nagel-gmbh.md) hat Yona ein persönliches, 15-seitiges Onboarding-Dokument für **Emma Seidel** erstellt, die ab dem 1. Januar 2027 als Marketing Specialist ins Team Marketing kommt. Emma wird direkt angesprochen und erfährt, wie ihre Rolle zu Strategie, Zielen und Prozessen passt. Alle Inhalte stammen aus yonesty.
 
-[Ganzes Dokument als PDF herunterladen](downloads/Onboarding-Marketing-Vertrieb-Hammer-und-Nagel.pdf)
+[Ganzes Dokument als PDF herunterladen](downloads/Onboarding-Emma-Seidel-Marketing-Vertrieb-Hammer-und-Nagel.pdf)
 
 <figure>
     <img src="/screenshots/yonesty-Onboarding-HN-1.png">
-    <figcaption>Das Deckblatt: Willkommen im Team!</figcaption>
+    <figcaption>Persönliches Deckblatt: Willkommen im Team, Emma!</figcaption>
+</figure>
+
+<figure>
+    <img src="/screenshots/yonesty-Onboarding-HN-2.png">
+    <figcaption>Persönliche Begrüßung, Hammer und Nagel in Zahlen, Mission und Angebot</figcaption>
 </figure>
 
 <figure>
@@ -61,11 +66,13 @@ Für das Demo-Unternehmen [Hammer und Nagel GmbH](demo-hammer-und-nagel-gmbh.md)
 
 ## Beispiel-Prompt
 
-Diesen Prompt kannst du an Yona geben, in yonesty oder als Yona Agent in Claude, ChatGPT oder Copilot. Ersetze die Teamnamen durch deine eigenen.
+Diesen Prompt kannst du an Yona geben, in yonesty oder als Yona Agent in Claude, ChatGPT oder Copilot. Ersetze Name, Rolle, Startdatum und Teams in eckigen Klammern durch deine eigenen.
 
 ```text
-Erstelle mir ein Onboarding-Dokument als PDF für neue Mitarbeitende im Team
-[Marketing] und [Vertrieb]. Nutze ausschließlich die Daten aus yonesty.
+Erstelle mir ein persönliches Onboarding-Dokument als PDF für [Emma Seidel],
+die ab [01.01.2027] als [Marketing Specialist] im Team [Marketing] startet.
+Das Dokument deckt die Teams [Marketing] und [Vertrieb] ab.
+Nutze ausschließlich die Daten aus yonesty.
 
 Gliedere das Dokument so:
 1. Willkommen und wer wir sind: Unternehmen, Angebot, Zielgruppen
@@ -78,7 +85,7 @@ Gliedere das Dokument so:
 7. Was die Rollen voneinander erwarten und welche Fähigkeiten sie brauchen
 8. Die Systeme mit Zweck, Einsatz in den Prozessen und System-Owner
 
-Schreibe freundlich und in Du-Form, so dass sich eine neue Person in den
+Sprich [Emma] persönlich und in Du-Form an, so dass sie sich in den
 ersten Wochen gut orientieren kann. Erfinde nichts. Lass Themen, zu denen
 keine Daten vorliegen, einfach weg, statt auf fehlende Daten hinzuweisen.
 Gestalte das PDF übersichtlich mit dem Logo des Unternehmens, Tabellen
