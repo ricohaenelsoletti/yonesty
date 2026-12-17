@@ -25,32 +25,37 @@ Das Dokument beantwortet die Fragen, die sich jede neue Person stellt:
 
 ## Beispiel: Onboarding Marketing und Vertrieb bei Hammer und Nagel
 
-Für das Demo-Unternehmen [Hammer und Nagel GmbH](demo-hammer-und-nagel-gmbh.md) hat Yona ein neunseitiges Onboarding-Dokument für Marketing und Vertrieb erstellt. Alle Inhalte stammen aus yonesty.
+Für das Demo-Unternehmen [Hammer und Nagel GmbH](demo-hammer-und-nagel-gmbh.md) hat Yona ein 15-seitiges Onboarding-Dokument für Marketing und Vertrieb erstellt. Alle Inhalte stammen aus yonesty.
 
 [Ganzes Dokument als PDF herunterladen](downloads/Onboarding-Marketing-Vertrieb-Hammer-und-Nagel.pdf)
 
 <figure>
-    <img src="/screenshots/yonesty-Onboarding-HN-Seite-1.png">
-    <figcaption>Willkommen: wer wir sind, was wir anbieten und für wen</figcaption>
+    <img src="/screenshots/yonesty-Onboarding-HN-1.png">
+    <figcaption>Das Deckblatt: Willkommen im Team!</figcaption>
 </figure>
 
 <figure>
-    <img src="/screenshots/yonesty-Onboarding-HN-Seite-3.png">
-    <figcaption>Die Ziele beider Teams mit Bezug zur Strategie GLUE 2030 und die Prozesse im SIPOC-Format</figcaption>
+    <img src="/screenshots/yonesty-Onboarding-HN-4.png">
+    <figcaption>Strategie GLUE 2030 mit Markt-Thesen, Durchbruchszielen und den sechs strategischen Initiativen</figcaption>
 </figure>
 
 <figure>
-    <img src="/screenshots/yonesty-Onboarding-HN-Seite-6.png">
-    <figcaption>Ablaufdiagramm vom Markt zum Auftrag, erzeugt aus den SIPOC-Daten in yonesty</figcaption>
+    <img src="/screenshots/yonesty-Onboarding-HN-6.png">
+    <figcaption>Die Ziele des Teams mit Handlungsfeld, Status, Fälligkeit und Fortschritt der Key Results</figcaption>
 </figure>
 
 <figure>
-    <img src="/screenshots/yonesty-Onboarding-HN-Seite-7.png">
-    <figcaption>Swimlane nach Rollen: Wer macht was? Erzeugt aus der RACI-Matrix in yonesty</figcaption>
+    <img src="/screenshots/yonesty-Onboarding-HN-7.png">
+    <figcaption>Die Prozesse als SIPOC-Tabelle und als Ablauf vom ersten Kontakt zum Auftrag</figcaption>
 </figure>
 
 <figure>
-    <img src="/screenshots/yonesty-Onboarding-HN-Seite-9.png">
+    <img src="/screenshots/yonesty-Onboarding-HN-10.png">
+    <figcaption>Wer macht was: die Swimlane nach Rollen aus der RACI-Matrix in yonesty</figcaption>
+</figure>
+
+<figure>
+    <img src="/screenshots/yonesty-Onboarding-HN-15.png">
     <figcaption>Die Systeme mit Zweck, Einsatz in den Prozessen und System-Owner</figcaption>
 </figure>
 
@@ -59,7 +64,7 @@ Für das Demo-Unternehmen [Hammer und Nagel GmbH](demo-hammer-und-nagel-gmbh.md)
 Diesen Prompt kannst du an Yona geben, in yonesty oder als Yona Agent in Claude, ChatGPT oder Copilot. Ersetze die Teamnamen durch deine eigenen.
 
 ```text
-Erstelle mir ein Onboarding-Dokument für neue Mitarbeitende im Team
+Erstelle mir ein Onboarding-Dokument als PDF für neue Mitarbeitende im Team
 [Marketing] und [Vertrieb]. Nutze ausschließlich die Daten aus yonesty.
 
 Gliedere das Dokument so:
@@ -73,8 +78,11 @@ Gliedere das Dokument so:
 7. Was die Rollen voneinander erwarten und welche Fähigkeiten sie brauchen
 8. Die Systeme mit Zweck, Einsatz in den Prozessen und System-Owner
 
-Schreibe freundlich und in Du-Form, so dass sich eine neue Person
-in den ersten Wochen gut orientieren kann. Erfinde nichts.
+Schreibe freundlich und in Du-Form, so dass sich eine neue Person in den
+ersten Wochen gut orientieren kann. Erfinde nichts. Lass Themen, zu denen
+keine Daten vorliegen, einfach weg, statt auf fehlende Daten hinzuweisen.
+Gestalte das PDF übersichtlich mit dem Logo des Unternehmens, Tabellen
+und Diagrammen.
 ```
 
 ## Die Begeisterung
