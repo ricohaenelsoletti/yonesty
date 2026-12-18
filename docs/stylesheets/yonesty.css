@@ -21,9 +21,9 @@
    ----------------------------------------------------------- */
 
 /* Grundschriftgröße der gesamten Dokumentation
-   GitHub-Wiki-ähnlich sehr kompakt */
+   0.8rem entspricht in Material rund 16 px, der übliche Wert für Dokus */
 .md-typeset {
-  font-size: 0.60rem;
+  font-size: 0.80rem;
   color: #333333;
 }
 
@@ -49,7 +49,7 @@
   color: #24292f;
 
   /* Schriftgröße */
-  font-size: 1.45rem;
+  font-size: 1.60rem;
 
   /* Schriftstärke */
   font-weight: 500;
@@ -78,7 +78,7 @@
   color: #24292f;
 
   /* Schriftgröße */
-  font-size: 1.00rem;
+  font-size: 1.20rem;
 
   /* Schriftstärke */
   font-weight: 400;
@@ -105,7 +105,7 @@
 
   color: #24292f;
 
-  font-size: 0.90rem;
+  font-size: 0.95rem;
 
   font-weight: 400;
 
@@ -162,12 +162,12 @@
 
 /* Schriftgröße der Navigation */
 .md-nav {
-  font-size: 0.60rem;
+  font-size: 0.70rem;
 }
 
 /* Linke Sidebar */
 .md-sidebar {
-  font-size: 0.60rem;
+  font-size: 0.70rem;
 }
 
 /* Aktiver Menüpunkt */
@@ -182,7 +182,7 @@
    ----------------------------------------------------------- */
 
 .md-typeset table {
-  font-size: 0.80rem;
+  font-size: 0.75rem;
 }
 
 
@@ -191,7 +191,7 @@
    ----------------------------------------------------------- */
 
 .md-search__input {
-  font-size: 0.60rem;
+  font-size: 0.75rem;
 }
 
 
@@ -224,7 +224,7 @@
     text-align: left;
     color: #57606a;
     font-style: italic;
-    font-size: 0.55rem;
+    font-size: 0.70rem;
     margin-top: 0.25rem;
     margin-left: 0;
 }
