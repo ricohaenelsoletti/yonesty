@@ -29,7 +29,7 @@ Auch wenn das Projekt längst vorbei ist. yonesty ist das digitale Navigationssy
 
 [Partner-Gespräch anfragen](https://webforms.pipedrive.com/f/72xwRaWCia7uJ5VyrppImmJ08k0GkKNYUNahdGR2oKudbrHHwre46SoVJhAqdAD3aj){ .md-button .md-button--primary }
 
-## Gute Gründe, warum yonesty dein Geschäft stärkt
+## Zehn Gründe, warum yonesty dein Geschäft stärkt
 
 ### Intensivere Kundenbeziehungen
 
@@ -48,6 +48,7 @@ Auch wenn das Projekt längst vorbei ist. yonesty ist das digitale Navigationssy
 - **Du startest klein und wächst mit.** Du administrierst das System deines Kunden selbst und aktivierst Features nach Bedarf. Der Kunde beginnt mit einem übersichtlichen [Startpfad](Getting-Started-Typische-Startpfade.md), und du bestimmst das Tempo. Mit CONFIDENTIAL schützt du sensible Inhalte, gerade bei Organisationen unter Druck.
 - **Du bist der Ansprechpartner, wir stehen hinter dir.** Du bist Second Level und bleibst die Person, an die sich dein Kunde wendet. Das yonesty-Team unterstützt dich im Third Level bei technischen Fragen und im seltenen Fall von Problemen.
 - **Du probierst risikolos aus.** Du bekommst ein eigenes Demo-System zum Experimentieren, bevor du es einem Kunden zeigst. Als Partner prägst du die Weiterentwicklung mit.
+- **Die Abrechnung bleibt in deiner Hand.** Du rechnest die yonesty Pakete selbst mit deinem Kunden ab und kannst dabei eine eigene Marge erzielen. Die Kundenbeziehung bleibt deine. Die Konditionen besprechen wir im Partner-Gespräch.
 
 ## Transparente News
 
