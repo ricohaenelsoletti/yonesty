@@ -17,7 +17,7 @@ Jedes Paket enthält fünf Bausteine:
 1. **Methoden und Standards:** die soletti-Methodik in yonesty, zum Beispiel Interviewleitfäden, der Ziele-Management-Prozess, SIPOC, RACI und der Digitale Diamant, sowie BISY als Reifegrad deiner Organisation.
 2. **Sicherheit und Betrieb:** Hosting in TÜV-zertifizierten Rechenzentren in Deutschland, Entra-Sync, Zugriffsrechte, Updates und Nachweise für Audits, siehe [Governance](Governance.md).
 3. **Anbindung:** Yona über MCP in KI-Umgebungen wie Claude, ChatGPT oder Copilot und andere Systeme über die API, siehe [Yona, MCP und API](MCP.md).
-4. **Service und Support:** das soletti-Team im Second Level und das Entwicklerteam im Third Level, siehe [Service und Support](Service-und-Support.md).
+4. **Service und Support:** dein yonesty Partner im Second Level und das Entwicklerteam im Third Level, siehe [Service und Support](Service-und-Support.md).
 5. **Ergebnis im Alltag:** kostenlose Zertifikatskurse zum [yonesty Navigator und Navigator+](Zertifikate.md), damit deine Teams vom ersten Tag an sicher mit yonesty arbeiten.
 
 ## Die Pakete
