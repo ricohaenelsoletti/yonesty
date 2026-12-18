@@ -6,44 +6,43 @@ Prozesse können mit Rollen, Zielen, Anwendungen und weiteren Informationen verk
 
 [Screenshot einfügen: Prozessübersicht der Hammer & Nagel GmbH. Bildunterschrift: Beispiel aus dem Demo-Unternehmen Hammer & Nagel GmbH: Prozesskategorien, Prozessgruppen und Prozesse als strukturierte Übersicht.]
 
-## Die Methoden dahinter
+???+ methode "Methodik: Die Methoden dahinter"
 
-yonesty ist keine leere Prozessablage. Die Struktur folgt bewährten Methoden des Prozessmanagements.
+    yonesty ist keine leere Prozessablage. Die Struktur folgt bewährten Methoden des Prozessmanagements.
 
-### Erst lean denken, dann digitalisieren
+    **Erst lean denken, dann digitalisieren**
 
-Ein Prozess wird nicht einfach so abgebildet, wie er heute läuft. Zuerst wird er im Sinne von **Lean Management** betrachtet: Was ist Wertschöpfung für den Kunden, wo entsteht Verschwendung, was kann weg? Erst der verschlankte Prozess wird in yonesty beschrieben und in den Anwendungen digitalisiert. So wird kein Umweg automatisiert.
+    Ein Prozess wird nicht einfach so abgebildet, wie er heute läuft. Zuerst wird er im Sinne von **Lean Management** betrachtet: Was ist Wertschöpfung für den Kunden, wo entsteht Verschwendung, was kann weg? Erst der verschlankte Prozess wird in yonesty beschrieben und in den Anwendungen digitalisiert. So wird kein Umweg automatisiert.
 
-### Die Prozesslandkarte
+    **Die Prozesslandkarte**
 
-Die Prozesskategorien bilden eine klassische **Prozesslandkarte**. Im Demo-Unternehmen Hammer und Nagel GmbH sind das drei Kategorien:
+    Die Prozesskategorien bilden eine klassische **Prozesslandkarte**. Im Demo-Unternehmen Hammer und Nagel GmbH sind das drei Kategorien:
 
-- **Steuerungsprozesse:** Wie wird die Organisation geführt und ausgerichtet? Zum Beispiel Strategie, Ziele, Controlling.
-- **Wertschöpfungsprozesse:** Was schafft direkt Nutzen für den Kunden? Zum Beispiel Marketing, Vertrieb, Entwicklung, Produktion.
-- **Unterstützungsprozesse:** Was hält die Wertschöpfung am Laufen? Zum Beispiel Personal, IT, Einkauf, Facility Management.
+    - **Steuerungsprozesse:** Wie wird die Organisation geführt und ausgerichtet? Zum Beispiel Strategie, Ziele, Controlling.
+    - **Wertschöpfungsprozesse:** Was schafft direkt Nutzen für den Kunden? Zum Beispiel Marketing, Vertrieb, Entwicklung, Produktion.
+    - **Unterstützungsprozesse:** Was hält die Wertschöpfung am Laufen? Zum Beispiel Personal, IT, Einkauf, Facility Management.
 
-So sieht jede Person auf einen Blick, wo ihre Arbeit im Gesamtbild steht.
+    So sieht jede Person auf einen Blick, wo ihre Arbeit im Gesamtbild steht.
 
-### SIPOC an jedem Prozess
+    **SIPOC an jedem Prozess**
 
-Jeder Prozess in yonesty hat die Felder für **SIPOC**:
+    Jeder Prozess in yonesty hat die Felder für **SIPOC**:
 
-- **S – Supplier:** Wer liefert zu?
-- **I – Input:** Was wird geliefert und gebraucht?
-- **P – Process:** der Prozess selbst
-- **O – Output:** Was kommt heraus?
-- **C – Customer:** Wer erhält das Ergebnis, intern oder extern?
+    - **S – Supplier:** Wer liefert zu?
+    - **I – Input:** Was wird geliefert und gebraucht?
+    - **P – Process:** der Prozess selbst
+    - **O – Output:** Was kommt heraus?
+    - **C – Customer:** Wer erhält das Ergebnis, intern oder extern?
 
-SIPOC macht die Schnittstellen sichtbar: Der Output des einen Prozesses ist der Input des nächsten. Du kannst Prozesse in yonesty filtern und die SIPOC-Angaben **tabellarisch** betrachten, zum Beispiel für eine ganze Prozessgruppe. So erkennst du Lücken, Doppelungen und Brüche zwischen Teams.
+    SIPOC macht die Schnittstellen sichtbar: Der Output des einen Prozesses ist der Input des nächsten. Du kannst Prozesse in yonesty filtern und die SIPOC-Angaben **tabellarisch** betrachten, zum Beispiel für eine ganze Prozessgruppe. So erkennst du Lücken, Doppelungen und Brüche zwischen Teams.
 
-### Anwendungen: wo der Prozess abläuft
+    **Anwendungen: wo der Prozess abläuft**
 
-Prozesse lassen sich mit **Anwendungen** verknüpfen, in denen sie ablaufen. Das können Software-Systeme wie ERP oder CRM sein, aber auch **Maschinen oder Arbeitsplätze**. So wird sichtbar, welche Prozesse von welchem System oder Arbeitsplatz abhängen.
+    Prozesse lassen sich mit **Anwendungen** verknüpfen, in denen sie ablaufen. Das können Software-Systeme wie ERP oder CRM sein, aber auch **Maschinen oder Arbeitsplätze**. So wird sichtbar, welche Prozesse von welchem System oder Arbeitsplatz abhängen.
 
-### RACI: wer macht was
+    **RACI: wer macht was**
 
-Über die Verbindung mit Rollen entsteht die **RACI-Matrix**: Wer führt aus (R), wer trägt die Gesamtverantwortung (A), wer wird konsultiert (C), wer wird informiert (I)? Mehr dazu unter [RACI und Matrizen nutzen](RACI-und-Matrizen.md).
-
+    Über die Verbindung mit Rollen entsteht die **RACI-Matrix**: Wer führt aus (R), wer trägt die Gesamtverantwortung (A), wer wird konsultiert (C), wer wird informiert (I)? Mehr dazu unter [RACI und Matrizen nutzen](RACI-und-Matrizen.md).
 
 ## Wie nutzen die jeweiligen Rollen das Thema Prozesse typischerweise?
 

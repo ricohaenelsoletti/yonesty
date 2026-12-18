@@ -46,8 +46,8 @@ Gliedere das Dokument so:
 1. Willkommen und wer wir sind: Unternehmen, Angebot, Zielgruppen
 2. Unsere Strategie und wie das Team darauf einzahlt
 3. Die Ziele des Teams mit Status, Fälligkeit und Verantwortlichen
-4. Die Prozesse des Teams als SIPOC-Tabelle (Supplier, Input, Output,
-   Customer, System) und als Ablaufdiagramm
+4. Die Prozesse des Teams als SIPOC-Tabelle (Supplier, Input, Process,
+   Output, Customer) und als Ablaufdiagramm
 5. Wer macht was: eine Swimlane nach Rollen auf Basis der RACI-Matrix
 6. Ansprechpartner mit Rolle, Zuständigkeit und „Frag mich zu …“
 7. Was die Rollen voneinander erwarten und welche Fähigkeiten sie brauchen

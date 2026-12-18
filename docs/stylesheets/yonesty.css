@@ -240,3 +240,9 @@
 .md-footer {
   border-top: 1px solid #d8dee4;
 }
+
+/* Methodik-Kasten: kennzeichnet Methode statt Tool-Funktion */
+:root { --md-admonition-icon--methode: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82Z"/></svg>'); }
+.md-typeset .admonition.methode, .md-typeset details.methode { border-color: #8a94a6; background-color: #f4f5f7; }
+.md-typeset .methode > .admonition-title, .md-typeset .methode > summary { background-color: #e6e8ec; color: #1f2d3a; }
+.md-typeset .methode > .admonition-title::before, .md-typeset .methode > summary::before { background-color: #6b7280; -webkit-mask-image: var(--md-admonition-icon--methode); mask-image: var(--md-admonition-icon--methode); }
