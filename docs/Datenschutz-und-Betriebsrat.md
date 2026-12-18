@@ -25,7 +25,7 @@ Die Stammdaten der Personen kommen per Microsoft-Entra-Sync aus dem eigenen Micr
 Es geht um die Weiterentwicklung der gesamten Organisation, um ihren Fortbestand und die Arbeitsplätze zu sichern. Dafür braucht es Orientierung und Transparenz: Klarheit über Rollen und Verantwortung, die Steuerung von Zielen, strukturierte Feedbackgespräche und die gezielte Förderung und Forderung der Mitarbeitenden. yonesty dient ausdrücklich nicht der Überwachung von Leistung oder Verhalten.
 
 **5. Auf welcher Rechtsgrundlage?**
-Die Rechtsgrundlage legt die Organisation als Verantwortliche fest. Typisch sind die Durchführung des Beschäftigungsverhältnisses (Art. 6 Abs. 1 lit. b DSGVO) und, wo ein Betriebsrat besteht, eine Betriebsvereinbarung (Art. 88 DSGVO). Freiwillige Angaben wie Gefühle beruhen auf Freiwilligkeit. Eine **Muster-Betriebsvereinbarung** stellen wir auf Anfrage zur Verfügung.
+Die Rechtsgrundlage legt die Organisation als Verantwortliche fest. Typisch sind die Durchführung des Beschäftigungsverhältnisses (Art. 6 Abs. 1 lit. b DSGVO) und, wo ein Betriebsrat besteht, eine Betriebsvereinbarung (Art. 88 DSGVO). Freiwillige Angaben wie Gefühle beruhen auf Freiwilligkeit. Eine **Muster-Betriebsvereinbarung** kannst du hier herunterladen: [Muster-Betriebsvereinbarung yonesty (PDF)](downloads/Muster-Betriebsvereinbarung-yonesty.pdf).
 
 ## C. Wer sieht was?
 
@@ -56,6 +56,8 @@ Bei der yonesty Cloud und der yonesty Private Cloud im TÜV-zertifizierten Reche
 
 **13. Wie lange werden Daten aufbewahrt?**
 Die Organisation legt Aufbewahrungsfristen selbst fest, zum Beispiel in der Betriebsvereinbarung. Berechtigte Administratoren löschen die Daten.
+
+Scheiden Mitarbeitende aus, werden sie durch die Deaktivierung in Microsoft Entra automatisch auch in yonesty deaktiviert. HR entscheidet dann, welche Daten noch erhalten bleiben müssen. Abgeschlossene Feedbackgespräche liegen in der Regel ohnehin als PDF in der Personalakte.
 
 **14. Was passiert nach Vertragsende?**
 Bei der yonesty Cloud und der yonesty Private Cloud werden alle Kundendaten sicher gelöscht oder auf Wunsch in einem gängigen Format herausgegeben, siehe [AGB und Mietbedingungen](AGB.md). Bei yonesty On-Premises löscht die Organisation yonesty selbst.
@@ -94,4 +96,4 @@ Ob eine DSFA nötig ist, entscheidet die Organisation. Bei Beschäftigtendaten m
 
 ## Vorlagen und Fragen
 
-Die Muster-Betriebsvereinbarung und die DSFA-Vorlage bekommst du über deinen [yonesty Partner](Partner.md) oder direkt beim yonesty-Team über das Kontaktformular auf [yonesty.cloud](https://yonesty.cloud/kontakt.html). Dort beantworten wir auch gern weitere Fragen deines Datenschutzbeauftragten oder Betriebsrats.
+Die [Muster-Betriebsvereinbarung](downloads/Muster-Betriebsvereinbarung-yonesty.pdf) kannst du direkt herunterladen. Die DSFA-Vorlage bekommst du über deinen [yonesty Partner](Partner.md) oder direkt beim yonesty-Team über das Kontaktformular auf [yonesty.cloud](https://yonesty.cloud/kontakt.html). Dort beantworten wir auch gern weitere Fragen deines Datenschutzbeauftragten oder Betriebsrats.
