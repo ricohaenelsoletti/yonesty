@@ -10,6 +10,8 @@ description: "Aktuell bleiben ohne Pflegeaufwand: Wie yonesty Daten im Arbeitsal
 
 Viele Organisationshandbücher, Prozesslandkarten und Skill-Datenbanken starten mit viel Energie. Nach einem Jahr sind sie veraltet, weil die Pflege eine Extra-Aufgabe ist, für die niemand Zeit hat. Dann vertraut keiner mehr den Daten, und das System stirbt leise.
 
+**Genau dieses Problem löst yonesty.** Die Daten bleiben lebendig, weil sie im Alltag entstehen und genutzt werden. So vertrauen alle den Daten, und es macht Spaß, die Organisation damit gemeinsam weiterzuentwickeln.
+
 ## Die Lösung: Pflege als Teil des Alltags
 
 ### 1. Personen kommen automatisch
