@@ -6,6 +6,33 @@ Nutze Rollen, wenn du klären möchtest, wer wofür zuständig ist, welche Aufga
 
 [Screenshot einfügen: Rollen-Detailansicht der Hammer & Nagel GmbH. Bildunterschrift: Beispiel aus dem Demo-Unternehmen Hammer & Nagel GmbH: Eine Rolle mit Beschreibung, zugeordneten Personen, verknüpften Prozessen und relevanten Fähigkeiten.]
 
+??? methode "Methodik: Die rollenbasierte Organisation"
+
+    **Rolle statt Stelle**
+
+    Klassische Organisationen denken in Stellen: Eine Person hat genau eine Stelle, das Verhältnis ist 1:1. Das ist übersichtlich, aber starr. Die Wirklichkeit sieht anders aus: Menschen übernehmen neben ihrer Hauptaufgabe weitere Verantwortungen, vertreten Kollegen oder arbeiten in Projekten mit.
+
+    yonesty folgt dem Ansatz der **rollenbasierten Organisation**. Eine Person kann mehrere Rollen übernehmen, das Verhältnis von Person zu Rolle ist **1:n**. Umgekehrt kann eine Rolle auch von mehreren Personen ausgefüllt werden. So entsteht ein dynamisches, ehrliches Bild davon, wer wirklich wofür verantwortlich ist.
+
+    Der Vorteil: Wenn sich Aufgaben ändern, muss nicht das ganze Organigramm umgebaut werden. Rollen werden neu verteilt, ergänzt oder zusammengelegt. Die Organisation bleibt **anpassungsfähig**.
+
+    **Direkt oder indirekt an der Wertschöpfung beteiligt**
+
+    Jede Rolle ist entweder **direkt** oder **indirekt** an der Wertschöpfung beteiligt. Direkt beteiligte Rollen schaffen unmittelbar Nutzen für den Kunden. Indirekt beteiligte Rollen ermöglichen und unterstützen diese Wertschöpfung. Die Unterscheidung passt zur Prozesslandkarte, siehe [Prozesse](Prozesse.md), und hilft zu erkennen, wo Kapazität am meisten bewirkt.
+
+    **Die Bausteine einer Rolle**
+
+    - **Beschreibung:** Welche Verantwortung gehört zu dieser Rolle?
+    - **Erwartungen:** Welches Ergebnis wird von der Rolle erwartet?
+    - **Fähigkeiten:** Was braucht es, um die Rolle gut auszufüllen?
+    - **Gefühle:** Wie fühlt es sich an, wenn die Rolle gelingt?
+
+    Mehr dazu unter [Fähigkeiten, Erwartungen und Gefühle](Faehigkeiten-Erwartungen-und-Gefuehle.md).
+
+    **Die Verbindungen einer Rolle**
+
+    Rollen werden über die **RACI-Matrix** mit Prozessen verbunden, siehe [RACI und Matrizen nutzen](RACI-und-Matrizen.md). Über die Personen entsteht daraus, wer konkret was macht. Die Fähigkeiten der Rolle sind die Grundlage für Kompetenzbeurteilung und Weiterbildung, siehe [Anpassungsfähig bleiben mit Weiterbildungen](Anpassungsfaehigkeit-Weiterbildungskatalog.md).
+
 ## Wie nutzen die jeweiligen Rollen das Thema Rollen typischerweise?
 
 | Nutzung / Aufgabe | Typische Rolle | So wird das Thema genutzt |
