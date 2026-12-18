@@ -22,7 +22,7 @@ Die Stammdaten der Personen kommen per Microsoft-Entra-Sync aus dem eigenen Micr
 ## B. Zweck und Rechtsgrundlage
 
 **4. Zu welchem Zweck werden die Daten verarbeitet?**
-Es geht um die Weiterentwicklung der gesamten Organisation, um ihren Fortbestand und die Arbeitsplätze zu sichern. Dafür braucht es Orientierung und Transparenz: Klarheit über Rollen und Verantwortung, die Steuerung von Zielen, strukturierte Feedbackgespräche und die gezielte Förderung und Forderung der Mitarbeitenden. yonesty dient ausdrücklich nicht der Überwachung von Leistung oder Verhalten.
+Es geht um die Weiterentwicklung der gesamten Organisation, um ihren Fortbestand und die Arbeitsplätze zu sichern. Dafür braucht es Orientierung und Transparenz: Klarheit über Rollen und Verantwortung, die Steuerung von Zielen, strukturierte Feedbackgespräche und die gezielte Förderung und Forderung der Mitarbeitenden. yonesty dient ausdrücklich nicht der verdeckten Überwachung von Leistung oder Verhalten. Klar ist aber auch: Gemeinsam vereinbarte Ziele sollen erreicht werden. Werden sie nicht verfolgt oder nicht erreicht, wird das offen besprochen und kann, wie sonst auch, arbeitsrechtliche Folgen haben.
 
 **5. Auf welcher Rechtsgrundlage?**
 Die Rechtsgrundlage legt die Organisation als Verantwortliche fest. Typisch sind die Durchführung des Beschäftigungsverhältnisses (Art. 6 Abs. 1 lit. b DSGVO) und, wo ein Betriebsrat besteht, eine Betriebsvereinbarung (Art. 88 DSGVO). Freiwillige Angaben wie Gefühle beruhen auf Freiwilligkeit. Eine **Muster-Betriebsvereinbarung** kannst du hier herunterladen: [Muster-Betriebsvereinbarung yonesty (PDF)](downloads/Muster-Betriebsvereinbarung-yonesty.pdf).
@@ -41,7 +41,7 @@ Ziele können beim Anlegen oder Bearbeiten als CONFIDENTIAL gekennzeichnet werde
 ## D. Mitbestimmung und Leistungskontrolle
 
 **9. Ist yonesty eine technische Einrichtung zur Überwachung im Sinne von § 87 Abs. 1 Nr. 6 BetrVG?**
-yonesty ist nicht zur Überwachung gedacht. Es gibt keine Tracking- oder Zeiterfassungsfunktionen und keine automatischen Leistungsbewertungen. Weil Skill-Level, Feedbacks und Zielfortschritte personenbezogen sind, ist yonesty aber grundsätzlich mitbestimmungspflichtig. Wir empfehlen deshalb eine Betriebsvereinbarung.
+yonesty ist nicht zur Überwachung gedacht. Es gibt keine Tracking- oder Zeiterfassungsfunktionen und keine automatischen Leistungsbewertungen. Weil Skill-Level, Feedbacks und Zielfortschritte personenbezogen sind, ist yonesty aber grundsätzlich mitbestimmungspflichtig. Wir empfehlen deshalb eine Betriebsvereinbarung, die beides klar regelt: den Fokus auf Förderung in Fach- oder Führungskarriere und die Verbindlichkeit gemeinsam vereinbarter Ziele.
 
 **10. Gibt es Auswertungen über einzelne Personen?**
 Es gibt Matrizen, zum Beispiel Rollen und Personen, Rollen und Fähigkeiten oder RACI, sowie Zielfortschritte. Bei den Fähigkeiten gibt es an der Person ein Ist-Level und an der Rolle ein Soll-Level. Den Abstand sehen die Person selbst und ihre Führungskraft, damit er gezielt durch Förderung geschlossen werden kann, im Sinne der Person und der Organisation. Kolleginnen und Kollegen sehen nur, ob eine Fähigkeit grundsätzlich vorhanden ist, nicht das Level. Es gibt keine Rankings und keine Vergleichslisten von Mitarbeitenden.
