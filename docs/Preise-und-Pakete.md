@@ -30,6 +30,8 @@ Jedes Paket enthält vier Bausteine:
 
 Alle Preise netto zzgl. MwSt. Die Zahl der Mitarbeitenden ist ein Orientierungswert, keine Grenze pro Kopf.
 
+Rechtlich ist yonesty ein Mietvertrag: Die monatliche Pauschale deines Pakets ist die Miete für die App mit allen vier Bausteinen, also Methoden und Standards, Sicherheit und Betrieb, Anbindung und Sonderfälle sowie Ergebnis im Alltag. Für die Menschen in deiner Organisation bleibt es dabei: 0 € pro Person. Die Details stehen in den [AGB und Mietbedingungen](AGB.md).
+
 ## Was nicht im Paket steckt
 
 - **Yona:** Die Kosten für die KI werden separat betrachtet. Yona läuft entweder über Token bei einem KI-Anbieter deiner Wahl, zum Beispiel Anthropic, OpenAI oder Microsoft, über ein bestehendes Abo, etwa wenn ihr Claude, ChatGPT oder Copilot schon nutzt und Yona über MCP einbindet, siehe [Yona, MCP und API](MCP.md), oder über lokale Modelle im eigenen Haus. So behältst du die volle Kontrolle über Daten und Kosten. Bei Abrechnung über Token empfehlen wir ein festes Monatsbudget beim Anbieter.
