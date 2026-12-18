@@ -18,6 +18,37 @@ description: "Betriebsmodelle von yonesty: SaaS als Multi-Tenant oder Single-Ins
 
 Das Rechenzentrum der Keyweb AG ist TÜV-zertifiziert, der Datenschutz richtet sich nach der DSGVO.
 
+Eine eigene Instanz nur für deine Organisation gibt es also in zwei Varianten: in der Cloud als SaaS Single-Instanz oder im eigenen Netzwerk als On-Premises.
+
+## Preise je Betriebsmodell
+
+Die Pakete S, M und L gelten für den SaaS-Betrieb in der Multi-Tenant-Umgebung. Alle anderen Betriebsmodelle laufen über das **Custom-Paket** und werden fair kalkuliert, weil die regelmäßigen Updates dort etwas mehr Aufwand machen. Siehe [Preise und Pakete](Preise-und-Pakete.md).
+
+## Verfügbarkeit, Backups und Wiederherstellung
+
+- **Verfügbarkeit:** Im SaaS-Betrieb liegt die Verfügbarkeit bei 95 % im Jahresmittel, wie in den [AGB und Mietbedingungen](AGB.md) beschrieben.
+- **Backups:** Im SaaS-Betrieb werden Backups eine Woche lang aufbewahrt und danach überschrieben.
+- **Wiederherstellung:** In der Regel innerhalb eines Werktages.
+
+yonesty ist eine nicht-kritische Anwendung. Fällt sie einmal aus, läuft das Tagesgeschäft deiner Organisation weiter. Im On-Premises-Betrieb sorgt der Mieter selbst für Backups und Wiederherstellung.
+
+## Verschlüsselung und Protokollierung
+
+- **Verschlüsselung:** Daten werden bei der Übertragung und bei der Speicherung verschlüsselt.
+- **Protokollierung:** Änderungen werden protokolliert. Die Protokolle sehen nur Organisations-Administratoren, nicht die normalen Nutzerinnen und Nutzer. Das regeln das Benutzerrechte-Konzept und die Systemrollen.
+
+## Systemvoraussetzungen für On-Premises
+
+Server, Betriebssystem, Datenbank und Netzwerk besprechen wir individuell im Projekt, passend zu deiner IT-Landschaft.
+
+## Wechsel zwischen den Betriebsmodellen
+
+Ein Umzug von SaaS ins eigene Netzwerk oder umgekehrt ist einfach möglich, solange beide Umgebungen auf derselben yonesty-Version laufen. Alle Betriebsmodelle haben dieselbe technische Basis. Siehe auch [Import und Export](Import-und-Export.md).
+
+## Unterauftragnehmer und Auftragsverarbeitung
+
+Den Auftragsverarbeitungsvertrag (AVV) und die eingesetzten Unterauftragnehmer vereinbaren wir mit jedem Kunden individuell.
+
 ## MCP in der Cloud oder im eigenen Netz
 
 Auch der MCP-Server, über den Yona in KI-Umgebungen wie Claude, ChatGPT oder Copilot arbeitet, kann in der Cloud oder On-Premises bereitgestellt werden. Mehr dazu unter [Yona, MCP und API](MCP.md).
@@ -36,4 +67,4 @@ Die Sicherheit der Anwendung selbst ist in jedem Betriebsmodell gleich:
 
 Im On-Premises-Betrieb ist der Mieter zusätzlich selbst für das sichere Hosting von yonesty verantwortlich, also für Server, Netzwerk, Backups und Wiederherstellung.
 
-Welches Modell zu dir passt, klärst du am besten mit deinem [yonesty Partner](Partner.md).
+Welches Modell zu dir passt, klärst du am besten mit deinem [yonesty Partner](Partner.md). Natürlich steht dir auch das yonesty-Team direkt zur Verfügung, über das Kontaktformular auf [yonesty.cloud](https://yonesty.cloud/kontakt.html).

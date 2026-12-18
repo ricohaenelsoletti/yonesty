@@ -22,6 +22,6 @@ Vor allem sorgt der yonesty Navigator für aktuelle Daten. So macht es Spaß, di
 
 ## Kontakt
 
-Am einfachsten wendest du dich direkt an deinen yonesty Partner. Hast du noch keinen, nutze das Kontaktformular auf [yonesty.cloud](https://yonesty.cloud/kontakt.html).
+Am einfachsten wendest du dich direkt an deinen yonesty Partner. Natürlich steht dir bei Fragen auch das yonesty-Team direkt zur Verfügung, über das Kontaktformular auf [yonesty.cloud](https://yonesty.cloud/kontakt.html).
 
 Wie deine Daten in yonesty hinein und wieder heraus kommen, steht unter [Import und Export](Import-und-Export.md).
