@@ -16,6 +16,7 @@ plugins:
   - glightbox
 
 markdown_extensions:
+  - footnotes
   - attr_list
   - md_in_html
   - pymdownx.blocks.caption
@@ -70,7 +71,6 @@ nav:
       - Yona, MCP und API: MCP.md
       - Yona in Claude einrichten: Claude-Einrichtung.md
       - AGB und Mietbedingungen: AGB.md
-  - Quellen und Literatur: Quellen-und-Literatur.md
 
 copyright: >
   © 2026 yonesty powered by soletti

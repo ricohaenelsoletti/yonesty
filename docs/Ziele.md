@@ -8,7 +8,7 @@ Grundlage für den Zielebaum ist die [Strategie](Strategie.md): Aus der hinterle
 
 ## Von der Strategie in die Umsetzung: EPM und der soletti Ziele-Management-Prozess
 
-yonesty folgt grundsätzlich der Methodik des **Enterprise Performance Management (EPM)**. EPM beschreibt den Kreislauf, mit dem eine Organisation ihre Strategie in Ziele übersetzt, die Umsetzung steuert, Ergebnisse misst und daraus lernt. Grundlagen dazu findest du unter [Quellen und Literatur](Quellen-und-Literatur.md).
+yonesty folgt grundsätzlich der Methodik des **Enterprise Performance Management (EPM)**. EPM beschreibt den Kreislauf, mit dem eine Organisation ihre Strategie in Ziele übersetzt, die Umsetzung steuert, Ergebnisse misst und daraus lernt.[^epm]
 
 <figure>
     <img src="/screenshots/yonesty-EPM-Kreislauf.svg">
@@ -63,3 +63,5 @@ Konkret arbeitest du bei Zielen mit Zielname, Zieltyp, Beschreibung, Zielhierarc
 ## Endnutzer-Anleitung: Ziele verstehen
 
 Wenn du ein Ziel öffnest, lies zuerst den Zielnamen, die Beschreibung und den aktuellen Status. Prüfe, ob das Ziel zu deiner Person, deinem Team oder deiner Organisation gehört. Achte darauf, welche Teilziele, Prozesse oder Verantwortlichen verbunden sind. Ein Ziel hilft dir zu verstehen, woran gearbeitet wird, warum es wichtig ist und welchen Beitrag du leisten kannst.
+
+[^epm]: Klein, Andreas; Kunz-Brenner, Roger; Stephan, Mario (Hrsg.) (2015): *Enterprise Performance Management. Schritt für Schritt zu einem nachhaltig höheren Leistungsniveau.* 1. Auflage. Freiburg und München: Haufe-Lexware (Haufe Fachbuch). ISBN 978-3-648-07740-5.
