@@ -29,6 +29,8 @@ Der Vertrag kommt zustande, wenn der Kunde ein Angebot des Anbieters schriftlich
 
 Ist ein yonesty Partner Anbieter, setzt der Vertrag die vorherige Freigabe des Kunden durch die RHB voraus. Die RHB kann die Freigabe verweigern, insbesondere wenn der Kunde auf einer Sanktionsliste geführt wird, wenn es sich um eine demokratiefeindliche Organisation handelt oder wenn andere ethische Gründe entgegenstehen. Ist die RHB selbst Anbieter, gelten dieselben Grundsätze.
 
+Kann ein yonesty Partner den Vertrag nicht fortführen, kann der Kunde ihn direkt mit der RHB fortsetzen, zu den dann geltenden Bedingungen der RHB. Die Daten und Einstellungen des Kunden bleiben dabei erhalten.
+
 ## 4. Preise, Pakete und Preisanpassung
 
 Alle Preise verstehen sich netto zzgl. der jeweils gültigen gesetzlichen Mehrwertsteuer. Die Rechnungsstellung erfolgt monatlich im Voraus. Der Kunde ist verpflichtet, den Rechnungsbetrag innerhalb von 14 Tagen nach Zugang der Rechnung und spätestens zum 1. des jeweiligen Nutzungsmonats ohne Abzüge zu begleichen.
