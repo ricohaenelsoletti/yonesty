@@ -12,6 +12,8 @@ yonesty wird von der **RHB** entwickelt und betrieben. Sie liefert yonesty an ih
 
 Deinen Vertrag schließt du in der Regel direkt mit deinem **yonesty Partner**. Alternativ kannst du den Vertrag auch direkt mit der RHB schließen.
 
+Jeden neuen Kunden gibt die RHB vorab frei. So bleibt yonesty dort, wo es hingehört: bei Organisationen, die Demokratie, Recht und ethische Grundsätze teilen. Ausgeschlossen sind zum Beispiel Organisationen auf Sanktionslisten und demokratiefeindliche Organisationen. Die Details stehen in den [AGB und Mietbedingungen](AGB.md).
+
 ## Zwei Partnerstufen
 
 | Stufe | Was den Partner auszeichnet |
