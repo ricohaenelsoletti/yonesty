@@ -1,6 +1,11 @@
 # Allgemeine Geschäfts- und Mietbedingungen
 
-Diese Bedingungen gelten einheitlich, egal ob du yonesty über deinen [yonesty Partner](Partner.md) oder direkt bei der RHB mietest.
+Diese Bedingungen gelten einheitlich, gleich ob der Kunde yonesty über einen [yonesty Partner](Partner.md) oder direkt bei der RHB mietet.
+
+![Vertragsbeziehungen zwischen RHB, yonesty Partner und Kunde](screenshots/yonesty-AGB-Vertragsbeziehungen.svg)
+/// caption
+Die Vertragsbeziehungen: Anbieter ist entweder die RHB oder ein yonesty Partner. Die Kundendaten gehören dem Kunden.
+///
 
 ## 1. Geltungsbereich und Anbieter
 
@@ -9,6 +14,8 @@ Diese Allgemeinen Geschäfts- und Mietbedingungen (nachfolgend „AGB“) gelten
 Anbieter ist der Vertragspartner des Kunden. Das ist entweder die RH Beteiligungen UG (haftungsbeschränkt), Inhaberin der Marke yonesty (nachfolgend „RHB“), oder ein yonesty Partner, der diese AGB im eigenen Namen verwendet. Wer Anbieter ist, ergibt sich aus dem Angebot.
 
 Leistungen, die nur die RHB als Herstellerin der yonesty App erbringen kann, insbesondere den Betrieb der yonesty Cloud und der yonesty Private Cloud, Updates und Bugfixes sowie den Third-Level-Support, erbringt die RHB für den Anbieter.
+
+Das Angebot richtet sich ausschließlich an Organisationen, zum Beispiel Unternehmen, Banken, Einrichtungen des öffentlichen Rechts und Vereine, und nicht an Verbraucher im Sinne von § 13 BGB.
 
 Abweichende Bedingungen des Kunden werden nicht anerkannt, es sei denn, der Anbieter stimmt ihrer Geltung ausdrücklich schriftlich zu.
 
@@ -20,9 +27,13 @@ Der Anbieter stellt dem Kunden die yonesty App zur Nutzung in einem der folgende
 
 Der Vertrag kommt zustande, wenn der Kunde ein Angebot des Anbieters schriftlich annimmt.
 
-## 4. Preise und Zahlungsbedingungen
+## 4. Preise, Pakete und Preisanpassung
 
 Alle Preise verstehen sich netto zzgl. der jeweils gültigen gesetzlichen Mehrwertsteuer. Die Rechnungsstellung erfolgt monatlich im Voraus. Der Kunde ist verpflichtet, den Rechnungsbetrag innerhalb von 14 Tagen nach Zugang der Rechnung und spätestens zum 1. des jeweiligen Nutzungsmonats ohne Abzüge zu begleichen.
+
+Die Preise der Pakete sind bei allen Anbietern gleich. Der Anbieter prüft regelmäßig gemeinsam mit dem Kunden, ob das gewählte Paket noch zur Größe und Nutzung der Organisation passt. Ein Wechsel des Pakets erfolgt im gegenseitigen Einvernehmen.
+
+Preisanpassungen müssen fair sein. Sie erfolgen nach billigem Ermessen (§ 315 BGB) und nur in dem Umfang, in dem sich die Kosten für die Bereitstellung der yonesty App verändert haben. Der Anbieter kündigt eine Preisanpassung mindestens 3 Monate vor ihrem Wirksamwerden in Textform an. Sie gilt frühestens ab der nächsten Vertragsverlängerung. Bei einer Preiserhöhung kann der Kunde den Vertrag zum Zeitpunkt ihres Wirksamwerdens kündigen.
 
 ## 5. Nutzungsrechte
 
@@ -36,26 +47,32 @@ Supportleistungen werden gemäß den im Angebot definierten Reaktionszeiten erbr
 
 In der yonesty Cloud und der yonesty Private Cloud stellt der Anbieter regelmäßige Updates und Bugfixes bereit. Bei yonesty On-Premises verpflichtet sich der Kunde zu regelmäßigen Updates, die er selbständig durchführt oder vom Anbieter kostenpflichtig durchführen lässt.
 
-## 7. Haftung
+## 7. Yona und KI-Anbieter
 
-Bei unvermeidbaren technischen Störungen haftet der Anbieter lediglich im Rahmen der gesetzlichen Vorschriften und nur für Vorsatz und grobe Fahrlässigkeit.
+Die Nutzung von Yona ist optional und standardmäßig deaktiviert. Aktiviert der Kunde Yona, wählt er den KI-Anbieter oder das KI-Modell selbst, etwa über eigene Token, ein bestehendes Abonnement oder ein lokales Modell. Für diese Auswahl, die damit verbundene Datenverarbeitung beim KI-Anbieter und die Prüfung der von Yona erzeugten Ergebnisse ist der Kunde verantwortlich. Die Kosten für den KI-Anbieter sind nicht im Paket enthalten.
 
-## 8. Datenschutz, Sicherheit und Vertraulichkeit
+## 8. Haftung
+
+Die Haftung des Anbieters richtet sich nach den gesetzlichen Vorschriften.
+
+## 9. Datenschutz, Sicherheit und Vertraulichkeit
 
 Der Anbieter verpflichtet sich zur Einhaltung der Datenschutz-Grundverordnung (DSGVO) und anderer anwendbarer Datenschutzgesetze und verarbeitet personenbezogene Daten des Kunden ausschließlich im Rahmen der gesetzlichen Bestimmungen. Näheres regelt die Datenschutzerklärung. Der Kunde ist für die Einhaltung datenschutzrechtlicher Vorschriften bei der Nutzung der yonesty App eigenverantwortlich.
 
+Soweit der Anbieter personenbezogene Daten im Auftrag des Kunden verarbeitet, gilt ein Vertrag zur Auftragsverarbeitung (AVV) nach Art. 28 DSGVO. Die technischen und organisatorischen Maßnahmen (TOM) und die eingesetzten Unterauftragnehmer sind dort beschrieben. Der Anbieter legt diese Unterlagen dem Kunden auf Anfrage offen.
+
 Beide Parteien verpflichten sich zur Vertraulichkeit hinsichtlich aller im Rahmen des Vertrags bekannt gewordenen Informationen.
 
-## 9. Vertragslaufzeit und Kündigung
+## 10. Vertragslaufzeit und Kündigung
 
 Der Vertrag wird für eine Mindestlaufzeit von 6 Monaten abgeschlossen. Er verlängert sich automatisch um weitere 6 Monate, wenn er nicht mit einer Frist von 3 Monaten zum Ende der jeweiligen Laufzeit schriftlich gekündigt wird. Das Recht zur außerordentlichen Kündigung aus wichtigem Grund bleibt unberührt.
 
-## 10. Daten bei Vertragsende
+## 11. Daten bei Vertragsende
 
-Deine Daten gehören dir. In der yonesty Cloud und der yonesty Private Cloud kann der Kunde seine Daten während der Vertragslaufzeit jederzeit selbst und kostenlos exportieren, zum Beispiel über die Oberfläche oder die API. Auf Anfrage stellt der Anbieter zusätzlich einen Datenbankexport bereit, der nach Aufwand vergütet wird. Nach Beendigung des Vertragsverhältnisses löscht der Anbieter alle Kundendaten sicher.
+Die Daten gehören dem Kunden. In der yonesty Cloud und der yonesty Private Cloud kann der Kunde seine Daten während der Vertragslaufzeit jederzeit selbst und kostenlos exportieren, zum Beispiel über die Oberfläche oder die API. Auf Anfrage stellt der Anbieter zusätzlich einen Datenbankexport bereit, der nach Aufwand vergütet wird. Nach Beendigung des Vertragsverhältnisses löscht der Anbieter alle Kundendaten sicher.
 
 Bei yonesty On-Premises verpflichtet sich der Kunde, nach Beendigung des Vertragsverhältnisses alle Installationen der yonesty App zu löschen.
 
-## 11. Schlussbestimmungen
+## 12. Schlussbestimmungen
 
-Es gilt das Recht der Bundesrepublik Deutschland. Gerichtsstand für alle Streitigkeiten aus diesem Vertrag ist der Sitz des Anbieters. Sollten einzelne Bestimmungen dieser AGB unwirksam sein, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt.
+Es gilt das Recht der Bundesrepublik Deutschland. Gerichtsstand für alle Streitigkeiten aus diesem Vertrag ist, soweit gesetzlich zulässig, der Sitz des Anbieters. Sollten einzelne Bestimmungen dieser AGB unwirksam sein, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt.
