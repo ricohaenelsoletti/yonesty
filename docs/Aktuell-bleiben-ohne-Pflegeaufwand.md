@@ -42,6 +42,6 @@ Yona kennt die Zusammenhänge in yonesty. Sie findet **Lücken**, zum Beispiel e
 
 ## Wer ist zuständig?
 
-Auch die Zuständigkeit für die Pflege ist in yonesty selbst eine geklärte Verantwortung. Prozessverantwortliche, Teamleiter und HR pflegen ihre Themen, wie es in den Rollentabellen der jeweiligen Seiten beschrieben ist. Einen Überblick gibt [Welche Rolle übernimmt welche Aufgaben](Überblick-Welche-Rolle-übernimmt-welche-Aufgaben.md). Den Überblick über das Ganze behält der **yonesty Navigator**: der zertifizierte Poweruser in der Organisation, der dafür sorgt, dass der Datenstand nicht veraltet. Siehe [Service und Support](Service-und-Support.md#der-yonesty-navigator).
+Auch die Zuständigkeit für die Pflege ist in yonesty selbst eine geklärte Verantwortung. Prozessverantwortliche, Teamleiter und HR pflegen ihre Themen, wie es in den Rollentabellen der jeweiligen Seiten beschrieben ist. Einen Überblick gibt [Welche Rolle übernimmt welche Aufgaben](Überblick-Welche-Rolle-übernimmt-welche-Aufgaben.md). Den Überblick über das Ganze behält der **yonesty Navigator**: der zertifizierte Poweruser in der Organisation, der für aktuelle Daten sorgt, damit es Spaß macht, die Organisation weiter in die richtige Richtung zu entwickeln. Siehe [Service und Support](Service-und-Support.md#der-yonesty-navigator).
 
 So bleibt yonesty ein lebendiges Navigationssystem der Organisation: aktuell, weil die Pflege einfach dazugehört.

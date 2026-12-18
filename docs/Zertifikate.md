@@ -18,7 +18,7 @@ description: "Zertifikate rund um yonesty in drei Stufen: yonesty Navigator, yon
 
 Der yonesty Navigator ist der **sichere Poweruser** von yonesty in der eigenen Organisation. Er versteht das Gesamtsystem, mindestens aber die Teile, die seine Organisation als Features nutzt. Über die Oberfläche oder über [Yona](Yona.md) legt er Daten fehlerfrei an, pflegt sie und löscht sie bei Bedarf auch.
 
-Vor allem sorgt der yonesty Navigator dafür, dass der **Datenstand nicht veraltet**. Er ist die erste Anlaufstelle für Fragen im Haus, also der First Level im [Service und Support](Service-und-Support.md).
+Vor allem sorgt der yonesty Navigator für **aktuelle Daten**. So macht es Spaß, die Organisation gemeinsam weiter in die richtige Richtung zu entwickeln. Er ist die erste Anlaufstelle für Fragen im Haus, also der First Level im [Service und Support](Service-und-Support.md).
 
 <figure>
     <img src="/screenshots/yonesty-Zertifikat-Stufe-1-Vorlage.png">

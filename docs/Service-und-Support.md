@@ -18,7 +18,7 @@ So kommt jede Frage dort an, wo sie am schnellsten gelöst wird.
 
 Der **yonesty Navigator** ist der sichere Poweruser von yonesty in der eigenen Organisation. Er versteht das Gesamtsystem, mindestens aber die Teile, die seine Organisation als Features nutzt. Über die Oberfläche oder über [Yona](Yona.md) legt er Daten fehlerfrei an, pflegt sie und löscht sie bei Bedarf auch.
 
-Vor allem sorgt der yonesty Navigator dafür, dass der Datenstand nicht veraltet. Damit ist er der wichtigste Partner für [Aktuell bleiben ohne Pflegeaufwand](Aktuell-bleiben-ohne-Pflegeaufwand.md) und die erste Anlaufstelle für Fragen im Haus.
+Vor allem sorgt der yonesty Navigator für aktuelle Daten. So macht es Spaß, die Organisation gemeinsam weiter in die richtige Richtung zu entwickeln. Damit ist er der wichtigste Partner für [Aktuell bleiben ohne Pflegeaufwand](Aktuell-bleiben-ohne-Pflegeaufwand.md) und die erste Anlaufstelle für Fragen im Haus.
 
 ## Kontakt
 
