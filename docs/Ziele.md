@@ -6,7 +6,7 @@ Nutze Ziele, wenn du sichtbar machen möchtest, woran gearbeitet wird, wie weit 
 
 Grundlage für den Zielebaum ist die [Strategie](Strategie.md): Aus der hinterlegten Strategie wird in der Phase Strategieentfaltung der Zielebaum abgeleitet.
 
-???+ methode "Methodik: Von der Strategie in die Umsetzung mit EPM und dem soletti Ziele-Management-Prozess"
+??? methode "Methodik: Von der Strategie in die Umsetzung mit EPM und dem soletti Ziele-Management-Prozess"
 
     yonesty folgt grundsätzlich der Methodik des **Enterprise Performance Management (EPM)**. EPM beschreibt den Kreislauf, mit dem eine Organisation ihre Strategie in Ziele übersetzt, die Umsetzung steuert, Ergebnisse misst und daraus lernt.[^epm]
 

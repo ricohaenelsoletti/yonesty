@@ -6,7 +6,7 @@ Prozesse können mit Rollen, Zielen, Anwendungen und weiteren Informationen verk
 
 [Screenshot einfügen: Prozessübersicht der Hammer & Nagel GmbH. Bildunterschrift: Beispiel aus dem Demo-Unternehmen Hammer & Nagel GmbH: Prozesskategorien, Prozessgruppen und Prozesse als strukturierte Übersicht.]
 
-???+ methode "Methodik: Die Methoden dahinter"
+??? methode "Methodik: Die Methoden dahinter"
 
     yonesty ist keine leere Prozessablage. Die Struktur folgt bewährten Methoden des Prozessmanagements.
 
