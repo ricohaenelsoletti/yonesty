@@ -1,5 +1,5 @@
 ---
-description: "Service und Support für yonesty: das soletti-Team im First und Second Level, das Entwicklerteam in Erfurt im Third Level."
+description: "Service und Support für yonesty: das soletti-Team im Second Level, vier Entwickler im Third Level."
 ---
 
 # Service und Support
@@ -10,7 +10,7 @@ description: "Service und Support für yonesty: das soletti-Team im First und Se
 
 - **First Level, soletti-Team:** Erste Anlaufstelle für alle Fragen rund um yonesty, von der Anmeldung über die Bedienung bis zur Methodik.
 - **Second Level, soletti-Team:** Tiefergehende fachliche Fragen, Konfiguration und die Einbettung in die Abläufe deiner Organisation.
-- **Third Level, Entwicklerteam:** Das vierköpfige Entwicklerteam in Erfurt kümmert sich um technische Fragen und die Weiterentwicklung von yonesty.
+- **Third Level, Entwicklerteam:** Vier Entwickler kümmern sich um technische Fragen und die Weiterentwicklung von yonesty.
 
 So kommt jede Frage dort an, wo sie am schnellsten gelöst wird.
 
