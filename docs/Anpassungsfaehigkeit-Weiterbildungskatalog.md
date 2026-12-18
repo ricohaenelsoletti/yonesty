@@ -54,7 +54,7 @@ Im [Feedbackgespräch](Feedbacks.md) wählen Führungskraft und Mitarbeitende ge
 
 Bleibt die Frage: Wer pflegt, wer wann welches Training gemacht hat? Niemand soll Teilnahmebescheinigungen bei HR abgeben müssen, damit dort ein „totes System“ gepflegt wird.
 
-In yonesty schließt die Person ihre Aktivität **selbst ab**. Dann fliegt **Konfetti** über den Bildschirm, weil wieder ein richtiger und wichtiger Schritt gemacht wurde. So bleiben die Daten aktuell, ohne zusätzlichen Pflegeaufwand für HR.
+In yonesty kann die Person ihre Aktivität **selbst abschließen**. Dann fliegt **Konfetti** über den Bildschirm, weil wieder ein richtiger und wichtiger Schritt gemacht wurde. So bleiben die Daten aktuell, ohne zusätzlichen Pflegeaufwand für HR. Alternativ kann der Status auch gemeinsam im Gespräch geändert werden.
 
 ### 6. Wertschätzen und den nächsten Schritt finden
 

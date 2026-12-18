@@ -19,6 +19,22 @@ Damit sind Aktivitätsvorlagen eine wichtige Grundlage für die Anpassungsfähig
     <figcaption>Die Aktivitätenvorlagen als Weiterbildungskatalog von Hammer und Nagel GmbH</figcaption>
 </figure>
 
+??? methode "Methodik: Your next step, der Blumenstrauß und die Freude am Abschluss"
+
+    **Your next step: der nächste ehrliche Schritt**
+
+    Entwicklung scheitert selten an großen Plänen, sondern daran, dass der nächste Schritt fehlt. Deshalb denkt yonesty in **Your next steps**: konkrete, machbare Schritte statt abstrakter Entwicklungsziele. Der Schritt ist **ehrlich**, weil er auf dem sichtbaren Abgleich von Rolle und Person beruht, also auf dem Skill Gap, und nicht auf Bauchgefühl. Mehr dazu unter [Kerngedanke von yonesty](kerngedanke-yonesty.md) und [Fähigkeiten, Erwartungen und Gefühle](Faehigkeiten-Erwartungen-und-Gefuehle.md).
+
+    **Der Katalog als Blumenstrauß**
+
+    Die Aktivitätsvorlagen bilden den Lern- und Entwicklungskatalog der Organisation. Er ist wie ein **Blumenstrauß an Möglichkeiten**: Die Organisation stellt ihn zusammen, und im Feedbackgespräch wählen Person und Führungskraft gemeinsam die passende Blume aus. So passt die Entwicklung zur Person, zur Rolle und zu den Zielen der Organisation. Fehlt eine Blume, wird sie als neue Vorlage in den Strauß aufgenommen. Der Katalog zeigt damit auch, wo neue Angebote entstehen sollten.
+
+    **Gamification und Würdigung: Freude am Abschluss**
+
+    Ist eine Aktivität erledigt, kann die Person sie **selbst abschließen**, und **Konfetti** fliegt über den Bildschirm. Das kleine Spielelement macht Fortschritt sichtbar und hält die Daten ohne Pflegeaufwand aktuell. Alternativ wird der Status gemeinsam im Gespräch geändert.
+
+    Wichtiger als das Konfetti ist die **persönliche Würdigung**: Im nächsten Feedbackgespräch wird der Schritt zuerst wertgeschätzt. Danach geht es um Orientierung: **What's next?** So schließt sich der Kreis: auswählen, lernen, abschließen, würdigen, den nächsten Schritt wählen. Wie das im Alltag aussieht, steht unter [Anpassungsfähig bleiben mit Weiterbildungen](Anpassungsfaehigkeit-Weiterbildungskatalog.md).
+
 ## Wie nutzen die jeweiligen Rollen das Thema Aktivitäten und Your Next Steps typischerweise?
 
 | Tätigkeit | Typisch zuständig | Beschreibung |
@@ -49,4 +65,4 @@ Konkret bestehen Aktivitätsvorlagen aus Titel, Beschreibung, Anbieter oder Quel
 
 ## Endnutzer-Anleitung: Aktivitäten verstehen und bearbeiten
 
-Aktivitäten zeigen dir, welche nächsten Schritte im Feedbackgespräch vereinbart wurden. Öffne eine Aktivität und prüfe, was besprochen wurde, bis wann der Schritt geplant ist und womit die Aktivität verbunden ist. Als Anwender verfolgst du deine Aktivitäten und bereitest dich darauf vor, den aktuellen Stand mit deinem Teamleiter zu besprechen. Der Status wird gemeinsam geändert. Fortschritte können gewürdigt und gefeiert werden. Wenn Schwierigkeiten auftreten, könnt ihr die Aktivität gemeinsam anpassen, verschieben oder neu ausrichten.
+Aktivitäten zeigen dir, welche nächsten Schritte im Feedbackgespräch vereinbart wurden. Öffne eine Aktivität und prüfe, was besprochen wurde, bis wann der Schritt geplant ist und womit die Aktivität verbunden ist. Als Anwender verfolgst du deine Aktivitäten und bereitest dich darauf vor, den aktuellen Stand mit deinem Teamleiter zu besprechen. Ist eine Aktivität erledigt, kannst du sie selbst abschließen, oder ihr ändert den Status gemeinsam im Gespräch. Fortschritte können gewürdigt und gefeiert werden. Wenn Schwierigkeiten auftreten, könnt ihr die Aktivität gemeinsam anpassen, verschieben oder neu ausrichten.
