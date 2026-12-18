@@ -36,17 +36,23 @@ Analog zu den 7 Nutzenhebeln aus der ROI-Betrachtung:
 | --- | :---: | :---: |
 | Zieltransparenz | 1 | 4 |
 | Rollenklärung | 1 | 5 |
+| Prozessklarheit | 1 | 4 |
 | Feedbackkultur | 2 | 4 |
 | Mitarbeiterentwicklung | 2 | 4 |
 | Führungsqualität | 2 | 4 |
 | Organisationsanpassungsfähigkeit | 1 | 4 |
-| **Summe** | **9** | **25** |
+| **Summe** | **10** | **29** |
 
 **Ergebnis:**
 
-- Vorher = 9 Punkte (von max. 30)
-- Nachher = 25 Punkte (von max. 30)
-- **=> +178 % Organisationsreife (BISY-Score)**
+- Vorher = 10 Punkte (von max. 35)
+- Nachher = 29 Punkte (von max. 35)
+- **=> +190 % Organisationsreife (BISY-Score)**
+
+<figure>
+    <img src="/screenshots/yonesty-BISY-Netzdiagramm.svg">
+    <figcaption>Das Netzdiagramm zeigt die fiktive Beispielbewertung: Vorher in Grau, nachher in Magenta. Je größer die Fläche, desto reifer die Organisation.</figcaption>
+</figure>
 
 
 ## Interpretationshilfe
