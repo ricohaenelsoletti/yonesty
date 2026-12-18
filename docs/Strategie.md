@@ -13,6 +13,33 @@ Eine Strategie hat bewusst **kein festes Datenmodell und kein Korsett**. Sie ist
     <figcaption>Die Strategie GLUE 2030 der Hammer und Nagel GmbH: Vision, Marktvision, PESTEL-Analyse, Markt-Thesen und Personas, frei gestaltet mit Text und Bild</figcaption>
 </figure>
 
+??? methode "Methodik: Strategie gemeinsam entwickeln mit Design Thinking, PESTEL und Personas"
+
+    **Design Thinking als Workshop-Format**
+
+    Eine gute Strategie entsteht nicht im Einzelbüro, sondern gemeinsam. Im Workshop nach **Design Thinking** arbeiten Menschen aus verschiedenen Bereichen der Organisation zusammen. Sie verstehen zuerst die Ausgangslage und die Menschen, für die sie etwas schaffen, entwickeln dann Ideen und verdichten diese zu einem klaren Bild. So entsteht die Strategie in **Co-Creation**: Wer mitgestaltet, trägt die Strategie später auch mit.
+
+    **PESTEL: das Umfeld verstehen**
+
+    Die **PESTEL-Analyse** schaut systematisch auf das Umfeld der Organisation, in sechs Blickrichtungen:
+
+    - **Political**, politisch: politische Rahmenbedingungen und Entscheidungen
+    - **Economic**, ökonomisch: wirtschaftliche Entwicklung, Märkte und Kosten
+    - **Social**, gesellschaftlich: gesellschaftliche Trends und Werte
+    - **Technological**, technologisch: neue Technologien und Digitalisierung
+    - **Environmental**, ökologisch: Umwelt, Klima und Nachhaltigkeit
+    - **Legal**, rechtlich: Gesetze und Regulierung
+
+    Aus den Erkenntnissen lassen sich Thesen ableiten, wie sich der Markt entwickelt und was das für die eigene Organisation bedeutet.
+
+    **Personas: die Zielgruppen greifbar machen**
+
+    **Personas** beschreiben die Zielgruppen der Organisation als konkrete, typische Menschen: mit ihren Aufgaben, Bedürfnissen und Herausforderungen. Statt abstrakt über „den Kunden“ zu sprechen, hat das Team ein Gesicht vor Augen. Das schärft die Frage, für wen die Strategie eigentlich Nutzen stiften soll.
+
+    **Und in yonesty?**
+
+    Die Ergebnisse aus dem Workshop, also Vision, PESTEL-Analyse, Thesen und Personas, werden frei mit Text und Bild unter Strategie hinterlegt, wie im Beispiel GLUE 2030 oben. Von dort geht es in die Strategieentfaltung mit dem Zielebaum, siehe [Ziele](Ziele.md).
+
 ## Die Strategie im Ziele-Management-Prozess
 
 Die Strategie ist der Ausgangspunkt für das Ziele-Management in drei Phasen:
