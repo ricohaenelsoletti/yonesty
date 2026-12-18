@@ -1,14 +1,14 @@
 ---
-description: "Service und Support für yonesty: das soletti-Team im Second Level, vier Entwickler im Third Level."
+description: "Service und Support für yonesty: zertifizierte yonesty Navigator beim Kunden im First Level, das soletti-Team im Second Level, vier Entwickler im Third Level."
 ---
 
 # Service und Support
 
-**Hinter yonesty steht ein Team.** yonesty ist ein Produkt von soletti, und der Support ist klar in drei Stufen organisiert.
+**Hinter yonesty steht ein Team.** yonesty ist ein Produkt von soletti. Der Support ist klar in drei Stufen organisiert und beginnt direkt in deiner Organisation.
 
 ## Die drei Support-Stufen
 
-- **First Level, soletti-Team:** Erste Anlaufstelle für alle Fragen rund um yonesty, von der Anmeldung über die Bedienung bis zur Methodik.
+- **First Level, beim Kunden:** Erste Anlaufstelle sind Personen in der eigenen Organisation mit dem Zertifikat **yonesty Navigator**. Sie kennen yonesty und die Abläufe im Haus und helfen bei Fragen von der Anmeldung über die Bedienung bis zur Methodik. Gibt es noch keinen yonesty Navigator, übernimmt gern das soletti-Team.
 - **Second Level, soletti-Team:** Tiefergehende fachliche Fragen, Konfiguration und die Einbettung in die Abläufe deiner Organisation.
 - **Third Level, Entwicklerteam:** Vier Entwickler kümmern sich um technische Fragen und die Weiterentwicklung von yonesty.
 
