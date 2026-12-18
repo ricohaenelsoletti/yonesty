@@ -8,9 +8,9 @@ description: "yonesty Partner und Premium Partner: zertifizierte Beratungshäuse
 
 ## Wer steht hinter yonesty?
 
-yonesty wird von der **RH Beteiligungen UG (haftungsbeschränkt)** entwickelt und betrieben. Sie liefert yonesty an ihre Partner, mit Auftragsverarbeitungsvertrag (AVV), technischen und organisatorischen Maßnahmen (TOM) und allem, was zu einem sicheren Betrieb gehört.
+yonesty wird von der **RHB** entwickelt und betrieben. Sie liefert yonesty an ihre Partner, mit Auftragsverarbeitungsvertrag (AVV), technischen und organisatorischen Maßnahmen (TOM) und allem, was zu einem sicheren Betrieb gehört.
 
-Deinen Vertrag schließt du in der Regel direkt mit deinem **yonesty Partner**. Alternativ kannst du den Vertrag auch direkt mit der RH Beteiligungen UG schließen.
+Deinen Vertrag schließt du in der Regel direkt mit deinem **yonesty Partner**. Alternativ kannst du den Vertrag auch direkt mit der RHB schließen.
 
 ## Zwei Partnerstufen
 
@@ -63,4 +63,4 @@ Dabei unterstützen wir dich mit Onboarding und Dokumentation, damit du dich in 
 
 ## Faire Preise bei allen Partnern
 
-Die [Preise und Pakete](Preise-und-Pakete.md) gelten bei allen Partnern gleich. Die RH Beteiligungen UG prüft regelmäßig, ob das gewählte Paket noch zur Größe und zum Bedarf deiner Organisation passt. So wächst dein Paket mit, wenn deine Organisation wächst.
+Die [Preise und Pakete](Preise-und-Pakete.md) gelten bei allen Partnern gleich. Die RHB prüft regelmäßig, ob das gewählte Paket noch zur Größe und zum Bedarf deiner Organisation passt. So wächst dein Paket mit, wenn deine Organisation wächst.

@@ -6,7 +6,7 @@ description: "Schritt für Schritt: Yona als Konnektor in Claude einrichten, mit
 
 **Einrichtung Version 1 (API-Token)**
 
-> Stand: Dezember 2026 · yonesty, eine Marke der RH Beteiligungen UG
+> Stand: Dezember 2026 · yonesty, eine Marke der RHB
 > Version 1: Anmeldung per API-Token im Request-Header. Yona arbeitet vor allem lesend, ausgewählte Aktivitäten auch schreibend.
 > Version 2 (geplant): Benutzeranmeldung mit Authentifizierung und MFA.
 

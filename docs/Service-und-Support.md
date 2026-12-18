@@ -4,7 +4,7 @@ description: "Service und Support für yonesty: zertifizierte yonesty Navigator 
 
 # Service und Support
 
-**Hinter yonesty steht ein Team.** yonesty wird von der RH Beteiligungen UG entwickelt und über zertifizierte [yonesty Partner](Partner.md) eingesetzt. Der Support ist klar in drei Stufen organisiert und beginnt direkt in deiner Organisation.
+**Hinter yonesty steht ein Team.** yonesty wird von der RHB entwickelt und über zertifizierte [yonesty Partner](Partner.md) eingesetzt. Der Support ist klar in drei Stufen organisiert und beginnt direkt in deiner Organisation.
 
 ## Die drei Support-Stufen
 
