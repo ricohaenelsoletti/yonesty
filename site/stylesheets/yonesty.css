@@ -1,0 +1,251 @@
+/* ===========================================================
+   YONESTY DESIGN SYSTEM
+   GitHub-Wiki inspirierter Look
+   =========================================================== */
+
+
+/* -----------------------------------------------------------
+   FARBEN
+   ----------------------------------------------------------- */
+
+/* Akzentfarbe für Links und aktive Navigation */
+:root {
+  --md-accent-fg-color: #B5B4B4;
+  --md-primary-fg-color: #B814A0;
+}
+
+
+
+/* -----------------------------------------------------------
+   FLIESSTEXT
+   ----------------------------------------------------------- */
+
+/* Grundschriftgröße der gesamten Dokumentation
+   GitHub-Wiki-ähnlich sehr kompakt */
+.md-typeset {
+  font-size: 0.60rem;
+  color: #333333;
+}
+
+/* Zeilenabstand Fließtext */
+.md-typeset p {
+  line-height: 1.45;
+}
+
+/* Listen */
+.md-typeset li {
+  line-height: 1.45;
+}
+
+
+/* -----------------------------------------------------------
+   H1 wie im GitHub Wiki
+   ----------------------------------------------------------- */
+
+/* Hauptüberschrift */
+.md-typeset h1 {
+
+  /* GitHub Schriftfarbe */
+  color: #24292f;
+
+  /* Schriftgröße */
+  font-size: 1.45rem;
+
+  /* Schriftstärke */
+  font-weight: 500;
+
+  /* Abstand zwischen Text und Linie */
+  padding-bottom: 0.3rem;
+
+  /* Graue Trennlinie */
+  border-bottom: 1px solid #d0d7de;
+
+  /* Abstand zum folgenden Inhalt */
+  margin-bottom: 1rem;
+
+  /* Kein zusätzlicher Abstand oben */
+  margin-top: 0;
+}
+
+
+/* -----------------------------------------------------------
+   H2 wie im GitHub Wiki
+   ----------------------------------------------------------- */
+
+.md-typeset h2 {
+
+  /* GitHub Schriftfarbe */
+  color: #24292f;
+
+  /* Schriftgröße */
+  font-size: 1.00rem;
+
+  /* Schriftstärke */
+  font-weight: 400;
+
+  /* Abstand zwischen Text und Linie */
+  padding-bottom: 0.25rem;
+
+  /* Graue Trennlinie */
+  border-bottom: 1px solid #d8dee4;
+
+  /* Abstand oberhalb */
+  margin-top: 2rem;
+
+  /* Abstand unterhalb */
+  margin-bottom: 1rem;
+}
+
+
+/* -----------------------------------------------------------
+   H3
+   ----------------------------------------------------------- */
+
+.md-typeset h3 {
+
+  color: #24292f;
+
+  font-size: 0.90rem;
+
+  font-weight: 400;
+
+  margin-top: 1.5rem;
+}
+
+
+/* -----------------------------------------------------------
+   AUFZÄHLUNGEN WIE IM GITHUB WIKI
+   ----------------------------------------------------------- */
+
+.md-typeset ul {
+
+  /* Klassische Bullet Points */
+  list-style-type: disc;
+
+  /* Linkseinzug */
+  padding-left: 1.5rem;
+}
+
+.md-typeset li {
+
+  /* Kompakter Zeilenabstand */
+  line-height: 1.45;
+
+  /* Abstand zwischen Punkten */
+  margin-bottom: 0.15rem;
+}
+
+/* Farbe der Bullet Points */
+.md-typeset ul li::marker {
+  color: #24292f;
+}
+
+
+/* -----------------------------------------------------------
+   LINKS
+   ----------------------------------------------------------- */
+
+/* Standard Links */
+.md-typeset a {
+  color: #B814A0;
+}
+
+/* Hover-Farbe */
+.md-typeset a:hover {
+  color: #941080;
+}
+
+
+/* -----------------------------------------------------------
+   NAVIGATION
+   ----------------------------------------------------------- */
+
+/* Schriftgröße der Navigation */
+.md-nav {
+  font-size: 0.60rem;
+}
+
+/* Linke Sidebar */
+.md-sidebar {
+  font-size: 0.60rem;
+}
+
+/* Aktiver Menüpunkt */
+.md-nav__link--active {
+  color: #B814A0;
+  font-weight: 500;
+}
+
+
+/* -----------------------------------------------------------
+   TABELLEN
+   ----------------------------------------------------------- */
+
+.md-typeset table {
+  font-size: 0.80rem;
+}
+
+
+/* -----------------------------------------------------------
+   SUCHFELD
+   ----------------------------------------------------------- */
+
+.md-search__input {
+  font-size: 0.60rem;
+}
+
+
+/* -----------------------------------------------------------
+   CODEBLÖCKE
+   ----------------------------------------------------------- */
+
+.md-typeset code {
+  font-size: 0.78rem;
+}
+
+
+/* -----------------------------------------------------------
+   BILDER
+   ----------------------------------------------------------- */
+
+/* Eckige Ecken */
+.md-typeset figure {
+  display: block;
+  width: 100%;
+  margin: 1rem 0;
+  padding: 0;
+  box-sizing: border-box;
+  margin-left: 0;
+}
+
+.md-typeset figcaption {
+    display: block;
+    width: 100%;
+    text-align: left;
+    color: #57606a;
+    font-style: italic;
+    font-size: 0.55rem;
+    margin-top: 0.25rem;
+    margin-left: 0;
+}
+
+.md-typeset figcaption::before {
+  content: "Abbildung: ";
+}
+/* -----------------------------------------------------------
+   FOOTER
+   ----------------------------------------------------------- */
+
+/* Dezente Linie oberhalb des Footers */
+.md-footer {
+  border-top: 1px solid #d8dee4;
+}
+
+/* Methodik-Kasten: kennzeichnet Methode statt Tool-Funktion */
+:root { --md-admonition-icon--methode: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16h-2v-1H8v1H6v-1H2v5h20v-5h-4zm2-8h-3V6c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v4h4v-2h2v2h8v-2h2v2h4v-4c0-1.1-.9-2-2-2zm-5 0H9V6h6z"/></svg>'); }
+.md-typeset .admonition.methode, .md-typeset details.methode { border: 1px solid #B814A0; background-color: #f4f5f7; }
+.md-typeset .methode > .admonition-title, .md-typeset .methode > summary { background-color: #e6e8ec; color: #1f2d3a; }
+.md-typeset .methode > .admonition-title::before, .md-typeset .methode > summary::before { background-color: #6b7280; -webkit-mask-image: var(--md-admonition-icon--methode); mask-image: var(--md-admonition-icon--methode); }
+
+/* Bilder mit runden Ecken wie die Methodik-Kästen */
+.md-typeset img { border-radius: .4rem; border: 1px solid #B814A0; }
