@@ -246,3 +246,6 @@
 .md-typeset .admonition.methode, .md-typeset details.methode { border: 1px solid #B814A0; background-color: #f4f5f7; }
 .md-typeset .methode > .admonition-title, .md-typeset .methode > summary { background-color: #e6e8ec; color: #1f2d3a; }
 .md-typeset .methode > .admonition-title::before, .md-typeset .methode > summary::before { background-color: #6b7280; -webkit-mask-image: var(--md-admonition-icon--methode); mask-image: var(--md-admonition-icon--methode); }
+
+/* Bilder mit runden Ecken wie die Methodik-Kästen */
+.md-typeset img { border-radius: .4rem; }
