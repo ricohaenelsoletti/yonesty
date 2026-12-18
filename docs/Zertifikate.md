@@ -20,6 +20,11 @@ Der yonesty Navigator ist der **sichere Poweruser** von yonesty in der eigenen O
 
 Vor allem sorgt der yonesty Navigator dafür, dass der **Datenstand nicht veraltet**. Er ist die erste Anlaufstelle für Fragen im Haus, also der First Level im [Service und Support](Service-und-Support.md).
 
+<figure>
+    <img src="/screenshots/yonesty-Zertifikat-Stufe-1-Vorlage.png">
+    <figcaption>Vorlage des Zertifikats yonesty Navigator im Format 30 × 30 cm</figcaption>
+</figure>
+
 ## Stufe 2: yonesty Navigator+
 
 **Dauer:** zusätzlich 0,5 Tag, aufbauend auf dem yonesty Navigator
@@ -31,6 +36,11 @@ Der yonesty Navigator+ kann zusätzlich alles, was zur **Administration** von yo
 - Mitarbeitende synchronisieren, siehe [Microsoft Azure Synchronisation Personen](Administration.md)
 - Yona über MCP mit KI-Umgebungen wie Claude, ChatGPT oder Copilot verbinden, siehe [Yona in Claude einrichten](Claude-Einrichtung.md)
 - andere Systeme über die API anbinden, siehe [Yona, MCP und API](MCP.md)
+
+<figure>
+    <img src="/screenshots/yonesty-Zertifikat-Stufe-2-Vorlage.png">
+    <figcaption>Vorlage des Zertifikats yonesty Navigator+ im Format 30 × 30 cm</figcaption>
+</figure>
 
 ## Stufe 3: Certified Digital Transformation Navigator
 
@@ -60,5 +70,10 @@ Der Certified Digital Transformation Navigator versteht nicht nur yonesty, sonde
 3. **Transformieren:** Zielemanagement, OKRs und Umsetzungsplanung
 
 **Abschluss:** Für das Zertifikat setzt jede Person ein Transformationsthema im eigenen Unternehmen um und stellt es einige Wochen nach dem Training in der Gruppe vor, mit Feedback.
+
+<figure>
+    <img src="/screenshots/yonesty-Zertifikat-Stufe-3-Vorlage.png">
+    <figcaption>Vorlage des Zertifikats Certified Digital Transformation Navigator im Format 30 × 30 cm</figcaption>
+</figure>
 
 Termine, Orte und alle Details stehen auf der Seite [Certified Digital Transformation Navigator](https://www.soletti-consulting.com/trainings/certified-digital-transformation-navigator/) der soletti consulting AG.
