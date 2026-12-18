@@ -6,6 +6,28 @@ Nutze Ziele, wenn du sichtbar machen möchtest, woran gearbeitet wird, wie weit 
 
 Grundlage für den Zielebaum ist die [Strategie](Strategie.md): Aus der hinterlegten Strategie wird in der Phase Strategieentfaltung der Zielebaum abgeleitet.
 
+## Von der Strategie in die Umsetzung: EPM und der soletti Ziele-Management-Prozess
+
+yonesty folgt grundsätzlich der Methodik des **Enterprise Performance Management (EPM)**. EPM beschreibt den Kreislauf, mit dem eine Organisation ihre Strategie in Ziele übersetzt, die Umsetzung steuert, Ergebnisse misst und daraus lernt.
+
+<figure>
+    <img src="/screenshots/yonesty-EPM-Kreislauf.svg">
+    <figcaption>Der EPM-Kreislauf mit den drei Phasen des soletti Ziele-Management-Prozesses</figcaption>
+</figure>
+
+In konkreter Form setzen wir EPM mit dem **soletti Ziele-Management-Prozess** um. Er besteht aus drei Phasen:
+
+1. **Strategieentwicklung:** Wo stehen wir, wohin wollen wir, und wie kommen wir dahin? Diese Phase ist meist noch ein kreativer Prozess, zum Beispiel in Interviews, Workshops oder Co-Creation-Formaten. Das Ergebnis wird in yonesty unter [Strategie](Strategie.md) hinterlegt.
+2. **Strategieentfaltung:** Aus der Strategie wird der **Zielebaum** aufgestellt, von den strategischen Initiativen über Handlungsfelder bis zu den Team-Zielen mit Key Results. Hier wird yonesty stark: Jedes Ziel hängt sichtbar an der Strategie, hat Verantwortliche, Zeitraum und Messwerte.
+3. **Strategieumsetzung:** Die Ziele werden in Aktivitäten umgesetzt, der Fortschritt wird regelmäßig gemessen und besprochen. yonesty zeigt live, wo es gut läuft und wo nachgesteuert werden muss. Die Erkenntnisse fließen in den nächsten Zyklus.
+
+So entsteht ein roter Faden: Jede Aktivität lässt sich über Key Result, Ziel, Handlungsfeld und Initiative bis zur Vision zurückverfolgen.
+
+**In yonesty-Einführungsprojekten** kommt das **soletti Playbook Ziele-Management** zum Einsatz. Es beschreibt Begriffe, Logiken und den Takt des Prozesses und hilft, ihn Schritt für Schritt in der Organisation zu verankern.
+
+**Frei nutzbar:** Die Ziele in yonesty sind nicht an diese Methodik gebunden. Du kannst sie genauso für reines **OKR** (Objectives and Key Results) oder für einfache Team- und persönliche Ziele nutzen.
+
+
 <figure>
     <img src="/screenshots/yonesty-Ziele.png">
     <figcaption>Die Hammer und Nagel GmbH Ziele im Überblick (Baumstruktur)</figcaption>
