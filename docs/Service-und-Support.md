@@ -8,7 +8,7 @@ description: "Service und Support für yonesty: zertifizierte yonesty Navigator 
 
 ## Die drei Support-Stufen
 
-- **First Level, beim Kunden:** Erste Anlaufstelle sind Personen in der eigenen Organisation mit dem Zertifikat **yonesty Navigator**. Sie kennen yonesty und die Abläufe im Haus und helfen bei Fragen von der Anmeldung über die Bedienung bis zur Methodik. Gibt es noch keinen yonesty Navigator, übernimmt gern das soletti-Team.
+- **First Level, beim Kunden:** Erste Anlaufstelle sind Personen in der eigenen Organisation mit dem Zertifikat **yonesty Navigator**. Sie kennen yonesty und die Abläufe im Haus und helfen bei Fragen von der Anmeldung über die Bedienung bis zur Methodik. Gibt es noch keinen yonesty Navigator, übernimmt gern das soletti-Team. Wie man yonesty Navigator wird, steht unter [Zertifikate](Zertifikate.md).
 - **Second Level, soletti-Team:** Tiefergehende fachliche Fragen, Konfiguration und die Einbettung in die Abläufe deiner Organisation.
 - **Third Level, Entwicklerteam:** Vier Entwickler kümmern sich um technische Fragen und die Weiterentwicklung von yonesty.
 
