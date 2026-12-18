@@ -73,7 +73,7 @@ Der Certified Digital Transformation Navigator versteht nicht nur yonesty, sonde
 
 <figure>
     <img src="/screenshots/yonesty-Zertifikat-Stufe-3-Vorlage.png">
-    <figcaption>Vorlage des Zertifikats Certified Digital Transformation Navigator im Format 30 × 30 cm</figcaption>
+    <figcaption>Vorlage des soletti-Zertifikats Certified Digital Transformation Navigator im Format 30 × 30 cm</figcaption>
 </figure>
 
 Termine, Orte und alle Details stehen auf der Seite [Certified Digital Transformation Navigator](https://www.soletti-consulting.com/trainings/certified-digital-transformation-navigator/) der soletti consulting AG.
