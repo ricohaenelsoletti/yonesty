@@ -10,7 +10,7 @@ description: "Zertifikate rund um yonesty in drei Stufen: yonesty Navigator, yon
 |---|---|---|---|---|
 | 1 | yonesty Navigator | 1 Tag | kostenlos | Sicherer Poweruser in yonesty |
 | 2 | yonesty Navigator+ | zusätzlich 0,5 Tag | kostenlos | Administration von yonesty |
-| 3 | Certified Digital Transformation Navigator | 3 Tage | 3.690 EUR je teilnehmender Person | Digitale Transformation gestalten und in yonesty umsetzen |
+| 3 | Certified Digital Transformation Navigator | 3 Tage | 3.690 EUR netto zzgl. MwSt. je teilnehmender Person | Digitale Transformation gestalten und in yonesty umsetzen |
 
 ## Stufe 1: yonesty Navigator
 
@@ -44,7 +44,7 @@ Der yonesty Navigator+ kann zusätzlich alles, was zur **Administration** von yo
 
 ## Stufe 3: Certified Digital Transformation Navigator
 
-**Dauer:** 3 Tage · **Kosten:** 3.690 EUR je teilnehmender Person
+**Dauer:** 3 Tage · **Kosten:** 3.690 EUR netto zzgl. MwSt. je teilnehmender Person
 
 Der Certified Digital Transformation Navigator versteht nicht nur yonesty, sondern die **Dimensionen der digitalen Transformation**, und kann sie in yonesty umsetzen. Zertifiziert wird die Transformationskompetenz, nicht die Bedienung der Software. Das Training ist ein Angebot der soletti consulting AG.
 
