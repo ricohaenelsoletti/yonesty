@@ -26,7 +26,7 @@ Die Pakete S, M und L gelten für die yonesty Cloud. yonesty Private Cloud und y
 
 ## Verfügbarkeit, Backups und Wiederherstellung
 
-- **Verfügbarkeit:** In der yonesty Cloud und der yonesty Private Cloud liegt die Verfügbarkeit bei 95 % im Jahresmittel, wie in den [AGB und Mietbedingungen](AGB.md) beschrieben.
+- **Verfügbarkeit:** In der yonesty Cloud und der yonesty Private Cloud strebt der Anbieter eine Verfügbarkeit von 95 % im Jahresmittel an, wie in den [AGB und Mietbedingungen](AGB.md) beschrieben.
 - **Backups:** In der yonesty Cloud und der yonesty Private Cloud werden Backups eine Woche lang aufbewahrt und danach überschrieben.
 - **Wiederherstellung:** In der Regel innerhalb eines Werktages.
 

@@ -62,7 +62,7 @@ Die Organisation legt Aufbewahrungsfristen selbst fest, zum Beispiel in der Betr
 Scheiden Mitarbeitende aus, werden sie durch die Deaktivierung in Microsoft Entra automatisch auch in yonesty deaktiviert. HR entscheidet dann, welche Daten noch erhalten bleiben müssen. Abgeschlossene Feedbackgespräche liegen in der Regel ohnehin als PDF in der Personalakte.
 
 **14. Was passiert nach Vertragsende?**
-Bei der yonesty Cloud und der yonesty Private Cloud werden alle Kundendaten sicher gelöscht oder auf Wunsch in einem gängigen Format herausgegeben, siehe [AGB und Mietbedingungen](AGB.md). Bei yonesty On-Premises löscht die Organisation yonesty selbst.
+Bei der yonesty Cloud und der yonesty Private Cloud exportiert die Organisation ihre Daten vorher jederzeit selbst und kostenlos, zum Beispiel über die API. Auf Anfrage gibt es einen Datenbankexport nach Aufwand. Danach werden alle Kundendaten sicher gelöscht, siehe [AGB und Mietbedingungen](AGB.md). Bei yonesty On-Premises löscht die Organisation yonesty selbst.
 
 ## F. Rechte der Betroffenen
 

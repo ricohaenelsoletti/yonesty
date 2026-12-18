@@ -1,71 +1,61 @@
 # Allgemeine Geschäfts- und Mietbedingungen
 
-## 1. Allgemeine Geschäftsbedingungen (AGB)
+Diese Bedingungen gelten einheitlich, egal ob du yonesty über deinen [yonesty Partner](Partner.md) oder direkt bei der RHB mietest.
 
-### 1.1 Geltungsbereich
+## 1. Geltungsbereich und Anbieter
 
-Diese Allgemeinen Geschäftsbedingungen (nachfolgend „AGB“) gelten für alle Verträge, die zwischen der RH Beteiligungen UG (haftungsbeschränkt), Anbieterin der Marke yonesty (nachfolgend „Anbieter“), und dem Kunden abgeschlossen werden. Abweichende Bedingungen des Kunden werden nicht anerkannt, es sei denn, der Anbieter stimmt ihrer Geltung ausdrücklich schriftlich zu.
+Diese Allgemeinen Geschäfts- und Mietbedingungen (nachfolgend „AGB“) gelten für alle Verträge über die Nutzung der yonesty App und die zugehörigen Leistungen zwischen dem Anbieter und dem Kunden.
 
-### 1.2 Vertragsgegenstand
+Anbieter ist der Vertragspartner des Kunden. Das ist entweder die RH Beteiligungen UG (haftungsbeschränkt), Inhaberin der Marke yonesty (nachfolgend „RHB“), oder ein yonesty Partner, der diese AGB im eigenen Namen verwendet. Wer Anbieter ist, ergibt sich aus dem Angebot.
 
-Der Anbieter stellt Softwareprodukte und Dienstleistungen bereit, die dem Kunden zur Nutzung zur Verfügung gestellt werden. Die genaue Beschreibung der Produkte und Dienstleistungen ergibt sich aus den jeweiligen Leistungsbeschreibungen auf der Website oder in den individualisierten Angeboten.
+Leistungen, die nur die RHB als Herstellerin der yonesty App erbringen kann, insbesondere den Betrieb der yonesty Cloud und der yonesty Private Cloud, Updates und Bugfixes sowie den Third-Level-Support, erbringt die RHB für den Anbieter.
 
-### 1.3 Vertragsschluss
+Abweichende Bedingungen des Kunden werden nicht anerkannt, es sei denn, der Anbieter stimmt ihrer Geltung ausdrücklich schriftlich zu.
 
-Der Vertrag kommt zustande, wenn der Kunde das Angebot des Anbieters durch Anklicken des Buttons „Kostenpflichtig bestellen“ oder durch schriftliche Annahme eines individuellen Angebots bestätigt.
+## 2. Vertragsgegenstand
 
-### 1.4 Preise und Zahlungsbedingungen
+Der Anbieter stellt dem Kunden die yonesty App zur Nutzung in einem der folgenden [Betriebsmodelle](Betriebsmodelle.md) zur Verfügung: yonesty Cloud, yonesty Private Cloud oder yonesty On-Premises. Dazu kommen die im Angebot vereinbarten Dienstleistungen. Der genaue Leistungsumfang ergibt sich aus der Leistungsbeschreibung im Angebot.
+
+## 3. Vertragsschluss
+
+Der Vertrag kommt zustande, wenn der Kunde ein Angebot des Anbieters schriftlich annimmt.
+
+## 4. Preise und Zahlungsbedingungen
 
 Alle Preise verstehen sich netto zzgl. der jeweils gültigen gesetzlichen Mehrwertsteuer. Die Rechnungsstellung erfolgt monatlich im Voraus. Der Kunde ist verpflichtet, den Rechnungsbetrag innerhalb von 14 Tagen nach Zugang der Rechnung und spätestens zum 1. des jeweiligen Nutzungsmonats ohne Abzüge zu begleichen.
 
-### 1.5 Rechte und Pflichten des Kunden
+## 5. Nutzungsrechte
 
-Der Kunde erhält ein einfaches, nicht übertragbares Nutzungsrecht an der Software für die Vertragslaufzeit. Der Kunde verpflichtet sich, die Software nur im Rahmen der vertraglich vereinbarten Zwecke zu nutzen und unbefugten Dritten keinen Zugang zu gewähren.
+Der Kunde erhält ein einfaches, nicht übertragbares Recht zur Nutzung der yonesty App für die Dauer des Vertrags. Der Kunde nutzt die yonesty App nur im Rahmen der vertraglich vereinbarten Zwecke und gewährt unbefugten Dritten keinen Zugang. Änderungen, Kopien oder eine Weitergabe der Software an Dritte sind ohne vorherige schriftliche Zustimmung des Anbieters nicht gestattet.
 
-### 1.6 Verfügbarkeit und Haftung
+## 6. Verfügbarkeit, Support und Updates
 
-Der Anbieter bemüht sich, eine Verfügbarkeit der Software von 95 % im Jahresmittel sicherzustellen. Bei unvermeidbaren technischen Störungen haftet der Anbieter lediglich im Rahmen der gesetzlichen Vorschriften und nur für Vorsatz und grobe Fahrlässigkeit.
+In der yonesty Cloud und der yonesty Private Cloud bemüht sich der Anbieter, eine Verfügbarkeit von 95 % im Jahresmittel sicherzustellen. Bei yonesty On-Premises ist der Kunde für die Betriebssicherheit selbst verantwortlich.
 
-### 1.7 Datenschutz und Vertraulichkeit
+Supportleistungen werden gemäß den im Angebot definierten Reaktionszeiten erbracht.
 
-Der Anbieter verpflichtet sich, personenbezogene Daten des Kunden ausschließlich im Rahmen der gesetzlichen Bestimmungen zu verarbeiten. Näheres regelt die Datenschutzerklärung. Beide Parteien verpflichten sich zur Vertraulichkeit hinsichtlich aller im Rahmen des Vertrags bekannt gewordenen Informationen.
+In der yonesty Cloud und der yonesty Private Cloud stellt der Anbieter regelmäßige Updates und Bugfixes bereit. Bei yonesty On-Premises verpflichtet sich der Kunde zu regelmäßigen Updates, die er selbständig durchführt oder vom Anbieter kostenpflichtig durchführen lässt.
 
-### 1.8 Vertragslaufzeit und Kündigung
+## 7. Haftung
 
-Der Vertrag wird für eine Mindestlaufzeit von 6 Monaten abgeschlossen. Er verlängert sich automatisch um weitere 6 Monate wenn er nicht mit einer Frist von 3 Monaten zum Ende der jeweiligen Laufzeit schriftlich gekündigt wird.
+Bei unvermeidbaren technischen Störungen haftet der Anbieter lediglich im Rahmen der gesetzlichen Vorschriften und nur für Vorsatz und grobe Fahrlässigkeit.
 
-### 1.9 Schlussbestimmungen
+## 8. Datenschutz, Sicherheit und Vertraulichkeit
+
+Der Anbieter verpflichtet sich zur Einhaltung der Datenschutz-Grundverordnung (DSGVO) und anderer anwendbarer Datenschutzgesetze und verarbeitet personenbezogene Daten des Kunden ausschließlich im Rahmen der gesetzlichen Bestimmungen. Näheres regelt die Datenschutzerklärung. Der Kunde ist für die Einhaltung datenschutzrechtlicher Vorschriften bei der Nutzung der yonesty App eigenverantwortlich.
+
+Beide Parteien verpflichten sich zur Vertraulichkeit hinsichtlich aller im Rahmen des Vertrags bekannt gewordenen Informationen.
+
+## 9. Vertragslaufzeit und Kündigung
+
+Der Vertrag wird für eine Mindestlaufzeit von 6 Monaten abgeschlossen. Er verlängert sich automatisch um weitere 6 Monate, wenn er nicht mit einer Frist von 3 Monaten zum Ende der jeweiligen Laufzeit schriftlich gekündigt wird. Das Recht zur außerordentlichen Kündigung aus wichtigem Grund bleibt unberührt.
+
+## 10. Daten bei Vertragsende
+
+Deine Daten gehören dir. In der yonesty Cloud und der yonesty Private Cloud kann der Kunde seine Daten während der Vertragslaufzeit jederzeit selbst und kostenlos exportieren, zum Beispiel über die Oberfläche oder die API. Auf Anfrage stellt der Anbieter zusätzlich einen Datenbankexport bereit, der nach Aufwand vergütet wird. Nach Beendigung des Vertragsverhältnisses löscht der Anbieter alle Kundendaten sicher.
+
+Bei yonesty On-Premises verpflichtet sich der Kunde, nach Beendigung des Vertragsverhältnisses alle Installationen der yonesty App zu löschen.
+
+## 11. Schlussbestimmungen
 
 Es gilt das Recht der Bundesrepublik Deutschland. Gerichtsstand für alle Streitigkeiten aus diesem Vertrag ist der Sitz des Anbieters. Sollten einzelne Bestimmungen dieser AGB unwirksam sein, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt.
-
-## 2. Mietbedingungen
-
-### 2.1 Vertragsgegenstand
-
-Der Anbieter stellt dem Kunden die Software yonesty App zur Nutzung in folgenden Betriebsmodellen zur Verfügung: Cloud, On-Premises und Private Cloud. Der genaue Leistungsumfang ergibt sich aus der jeweiligen Leistungsbeschreibung im Angebot.
-
-### 2.2 Nutzungsrechte
-
-Der Kunde erhält ein nicht exklusives, nicht übertragbares Recht zur Nutzung der Software für die Dauer des Vertrags. Änderungen, Kopien oder eine Weitergabe der Software an Dritte sind ohne vorherige schriftliche Zustimmung des Anbieters nicht gestattet.
-
-### 2.3 Verfügbarkeit und Support
-
-Der Anbieter gewährleistet eine Verfügbarkeit der Software von 95 % im Jahresmittel im Cloud-Modell. Für das On-Premises-Modell ist der Kunde für die Betriebssicherheit selbst verantwortlich. Supportleistungen werden gemäß den im Angebot definierten Reaktionszeiten erbracht.
-
-### 2.4 Wartung und Updates
-
-Im Cloud-Modell und Private-Cloud-Modell stellt der Anbieter regelmäßige Updates und Bugfixes bereit. Im On-Premises-Modell verpflichtet sich der Kunde zu regelmäßigen Updates, die er selbständig durchführt oder vom Anbieter (kostenpflichtig) durchführen lässt.
-
-### 2.5 Datenschutz und Sicherheit
-
-Der Anbieter verpflichtet sich zur Einhaltung der Datenschutz-Grundverordnung (DSGVO) und anderer anwendbarer Datenschutzgesetze. Der Kunde ist für die Einhaltung datenschutzrechtlicher Vorschriften bei der Nutzung der Software eigenverantwortlich.
-
-### 2.6 Vertragslaufzeit und Kündigung
-
-Die Mietdauer beträgt 6 Monate und verlängert sich automatisch, sofern der Vertrag nicht mit einer Frist von 3 Monaten schriftlich gekündigt wird. Das Recht zur außerordentlichen Kündigung aus wichtigem Grund bleibt unberührt.
-
-### 2.7 Beendigung des Vertragsverhältnisses
-
-Nach Beendigung des Vertragsverhältnisses verpflichtet sich der Anbieter im Fall des Cloud-Betriebsmodells, alle Kundendaten sicher zu löschen oder dem Kunden auf dessen Wunsch und Kosten in einem gängigen Format zur Verfügung zu stellen.
-
-Nach Beendigung des Vertragsverhältnisses verpflichtet sich der Kunde im Fall des On Premise Betriebsmodells, alle yonesty Apps zu löschen.
