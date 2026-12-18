@@ -6,8 +6,32 @@ Der Sinn jedes Feedbackgesprächs ist es, ehrlich Feedback zu geben, Erfolge zu 
 
 <figure>
     <img src="/screenshots/yonesty-Feedbacks.png">
-    <figcaption>Die Übersicht aller Feedbacks der angemeldeten PErson</figcaption>
+    <figcaption>Die Übersicht aller Feedbacks der angemeldeten Person</figcaption>
 </figure>
+
+??? methode "Methodik: Gespräche entlang des Mitarbeiter-Lebenszyklus"
+
+    Es gibt nicht das eine Mitarbeitergespräch. Feedbackvorlagen sind in yonesty **frei definierbar**, so dass jede Organisation für jeden Anlass das passende Format hat. Die Feedbacktypen folgen dem **Mitarbeiter-Lebenszyklus** (Employee Lifecycle): vom Ankommen über die Entwicklung bis zum Abschied.
+
+    **Typische Gesprächsformate**
+
+    | Gesprächsformat | Wofür es da ist | Feedbacktyp |
+    |---|---|---|
+    | Onboarding-Feedback | Wie gut ist der Start gelungen? Was braucht die neue Person noch? | Onboarding |
+    | Probezeit-Gespräch | Passen Person, Rolle und Organisation zusammen? Gemeinsame Entscheidung vor Ende der Probezeit. | Onboarding |
+    | Feedbackgespräch | Regelmäßiger, offener Austausch über Leistung, Zusammenarbeit und nächste Schritte. | Beziehung |
+    | 360°-Feedback | Rückmeldung aus mehreren Blickwinkeln: Führungskraft, Kolleginnen und Kollegen, Mitarbeitende, gegebenenfalls Kunden. | Beziehung |
+    | Jahres-/Zielvereinbarungsgespräch (Performance Review) | Rückblick auf das Jahr und Vereinbarung der Ziele für den nächsten Zyklus. | Entwicklung |
+    | Karrieregespräch | Wohin möchte sich die Person entwickeln, und wie passt das zum Bedarf der Organisation? | Entwicklung |
+    | Kompetenzbeurteilung | Einschätzung der Fähigkeiten, die eine Rolle braucht, als Grundlage für gezielte Weiterbildung. | Entwicklung |
+    | Austrittsgespräch | Was lernt die Organisation aus dem Abschied? Ehrliche Rückmeldung zum Schluss. | Offboarding |
+
+    **Die Methoden in den Gesprächen**
+
+    - **Zielvereinbarung (Management by Objectives):** Im Jahres-/Zielvereinbarungsgespräch werden persönliche Ziele aus den Zielen der Organisation abgeleitet. In yonesty hängen sie sichtbar am Zielebaum, siehe [Ziele](Ziele.md).
+    - **360°-Feedback:** Mehrere Perspektiven ergeben ein vollständigeres Bild als die Sicht einer einzelnen Führungskraft.
+    - **Kompetenzmanagement:** Die Kompetenzbeurteilung nutzt die Fähigkeiten, die an den Rollen hinterlegt sind, siehe [Fähigkeiten, Erwartungen und Gefühle](Faehigkeiten-Erwartungen-und-Gefuehle.md). Daraus ergeben sich passende Weiterbildungen, siehe [Anpassungsfähig bleiben mit Weiterbildungen](Anpassungsfaehigkeit-Weiterbildungskatalog.md).
+    - **Your next step with honesty:** Jedes Gespräch endet möglichst mit einem konkreten nächsten Schritt als Aktivität in yonesty.
 
 ## Wie nutzen die jeweiligen Rollen das Thema Feedbackgespräche typischerweise?
 
