@@ -24,6 +24,6 @@ So gibt es keinen Lock-in. Kunden bleiben bei yonesty, weil es ihnen jeden Tag n
 
 ## Wo die Daten liegen
 
-Apps und Daten sind bei der Keyweb AG gehostet, ausschließlich in TÜV-zertifizierten Rechenzentren in Deutschland, mit Datenschutz nach DSGVO.
+Apps und Daten sind bei der Keyweb AG gehostet, ausschließlich in TÜV-zertifizierten Rechenzentren in Deutschland, mit Datenschutz nach DSGVO. Alternativ kann yonesty auch im eigenen Netzwerk betrieben werden, siehe [Betriebsmodelle](Betriebsmodelle.md).
 
 Wer hinter yonesty steht und wie der Support organisiert ist, steht unter [Service und Support](Service-und-Support.md).
