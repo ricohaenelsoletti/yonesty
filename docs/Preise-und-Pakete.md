@@ -29,9 +29,9 @@ Jedes Paket enthält fünf Bausteine:
 | **L** | Größerer Mittelstand | rund 200 Mitarbeitende | 2.000 EUR |
 | **Custom** | Individuelle Vereinbarungen, zum Beispiel für große Organisationen oder besondere Anforderungen | nach Bedarf | nach Vereinbarung |
 
-Alle Preise netto zzgl. MwSt. Die Zahl der Mitarbeitenden ist ein Orientierungswert, keine Grenze pro Kopf.
+Alle Preise netto zzgl. MwSt. Die Zahl der Mitarbeitenden ist ein Orientierungswert, keine Grenze pro Kopf. Die Preise gelten bei allen Partnern gleich.
 
-Rechtlich ist yonesty ein Mietvertrag: Die monatliche Pauschale deines Pakets ist die Miete für die App mit allen fünf Bausteinen, also Methoden und Standards, Sicherheit und Betrieb, Anbindung, Service und Support sowie Ergebnis im Alltag. Für die Menschen in deiner Organisation bleibt es dabei: 0 € pro Person. Die Details stehen in den [AGB und Mietbedingungen](AGB.md).
+Rechtlich ist yonesty ein Mietvertrag, den du mit deinem [yonesty Partner](Partner.md) oder direkt mit der RH Beteiligungen UG schließt. Die monatliche Pauschale deines Pakets ist die Miete für die App mit allen fünf Bausteinen, also Methoden und Standards, Sicherheit und Betrieb, Anbindung, Service und Support sowie Ergebnis im Alltag. Für die Menschen in deiner Organisation bleibt es dabei: 0 € pro Person. Die Details stehen in den [AGB und Mietbedingungen](AGB.md).
 
 ## Was nicht im Paket steckt
 
