@@ -249,3 +249,6 @@
 
 /* Bilder mit runden Ecken wie die Methodik-Kästen */
 .md-typeset img { border-radius: .4rem; border: 1px solid #B814A0; }
+
+/* Footer: RHB mit Info-Hinweis */
+.rhb-info { cursor: help; border-bottom: 1px dotted currentColor; }

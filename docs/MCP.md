@@ -6,7 +6,7 @@ description: "Wie Yona technisch arbeitet: lesen und verstehen über den MCP-Ser
 
 **Wie Yona technisch arbeitet und wie andere Systeme angebunden werden**
 
-> Stand: Dezember 2026 · yonesty powered by soletti
+> Stand: Dezember 2026 · yonesty, eine Marke der RH Beteiligungen UG
 
 ---
 
