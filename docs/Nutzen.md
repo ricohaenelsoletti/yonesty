@@ -164,4 +164,4 @@ Folgende Bereiche sind schwer zu beziffern, aber oft die größten Hebel:
 
 * Die Rechnungen sind Beispiele und Ergebnisse und der Wirkungsgrad können natürlich in unterschiedlichen Organisationen auch unterschiedlich ausfallen.
 * Es sind - sofern soletti Beratung zur Einführung gewünscht ist - noch Projektkosten berücksichtigen.
-* Die Kosten für Yona sind nicht enthalten und werden separat betrachtet. Yona läuft entweder über Token bei einem KI-Anbieter (zum Beispiel Anthropic, OpenAI oder Microsoft), dann variieren die Kosten je nach Nutzungsintensität und wir empfehlen ein festes Monatsbudget beim Anbieter, oder über ein bestehendes Abo, zum Beispiel Claude, ChatGPT oder Copilot mit Anbindung über MCP.
+* Die Kosten für Yona sind nicht enthalten und werden separat betrachtet. Yona läuft entweder über Token bei einem KI-Anbieter (zum Beispiel Anthropic, OpenAI oder Microsoft), dann variieren die Kosten je nach Nutzungsintensität und wir empfehlen ein festes Monatsbudget beim Anbieter, über ein bestehendes Abo, zum Beispiel Claude, ChatGPT oder Copilot mit Anbindung über MCP, oder über lokale Modelle im eigenen Haus.

@@ -21,18 +21,18 @@ Jedes Paket enthält vier Bausteine:
 
 ## Die Pakete
 
-| Paket | Für wen | Richtgröße | Preis pro Monat |
+| Paket | Für wen | Orientierungswert | Preis pro Monat |
 |---|---|---|---:|
 | **S** | Kleine Unternehmen | rund 20 Mitarbeitende | 250 EUR |
 | **M** | Mittelstand | rund 50 Mitarbeitende | 650 EUR |
 | **L** | Größerer Mittelstand | rund 200 Mitarbeitende | 2.000 EUR |
 | **Custom** | Individuelle Vereinbarungen, zum Beispiel für große Organisationen oder besondere Anforderungen | nach Bedarf | nach Vereinbarung |
 
-Alle Preise netto zzgl. MwSt. Die Zahl der Mitarbeitenden ist eine Richtgröße, keine Grenze pro Kopf.
+Alle Preise netto zzgl. MwSt. Die Zahl der Mitarbeitenden ist ein Orientierungswert, keine Grenze pro Kopf.
 
 ## Was nicht im Paket steckt
 
-- **Yona:** Die Kosten für die KI werden separat betrachtet. Yona läuft entweder über Token bei einem KI-Anbieter deiner Wahl, zum Beispiel Anthropic, OpenAI oder Microsoft, oder über ein bestehendes Abo, etwa wenn ihr Claude, ChatGPT oder Copilot schon nutzt und Yona über MCP einbindet, siehe [Yona, MCP und API](MCP.md). So behältst du die volle Kontrolle über Daten und Kosten. Bei Abrechnung über Token empfehlen wir ein festes Monatsbudget beim Anbieter.
+- **Yona:** Die Kosten für die KI werden separat betrachtet. Yona läuft entweder über Token bei einem KI-Anbieter deiner Wahl, zum Beispiel Anthropic, OpenAI oder Microsoft, über ein bestehendes Abo, etwa wenn ihr Claude, ChatGPT oder Copilot schon nutzt und Yona über MCP einbindet, siehe [Yona, MCP und API](MCP.md), oder über lokale Modelle im eigenen Haus. So behältst du die volle Kontrolle über Daten und Kosten. Bei Abrechnung über Token empfehlen wir ein festes Monatsbudget beim Anbieter.
 - **Beratung zur Einführung** durch soletti, wenn gewünscht.
 - **Der Certified Digital Transformation Navigator**, siehe [Zertifikate](Zertifikate.md).
 
