@@ -14,7 +14,7 @@ Und yonesty klingt nicht zufällig nach „honesty“, also Ehrlichkeit.
 
 Im Namen steckt die Haltung, mit der yonesty Organisationen begleitet: Es geht immer um den nächsten konkreten Schritt, für jeden Menschen, jedes Team und die ganze Organisation. Und dieser Schritt ist ehrlich, weil er auf transparenten Zielen, klaren Rollen, sichtbaren Fähigkeiten und offenen Feedbacks beruht, nicht auf Bauchgefühl.
 
-So zieht sich der Gedanke durch die ganze App: Jedes [Feedbackgespräch](Feedbacks.md) endet möglichst mit einem nächsten Schritt, der als [Aktivität](Aktivitäten-Your-Next-Steps.md) in yonesty festgehalten wird. Schritt für Schritt entwickeln sich so Menschen und Organisation gemeinsam in die richtige Richtung.
+So zieht sich der Gedanke durch die ganze App: Jedes Feedbackgespräch oder Zielegespräch mit Personen endet möglichst mit einem nächsten Schritt, der als [Aktivität](Aktivitäten-Your-Next-Steps.md) in yonesty festgehalten wird. Schritt für Schritt entwickeln sich so Menschen und Organisation gemeinsam in die richtige Richtung.
 
 ## Wer die Marke nutzen darf
 
