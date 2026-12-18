@@ -20,7 +20,7 @@ Es gibt drei Wege, um alle Daten aus yonesty herauszuholen:
 - **MCP:** Über den MCP-Server lesen KI-Umgebungen wie Claude, ChatGPT oder Copilot die Daten im Rahmen der Zugriffsrechte. Siehe [Yona, MCP und API](MCP.md).
 - **Datenbankzugriff:** Auch ein direkter Zugriff auf die Datenbank ist möglich.
 
-So gibt es keinen Lock-in: Wer yonesty verlässt, nimmt seine Daten vollständig mit.
+So gibt es keinen Lock-in. Kunden bleiben bei yonesty, weil es ihnen jeden Tag nützt, und nicht, weil sie nicht an ihre Daten kommen.
 
 ## Wo die Daten liegen
 
