@@ -29,6 +29,8 @@ Der yonesty Navigator+ kann zusätzlich alles, was zur **Administration** von yo
 - die Firma anlegen, siehe [Organisation](Organisation.md)
 - Benutzerrechte steuern, siehe [Berechtigungen](Berechtigungen.md)
 - Mitarbeitende synchronisieren, siehe [Microsoft Azure Synchronisation Personen](Administration.md)
+- Yona über MCP mit KI-Umgebungen wie Claude, ChatGPT oder Copilot verbinden, siehe [Yona in Claude einrichten](Claude-Einrichtung.md)
+- andere Systeme über die API anbinden, siehe [Yona, MCP und API](MCP.md)
 
 ## Stufe 3: Certified Digital Transformation Navigator
 
