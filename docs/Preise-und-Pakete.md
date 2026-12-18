@@ -12,12 +12,13 @@ Du zahlst nicht für die Software, sondern für das, was sie wirksam macht. Als 
 
 ## Wofür du bezahlst
 
-Jedes Paket enthält vier Bausteine:
+Jedes Paket enthält fünf Bausteine:
 
 1. **Methoden und Standards:** die soletti-Methodik in yonesty, zum Beispiel Interviewleitfäden, der Ziele-Management-Prozess, SIPOC, RACI und der Digitale Diamant, sowie BISY als Reifegrad deiner Organisation.
 2. **Sicherheit und Betrieb:** Hosting in TÜV-zertifizierten Rechenzentren in Deutschland, Entra-Sync, Zugriffsrechte, Updates und Nachweise für Audits, siehe [Governance](Governance.md).
-3. **Anbindung und Sonderfälle:** Anbindung über MCP und API sowie Support im Second und Third Level, siehe [Service und Support](Service-und-Support.md).
-4. **Ergebnis im Alltag:** kostenlose Zertifikatskurse zum [yonesty Navigator und Navigator+](Zertifikate.md), damit deine Teams vom ersten Tag an sicher mit yonesty arbeiten.
+3. **Anbindung:** Yona über MCP in KI-Umgebungen wie Claude, ChatGPT oder Copilot und andere Systeme über die API, siehe [Yona, MCP und API](MCP.md).
+4. **Service und Support:** das soletti-Team im Second Level und das Entwicklerteam im Third Level, siehe [Service und Support](Service-und-Support.md).
+5. **Ergebnis im Alltag:** kostenlose Zertifikatskurse zum [yonesty Navigator und Navigator+](Zertifikate.md), damit deine Teams vom ersten Tag an sicher mit yonesty arbeiten.
 
 ## Die Pakete
 
@@ -30,7 +31,7 @@ Jedes Paket enthält vier Bausteine:
 
 Alle Preise netto zzgl. MwSt. Die Zahl der Mitarbeitenden ist ein Orientierungswert, keine Grenze pro Kopf.
 
-Rechtlich ist yonesty ein Mietvertrag: Die monatliche Pauschale deines Pakets ist die Miete für die App mit allen vier Bausteinen, also Methoden und Standards, Sicherheit und Betrieb, Anbindung und Sonderfälle sowie Ergebnis im Alltag. Für die Menschen in deiner Organisation bleibt es dabei: 0 € pro Person. Die Details stehen in den [AGB und Mietbedingungen](AGB.md).
+Rechtlich ist yonesty ein Mietvertrag: Die monatliche Pauschale deines Pakets ist die Miete für die App mit allen fünf Bausteinen, also Methoden und Standards, Sicherheit und Betrieb, Anbindung, Service und Support sowie Ergebnis im Alltag. Für die Menschen in deiner Organisation bleibt es dabei: 0 € pro Person. Die Details stehen in den [AGB und Mietbedingungen](AGB.md).
 
 ## Was nicht im Paket steckt
 
