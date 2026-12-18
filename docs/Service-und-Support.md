@@ -14,6 +14,12 @@ description: "Service und Support für yonesty: zertifizierte yonesty Navigator 
 
 So kommt jede Frage dort an, wo sie am schnellsten gelöst wird.
 
+## Der yonesty Navigator
+
+Der **yonesty Navigator** ist der sichere Poweruser von yonesty in der eigenen Organisation. Er versteht das Gesamtsystem, mindestens aber die Teile, die seine Organisation als Features nutzt. Über die Oberfläche oder über [Yona](Yona.md) legt er Daten fehlerfrei an, pflegt sie und löscht sie bei Bedarf auch.
+
+Vor allem sorgt der yonesty Navigator dafür, dass der Datenstand nicht veraltet. Damit ist er der wichtigste Partner für [Aktuell bleiben ohne Pflegeaufwand](Aktuell-bleiben-ohne-Pflegeaufwand.md) und die erste Anlaufstelle für Fragen im Haus.
+
 ## Kontakt
 
 Am einfachsten erreichst du das soletti-Team über das Kontaktformular auf [yonesty.cloud](https://yonesty.cloud/kontakt.html).
