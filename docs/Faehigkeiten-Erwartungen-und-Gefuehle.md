@@ -19,6 +19,40 @@ Erwartungen helfen dabei, Anforderungen an Rollen klarer zu beschreiben. Gefühl
     <figcaption>Immer belächelt und absolut unterschätzt: Auch die Gefühle (positive) sollten im Fokus der Gespräche stehen: Wie geht es Dir in der Rolle?</figcaption>
 </figure>
 
+??? methode "Methodik: Kompetenzmanagement mit Messlatte, Skill Gap und Entwicklungspfad"
+
+    **Die Skala: sieben Stufen von 0 bis 6 Sternen**
+
+    Jede Fähigkeit wird in yonesty auf derselben Skala bewertet, für Rollen wie für Personen:
+
+    | Sterne | Bedeutung |
+    |---|---|
+    | 0 | Nicht relevant |
+    | 1 | Nicht vorhanden |
+    | 2 | Anfänger |
+    | 3 | Grundkenntnisse |
+    | 4 | Solide |
+    | 5 | Fortgeschritten |
+    | 6 | Experte |
+
+    Fähigkeiten werden über **freie Kategorien und Schlagworte** geordnet. Jede Organisation legt die Gliederung an, die zu ihr passt.
+
+    **Soll und Ist: die Rolle als Messlatte**
+
+    An der **Rolle** steht das **Soll**: Welches Level braucht es, um die Rolle gut auszufüllen? An der **Person** steht das **Ist**: Welches Level bringt sie heute mit? Der Abstand zwischen beiden ist der **Skill Gap**. Er zeigt ohne Bauchgefühl, wo jemand steht und was bis zur Ziel-Rolle noch fehlt. Mehr dazu unter [Fähigkeiten mit Rollen verbinden](Leistungsmerkmal-Faehigkeiten-mit-Rollen-verbinden.md).
+
+    **Eigen- und Fremdeinschätzung: das Level gemeinsam festlegen**
+
+    Das echte Level einer Person entsteht nicht per Zuweisung. Die Person schätzt sich selbst ein, die Führungskraft oder Kolleginnen und Kollegen geben ihre Sicht dazu. Im **Feedbackgespräch** einigen sich beide auf ein Level. Dieses Level ist der ehrliche Startpunkt für die Entwicklung. Passende Gesprächsformate wie die Kompetenzbeurteilung findest du unter [Feedback](Feedbacks.md).
+
+    **Erwartungen und Gefühle: mehr als Können**
+
+    Fähigkeiten sagen, was jemand können muss. **Erwartungen** beschreiben, welches Ergebnis von der Rolle erwartet wird. **Gefühle** machen sichtbar, wie es der Person in der Rolle geht. Erst alle drei zusammen ergeben ein vollständiges Bild, fachlich und menschlich.
+
+    **Vom Gap zur Weiterbildung**
+
+    Ist der Skill Gap sichtbar, wird Entwicklung planbar: Aus dem Gespräch entstehen [Aktivitäten](Aktivitäten-Your-Next-Steps.md), zum Beispiel eine Weiterbildung aus dem Katalog. Wie das im Alltag aussieht, steht unter [Anpassungsfähig bleiben mit Weiterbildungen](Anpassungsfaehigkeit-Weiterbildungskatalog.md).
+
 ## Wie nutzen die jeweiligen Rollen das Thema Fähigkeiten, Erwartungen und Gefühle typischerweise?
 
 | Tätigkeit | Typisch zuständig | Beschreibung |
