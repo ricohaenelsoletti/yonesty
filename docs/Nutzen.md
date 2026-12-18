@@ -13,7 +13,7 @@
 
 <figure>
     <img src="/screenshots/yonesty-Nutzen-ROI.png">
-    <figcaption>Zwei Diagramme, eine Aussage zum Nutzen: Die Lizenzkosten übersteigen den Nutzen frühzeitig. Voraussetzung dafür ist natürlich die Nutzung des vollen Umfangs. Bei schrittweiser Einführung verschiebt sich der Break Even Punkt, wenn der Nutzen die Kosten übersteigt.</figcaption>
+    <figcaption>Zwei Diagramme, eine Aussage zum Nutzen: Der Nutzen übersteigt die Kosten frühzeitig. Voraussetzung dafür ist natürlich die Nutzung des vollen Umfangs. Bei schrittweiser Einführung verschiebt sich der Break Even Punkt, wenn der Nutzen die Kosten übersteigt.</figcaption>
 </figure>
 
 ## Rechnung 1: Nutzen für kleine Organisationen (16 Mitarbeitende, 54 Prozesse)
@@ -26,9 +26,9 @@ Wir nutzen das Demounternehmen Hammer und Nagel GmbH für die Berechnung.
 * Rollen	43
 * Prozesse	54	
 
-### Die Lizenzkosten
+### Die Kosten
 
-* 12,99 €/Person/Monat × 16 Personen = 207,84 €/Monat ≈ 2.494 €/Jahr
+* Paket S: 250 €/Monat = 3.000 €/Jahr, für alle 16 Mitarbeitenden, siehe [Preise und Pakete](Preise-und-Pakete.md)
 
 ### Die eigentliche Frage: Was kostet es OHNE yonesty?
 
@@ -93,13 +93,13 @@ Kompetenzmatrizen ersetzen Excel-Pflege und schaffen Planungssicherheit.
 | Yona KI-Suche                | 6.500 € |
 | **Summe messbarer Nutzen**   | **≈ 60.700 €/Jahr** |
 
-**Lizenzkosten:** ≈ 2.494 €/Jahr
+**Kosten Paket S:** 3.000 €/Jahr
 
 #### Ergebnis
 
-* ROI = (60.700 − 2.494) / 2.494 ≈ 2.334 %
-* Amortisation: die Lizenzkosten sind nach ca. 15 Kalendertagen eingespielt
-* Nutzen je 1 € Lizenz: ca. 24 € Gegenwert
+* ROI = (60.700 − 3.000) / 3.000 ≈ 1.923 %
+* Amortisation: das Paket ist nach ca. 18 Kalendertagen eingespielt
+* Nutzen je 1 € Paketpreis: ca. 20 € Gegenwert
 
 ## Rechnung 2: Nutzen für größere Organisation (200 Personen, 120 Prozesse)
 
@@ -116,19 +116,19 @@ Annahme: 200 Personen, davon ~20 Führungskräfte, 120 Prozesse, ~150 Rollen. Gl
 | **G) Suchzeit / Yona** | 200 × 12 Std. × 50 € | **120.000 €** |
 | **Summe „Kosten ohne yonesty"** |  | **813.000 €/Jahr** |
 
-Lizenzkosten yonesty: 200 × 12,99 € × 12 = 31.176 €/Jahr
+Kosten yonesty: Paket L, 2.000 €/Monat = 24.000 €/Jahr, für alle 200 Personen
 
-| Szenario (Wirkungsgrad yonesty) | Realisierter Nutzen | Netto-Nutzen (– Lizenz) | ROI |
+| Szenario (Wirkungsgrad yonesty) | Realisierter Nutzen | Netto-Nutzen (– Paket) | ROI |
 |---------------------------------|--------------------:|------------------------:|----:|
-| **Sehr konservativ (30 %)** | 243.900 € | 212.724 € | **682 %** |
-| **Konservativ (50 %)** | 406.500 € | 375.324 € | **1.204 %** |
-| **Realistisch (70 %)** | 569.100 € | 537.924 € | **1.725 %** |
+| **Sehr konservativ (30 %)** | 243.900 € | 219.900 € | **916 %** |
+| **Konservativ (50 %)** | 406.500 € | 382.500 € | **1.594 %** |
+| **Realistisch (70 %)** | 569.100 € | 545.100 € | **2.271 %** |
 
 ### Ergebnis und Kernaussage für 200 Personen
 
-* Selbst im sehr konservativen 30 %-Szenario steht einem Aufwand von 31.176 € ein Nutzen von ~244.000 € gegenüber.
-* Amortisation: Die Jahreslizenz ist bereits nach ca. 6 Wochen verdient.
-* Pro-Kopf-Betrachtung: ~156 €/Person Lizenz stehen ~1.220 €/Person vermiedene Ineffizienzkosten (30 %-Fall) gegenüber.
+* Selbst im sehr konservativen 30 %-Szenario steht einem Aufwand von 24.000 € ein Nutzen von ~244.000 € gegenüber.
+* Amortisation: Das Jahrespaket ist bereits nach ca. 5 Wochen verdient.
+* Pro-Kopf-Betrachtung: ~120 €/Person und Jahr stehen ~1.220 €/Person vermiedene Ineffizienzkosten (30 %-Fall) gegenüber.
 
 ## Beide Rechnungen tabellarisch
 
@@ -142,11 +142,11 @@ Lizenzkosten yonesty: 200 × 12,99 € × 12 = 31.176 €/Jahr
 | 6 | Überblick durch Matrizen (manuelle Auswertungen) | FK-Std/Mon × 12 × 60 € | 1.440 € | 4.320 € |
 | 7 | Schnelles Finden mit KI-Chatbot Yona | MA × 0,5 Std/Mon × 12 × 34 € | 3.264 € | 40.800 € |
 | **A** | **Summe Reibungskosten OHNE yonesty** | Summe 1–7 | **≈ 39.948 €** | **≈ 304.920 €** |
-| **B** | **yonesty-Lizenz** | Personen × 12,99 € × 12 | **2.494 €** | **31.176 €** |
-| **C** | **Netto-Nutzen p.a.** | A − B | **≈ 37.454 €** | **≈ 273.744 €** |
-| **D** | **ROI** | (A − B) / B | **≈ 1.502 %** | **≈ 878 %** |
+| **B** | **yonesty-Paket** | Paketpreis × 12 (S bzw. L) | **3.000 €** | **24.000 €** |
+| **C** | **Netto-Nutzen p.a.** | A − B | **≈ 36.948 €** | **≈ 280.920 €** |
+| **D** | **ROI** | (A − B) / B | **≈ 1.232 %** | **≈ 1.171 %** |
 | **E** | **Nutzen je Mitarbeitendem/Jahr** | A / Personen | **≈ 2.497 €** | **≈ 1.525 €** |
-| **F** | **Amortisationszeit** | B / (A/12) | **≈ 0,75 Monate** | **≈ 1,2 Monate** |
+| **F** | **Amortisationszeit** | B / (A/12) | **≈ 0,9 Monate** | **≈ 0,9 Monate** |
 
 ## Noch nicht eingerechnet
 
