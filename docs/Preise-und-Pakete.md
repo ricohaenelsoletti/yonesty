@@ -27,9 +27,9 @@ Jedes Paket enthält fünf Bausteine:
 | **S** | Kleine Unternehmen | rund 20 Mitarbeitende | 250 EUR |
 | **M** | Mittelstand | rund 50 Mitarbeitende | 650 EUR |
 | **L** | Größerer Mittelstand | rund 200 Mitarbeitende | 2.000 EUR |
-| **Custom** | Individuelle Vereinbarungen, zum Beispiel für große Organisationen, eine eigene Single-Instanz oder den Betrieb im eigenen Netzwerk, siehe [Betriebsmodelle](Betriebsmodelle.md) | nach Bedarf | nach Vereinbarung |
+| **Custom** | Individuelle Vereinbarungen, zum Beispiel für große Organisationen, die yonesty Private Cloud oder yonesty On-Premises, siehe [Betriebsmodelle](Betriebsmodelle.md) | nach Bedarf | nach Vereinbarung |
 
-Die Pakete S, M und L gelten für den SaaS-Betrieb in der Multi-Tenant-Umgebung. Alle Preise netto zzgl. MwSt. Die Zahl der Mitarbeitenden ist ein Orientierungswert, keine Grenze pro Kopf. Die Preise gelten bei allen Partnern gleich.
+Die Pakete S, M und L gelten für die yonesty Cloud. Alle Preise netto zzgl. MwSt. Die Zahl der Mitarbeitenden ist ein Orientierungswert, keine Grenze pro Kopf. Die Preise gelten bei allen Partnern gleich.
 
 Rechtlich ist yonesty ein Mietvertrag, den du mit deinem [yonesty Partner](Partner.md) oder direkt mit der RHB schließt. Die monatliche Pauschale deines Pakets ist die Miete für die App mit allen fünf Bausteinen, also Methoden und Standards, Sicherheit und Betrieb, Anbindung, Service und Support sowie Ergebnis im Alltag. Für die Menschen in deiner Organisation bleibt es dabei: 0 € pro Person. Die Details stehen in den [AGB und Mietbedingungen](AGB.md).
 
