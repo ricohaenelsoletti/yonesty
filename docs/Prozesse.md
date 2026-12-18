@@ -6,6 +6,45 @@ Prozesse können mit Rollen, Zielen, Anwendungen und weiteren Informationen verk
 
 [Screenshot einfügen: Prozessübersicht der Hammer & Nagel GmbH. Bildunterschrift: Beispiel aus dem Demo-Unternehmen Hammer & Nagel GmbH: Prozesskategorien, Prozessgruppen und Prozesse als strukturierte Übersicht.]
 
+## Die Methoden dahinter
+
+yonesty ist keine leere Prozessablage. Die Struktur folgt bewährten Methoden des Prozessmanagements.
+
+### Erst lean denken, dann digitalisieren
+
+Ein Prozess wird nicht einfach so abgebildet, wie er heute läuft. Zuerst wird er im Sinne von **Lean Management** betrachtet: Was ist Wertschöpfung für den Kunden, wo entsteht Verschwendung, was kann weg? Erst der verschlankte Prozess wird in yonesty beschrieben und in den Anwendungen digitalisiert. So wird kein Umweg automatisiert.
+
+### Die Prozesslandkarte
+
+Die Prozesskategorien bilden eine klassische **Prozesslandkarte**. Im Demo-Unternehmen Hammer und Nagel GmbH sind das drei Kategorien:
+
+- **Steuerungsprozesse:** Wie wird die Organisation geführt und ausgerichtet? Zum Beispiel Strategie, Ziele, Controlling.
+- **Wertschöpfungsprozesse:** Was schafft direkt Nutzen für den Kunden? Zum Beispiel Marketing, Vertrieb, Entwicklung, Produktion.
+- **Unterstützungsprozesse:** Was hält die Wertschöpfung am Laufen? Zum Beispiel Personal, IT, Einkauf, Facility Management.
+
+So sieht jede Person auf einen Blick, wo ihre Arbeit im Gesamtbild steht.
+
+### SIPOC an jedem Prozess
+
+Jeder Prozess in yonesty hat die Felder für **SIPOC**:
+
+- **S – Supplier:** Wer liefert zu?
+- **I – Input:** Was wird geliefert und gebraucht?
+- **P – Process:** der Prozess selbst
+- **O – Output:** Was kommt heraus?
+- **C – Customer:** Wer erhält das Ergebnis, intern oder extern?
+
+SIPOC macht die Schnittstellen sichtbar: Der Output des einen Prozesses ist der Input des nächsten. Du kannst Prozesse in yonesty filtern und die SIPOC-Angaben **tabellarisch** betrachten, zum Beispiel für eine ganze Prozessgruppe. So erkennst du Lücken, Doppelungen und Brüche zwischen Teams.
+
+### Anwendungen: wo der Prozess abläuft
+
+Prozesse lassen sich mit **Anwendungen** verknüpfen, in denen sie ablaufen. Das können Software-Systeme wie ERP oder CRM sein, aber auch **Maschinen oder Arbeitsplätze**. So wird sichtbar, welche Prozesse von welchem System oder Arbeitsplatz abhängen.
+
+### RACI: wer macht was
+
+Über die Verbindung mit Rollen entsteht die **RACI-Matrix**: Wer führt aus (R), wer trägt die Gesamtverantwortung (A), wer wird konsultiert (C), wer wird informiert (I)? Mehr dazu unter [RACI und Matrizen nutzen](RACI-und-Matrizen.md).
+
+
 ## Wie nutzen die jeweiligen Rollen das Thema Prozesse typischerweise?
 
 | Tätigkeit | Typisch zuständig | Beschreibung |
@@ -15,7 +54,7 @@ Prozesse können mit Rollen, Zielen, Anwendungen und weiteren Informationen verk
 | Prozesse ändern / pflegen | Administrator, optional Teamleiter oder Manager | Namen, Beschreibungen, Struktur, Zuordnungen, Schlagwörter und Verknüpfungen aktuell halten. |
 | Prozesse löschen / deaktivieren | Administrator | Nur vornehmen, wenn Prozesse nicht mehr benötigt werden und Auswirkungen auf Rollen, Ziele oder Auswertungen geprüft sind. |
 
-Konkret bestehen Prozesse aus Kategorie, Prozessgruppe, Prozessname, Beschreibung, optionalen Schlagwörtern, Anwendungen, Links sowie Verbindungen zu Rollen und Zielen. Nutzer lesen diese Informationen, um Arbeit besser einzuordnen. Pflegende Personen achten darauf, dass die Prozesshierarchie verständlich bleibt und jeder Prozess eindeutig zugeordnet ist.
+Konkret bestehen Prozesse aus Kategorie, Prozessgruppe, Prozessname, Beschreibung, den SIPOC-Feldern (Supplier, Input, Output, Customer), optionalen Schlagwörtern, Anwendungen, Links sowie Verbindungen zu Rollen und Zielen. Nutzer lesen diese Informationen, um Arbeit besser einzuordnen. Pflegende Personen achten darauf, dass die Prozesshierarchie verständlich bleibt und jeder Prozess eindeutig zugeordnet ist.
 
 ## Schritt-für-Schritt-Anleitung: Prozesse strukturieren und pflegen
 
@@ -60,8 +99,9 @@ Bevor du neue Prozesse anlegst, überlege kurz, welche Struktur sinnvoll ist. Fr
 3. Vergib einen eindeutigen Namen für den Prozess.
 4. Ordne den Prozess der passenden Prozessgruppe zu.
 5. Ergänze eine Beschreibung: Worum geht es in diesem Prozess? Wann beginnt er? Wann ist er abgeschlossen?
-6. Ergänze bei Bedarf weitere Informationen, zum Beispiel Schlagwörter, Anwendungen oder Hinweise zur Nutzung.
-7. Speichere den Prozess.
+6. Fülle die SIPOC-Felder aus: Wer liefert zu (Supplier), was wird gebraucht (Input), was kommt heraus (Output) und wer erhält das Ergebnis (Customer)?
+7. Ergänze bei Bedarf weitere Informationen, zum Beispiel Schlagwörter, Anwendungen oder Hinweise zur Nutzung.
+8. Speichere den Prozess.
 
 <figure>
     <img src="/screenshots/yonesty-Prozesse.png">
@@ -84,7 +124,7 @@ Damit aus einem Prozess echte Verantwortung entsteht, verbindest du ihn mit Roll
 
 ### 6. Prozess mit Zielen, Anwendungen oder weiteren Informationen verknüpfen
 
-Je nach Nutzung deiner Organisation kannst du Prozesse mit weiteren Elementen verbinden. Ziele zeigen, welche Verbesserungen oder Ergebnisse mit einem Prozess verbunden sind. Anwendungen zeigen, welche Systeme im Prozess genutzt werden. Beschreibungen, Links oder Schlagwörter helfen dabei, den Prozess später schneller zu finden und besser zu verstehen.
+Je nach Nutzung deiner Organisation kannst du Prozesse mit weiteren Elementen verbinden. Ziele zeigen, welche Verbesserungen oder Ergebnisse mit einem Prozess verbunden sind. Anwendungen zeigen, wo der Prozess abläuft: in Systemen, an Maschinen oder an Arbeitsplätzen. Beschreibungen, Links oder Schlagwörter helfen dabei, den Prozess später schneller zu finden und besser zu verstehen.
 
 Wenn du einen Prozess mit Zielen verbindest, sollten die Ziele möglichst konkret und messbar formuliert sein. So wird sichtbar, ob sich ein Prozess tatsächlich verbessert. Gute Prozessziele enthalten bereits im Zieltext, was erreicht werden soll und woran der Fortschritt gemessen wird.
 
