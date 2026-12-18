@@ -4,7 +4,7 @@ Diese Bedingungen gelten einheitlich, gleich ob der Kunde yonesty über einen [y
 
 ![Vertragsbeziehungen zwischen RHB, yonesty Partner und Kunde](screenshots/yonesty-AGB-Vertragsbeziehungen.svg)
 /// caption
-Die Vertragsbeziehungen: Anbieter ist entweder die RHB oder ein yonesty Partner. Die Kundendaten gehören dem Kunden.
+Die Vertragsbeziehungen: Anbieter ist entweder die RHB oder ein yonesty Partner.
 ///
 
 ## 1. Geltungsbereich und Anbieter
