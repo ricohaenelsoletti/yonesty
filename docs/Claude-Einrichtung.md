@@ -154,4 +154,4 @@ In Claude Team und Enterprise fügt ein **Owner** benutzerdefinierte Konnektoren
 
 - Technischer Hintergrund: [Yona, MCP und API](MCP.md)
 - Claude: [Custom Connectors mit Remote MCP](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)
-- Ansprechpartner: Rico Hänel, soletti
+- Fragen? Schreib uns über das [Kontaktformular auf yonesty.cloud](https://yonesty.cloud/kontakt.html) oder wende dich an deinen [yonesty Partner](Partner.md).

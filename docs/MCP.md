@@ -88,4 +88,4 @@ Die API steht auch anderen Programmen offen. Die Anbindung an ERP-Systeme wie **
 
 - yonesty Dokumentation: [docs.yonesty.cloud](https://docs.yonesty.cloud)
 - yonesty Website: [yonesty.cloud](https://yonesty.cloud)
-- Ansprechpartner: Rico Hänel, soletti
+- Fragen? Schreib uns über das [Kontaktformular auf yonesty.cloud](https://yonesty.cloud/kontakt.html) oder wende dich an deinen [yonesty Partner](Partner.md).
