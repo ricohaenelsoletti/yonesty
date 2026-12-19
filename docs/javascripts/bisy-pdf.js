@@ -32,10 +32,11 @@ window.bisyPdf = function (data) {
   /* Seite 1: Ergebnis */
   header();
   var y = 50;
-  font("x", 40, MAG); doc.text(data.score, L, y + 6);
-  font("bold", 11, INK); doc.text("Organisationsreife (BISY-Score)", L, y + 14);
-  font("normal", 10, INK);
-  doc.text(doc.splitTextToSize("Von " + data.si + " auf " + data.sz + " von " + data.max + " Punkten, Reifegrad " + Math.round(data.si / data.max * 100) + "\u00a0% auf " + Math.round(data.sz / data.max * 100) + "\u00a0%. " + data.einordnung + ".", 78), L, y + 20, { lineHeightFactor: 1.4 });
+  font("bold", 10, INK); doc.text("Reifegrad deiner Organisation", L, y - 6);
+  font("x", 30, MAG); doc.text(data.score, L, y + 6);
+  font("bold", 10, PLUM); doc.text(doc.splitTextToSize(data.plus, 68), L, y + 14, { lineHeightFactor: 1.35 });
+  font("normal", 9.5, INK);
+  doc.text(doc.splitTextToSize("Von " + data.si + " auf " + data.sz + " von " + data.max + " Punkten. " + data.einordnung + ".", 68), L, y + 26, { lineHeightFactor: 1.4 });
 
   /* Tabelle */
   y = 138;
@@ -83,17 +84,19 @@ window.bisyPdf = function (data) {
   doc.setFillColor(136, 136, 136); doc.circle(121, 120, 1.6, "F"); font("normal", 8.5, INK); doc.text("Ist heute", 124.5, 121.2);
   doc.setFillColor.apply(doc, MAG); doc.circle(144, 120, 1.6, "F"); doc.text("Ziel mit yonesty", 147.5, 121.2);
 
-  /* Zielbild-Teaser auf Seite 1 */
-  font("normal", 10, INK);
+  /* Bedeutung und Warum auf Seite 1 */
+  font("normal", 9.8, INK);
   var t1 = doc.splitTextToSize(data.istIntro + " " + data.zielIntro, W - 12);
-  var t2 = doc.splitTextToSize("Auf der nächsten Seite findest du für jede Dimension, wie deine Organisation heute steht und wie sie aussieht, wenn das Ziel erreicht ist.", W - 12);
-  var bh = 15 + (t1.length + t2.length) * 5.1 + 8;
-  y = Math.max(sy + 14, 212);
+  var t2 = doc.splitTextToSize(data.warum, W - 12);
+  var bh = 22 + (t1.length + t2.length) * 4.9 + 8;
+  y = Math.max(sy + 10, 196);
   doc.setFillColor(248, 236, 246); doc.roundedRect(L, y, W, bh, 2, 2, "F");
   doc.setFillColor.apply(doc, MAG); doc.rect(L, y, 1.5, bh, "F");
-  font("bold", 12, PLUM); doc.text("Was dieses Ergebnis für deine Organisation bedeutet", L + 6, y + 9);
-  font("normal", 10, INK); doc.text(t1, L + 6, y + 17, { lineHeightFactor: 1.45 });
-  doc.text(t2, L + 6, y + 17 + t1.length * 5.1 + 4, { lineHeightFactor: 1.45 });
+  font("bold", 11.5, PLUM); doc.text("Was dieses Ergebnis für deine Organisation bedeutet", L + 6, y + 9);
+  font("normal", 9.8, INK); doc.text(t1, L + 6, y + 16, { lineHeightFactor: 1.4 });
+  var y2 = y + 16 + t1.length * 4.9 + 3;
+  font("bold", 11.5, PLUM); doc.text("Warum der Reifezuwachs wichtig ist", L + 6, y2 + 2);
+  font("normal", 9.8, INK); doc.text(t2, L + 6, y2 + 9, { lineHeightFactor: 1.4 });
 
   /* Seite 2: Heute und Zielbild */
   doc.addPage(); header();

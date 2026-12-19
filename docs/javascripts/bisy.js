@@ -43,6 +43,7 @@
      "Verbundene Werkzeuge und aktuelle Daten machen Entscheidungen leicht, und alle nutzen KI sicher im Alltag."]
   ];
   var KURZ = DIMS;
+  var WARUM = "Mehr Organisationsreife heißt: Die sechs Erfolgsfähigkeiten wachsen. Deine Organisation erkennt Veränderungen, Kundenbedürfnisse und Risiken früher (Fast Detect) und reagiert schneller und klüger darauf (Clever React). Qualität, Produktivität und Innovation sind die Voraussetzung, um im Markt mitzuspielen. Anpassungsfähigkeit macht den Unterschied und gewinnt die Kunden. So sichert deine Organisation ihren Erfolg, ihre Arbeitsplätze und ihre Zukunft.";
   var MAX = DIMS.length * 5;
 
   function istIntro(avg) {
@@ -122,7 +123,7 @@
     var p = si ? Math.round((sz - si) / si * 100) : 0;
     var data = {
       dims: DIMS, kurz: KURZ, max: MAX, ist: ist, ziel: ziel, si: si, sz: sz,
-      score: document.getElementById("bisy-score").textContent,
+      score: document.getElementById("bisy-score").textContent, plus: document.getElementById("bisy-plus").textContent, warum: WARUM,
       einordnung: si ? einordnung(p) : "Setze mindestens einen Ist-Wert größer 0",
       istIntro: istIntro(si / DIMS.length), zielIntro: zielIntro(sz / DIMS.length),
       istTexte: ist.map(function (v, k) { return STUFEN[k][v]; }),
@@ -146,7 +147,7 @@
       '<div class="bisy-legend"><span class="bisy-dot" style="background:#888"></span> Ist heute <span class="bisy-dot" style="background:#B814A0"></span> Ziel mit yonesty</div>' +
       rows +
       '<div class="bisy-sum">Summe (max. ' + MAX + '): Ist <strong id="bisy-ist"></strong> → Ziel <strong id="bisy-ziel"></strong></div>' +
-      '<div class="bisy-result"><div class="bisy-score" id="bisy-score"></div><div id="bisy-text"></div></div>' +
+      '<div class="bisy-result"><div class="bisy-label">Reifegrad deiner Organisation</div><div class="bisy-score" id="bisy-score"></div><div class="bisy-plus" id="bisy-plus"></div><div id="bisy-text"></div></div>' +
       '<div id="bisy-radar"></div>' +
       '<div class="bisy-download"><button type="button" class="md-button md-button--primary" id="bisy-dl">Ergebnis als PDF herunterladen</button></div>';
     function calc() {
@@ -165,14 +166,16 @@
       }
       document.getElementById("bisy-ist").textContent = si;
       document.getElementById("bisy-ziel").textContent = sz;
-      var score = document.getElementById("bisy-score"), text = document.getElementById("bisy-text");
+      var score = document.getElementById("bisy-score"), plus = document.getElementById("bisy-plus"), text = document.getElementById("bisy-text");
+      var ri = Math.round(si / MAX * 100), rz = Math.round(sz / MAX * 100);
+      score.textContent = ri + "\u00a0% → " + rz + "\u00a0%";
       if (si === 0) {
-        score.textContent = "–";
-        text.textContent = "Setze mindestens einen Ist-Wert größer 0, damit sich die Steigerung berechnen lässt.";
+        plus.textContent = "";
+        text.textContent = "Setze mindestens einen Ist-Wert größer 0, damit sich der Zuwachs berechnen lässt.";
       } else {
         var p = Math.round((sz - si) / si * 100);
-        score.textContent = (p > 0 ? "+" : "") + p.toLocaleString("de-DE") + " %";
-        text.textContent = "Von " + si + " auf " + sz + " von " + MAX + " Punkten, also ein Reifegrad von " + Math.round(si / MAX * 100) + " % auf " + Math.round(sz / MAX * 100) + " %. " + einordnung(p) + ".";
+        plus.textContent = "+" + p.toLocaleString("de-DE") + "\u00a0% Organisationsreife, die Basis für mehr Anpassungsfähigkeit";
+        text.textContent = "Von " + si + " auf " + sz + " von " + MAX + " Punkten. " + einordnung(p) + ".";
       }
       document.getElementById("bisy-radar").innerHTML = radar(ist, ziel);
     }

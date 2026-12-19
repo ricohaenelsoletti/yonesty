@@ -294,3 +294,5 @@
 .md-typeset .bisy-live-ist { color: var(--md-default-fg-color--light); }
 .md-typeset .bisy-live-ziel { margin-top: .15rem; }
 .md-typeset .bisy-live-ziel strong { color: #B814A0; }
+.md-typeset .bisy-label { font-size: .75rem; font-weight: 700; }
+.md-typeset .bisy-plus { font-weight: 700; color: #632C5B; margin: .2rem 0 .4rem; }

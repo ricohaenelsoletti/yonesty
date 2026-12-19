@@ -53,6 +53,12 @@ Der BISY Kompass ist ein einfaches Reifegradmodell zur Selbsteinschätzung. Er z
 - Nachher = 25 von 30 Punkten, also ein Reifegrad von 83 %
 - **=> +150 % Organisationsreife (BISY-Score)**
 
+## Warum der Reifezuwachs wichtig ist
+
+Der BISY-Score zeigt den **Reifegrad** deiner Organisation: wie viele der maximal 30 Punkte sie in den sechs Erfolgsfähigkeiten erreicht. Im Beispiel steigt er von 33 % auf 83 %. Die +150 % beschreiben den Zuwachs an Organisationsreife, gemessen am Ausgangspunkt.
+
+Mehr Organisationsreife heißt: Die sechs Erfolgsfähigkeiten wachsen. Deine Organisation erkennt Veränderungen, Kundenbedürfnisse und Risiken früher (**Fast Detect**) und reagiert schneller und klüger darauf (**Clever React**). Qualität, Produktivität und Innovation sind die Voraussetzung, um im Markt mitzuspielen. **Anpassungsfähigkeit** macht den Unterschied und gewinnt die Kunden. So sichert deine Organisation ihren Erfolg, ihre Arbeitsplätze und ihre Zukunft.
+
 ## Interpretationshilfe
 Was sagt der BISY-Score (Reifegrad in %) aus?
 
