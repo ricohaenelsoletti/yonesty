@@ -35,7 +35,11 @@ Kann ein yonesty Partner den Vertrag nicht fortführen, kann der Kunde ihn direk
 
 Alle Preise verstehen sich netto zzgl. der jeweils gültigen gesetzlichen Mehrwertsteuer. Die Rechnungsstellung erfolgt monatlich im Voraus. Der Kunde ist verpflichtet, den Rechnungsbetrag innerhalb von 14 Tagen nach Zugang der Rechnung und spätestens zum 1. des jeweiligen Nutzungsmonats ohne Abzüge zu begleichen.
 
-Die Preise der Pakete sind bei allen Anbietern gleich. Der Anbieter prüft regelmäßig gemeinsam mit dem Kunden, ob das gewählte Paket noch zur Größe und Nutzung der Organisation passt. Ein Wechsel des Pakets erfolgt im gegenseitigen Einvernehmen.
+Die Preise der Pakete sind bei allen Anbietern gleich.
+
+Im Sinne einer fairen Partnerschaft zwischen den Vertragsparteien und den eingesetzten Unterauftragnehmern verpflichtet sich der Kunde, regelmäßig zu prüfen, ob seine Nutzung der yonesty App den Mietbedingungen entspricht und ob das gewählte Paket noch zur Größe und Nutzung seiner Organisation passt. Der Anbieter unterstützt ihn dabei.
+
+Wächst die Organisation über das gewählte Paket hinaus, wechselt der Vertrag zum nächsten Abrechnungsmonat in das passende Paket. Dieser Paketwechsel ist keine Preisanpassung und begründet kein Sonderkündigungsrecht. Das ordentliche Kündigungsrecht des Kunden bleibt unberührt.
 
 Preisanpassungen müssen fair sein. Sie erfolgen nach billigem Ermessen (§ 315 BGB) und nur in dem Umfang, in dem sich die Kosten für die Bereitstellung der yonesty App verändert haben. Der Anbieter kündigt eine Preisanpassung mindestens 3 Monate vor ihrem Wirksamwerden in Textform an. Sie gilt frühestens ab der nächsten Vertragsverlängerung. Bei einer Preiserhöhung kann der Kunde den Vertrag zum Zeitpunkt ihres Wirksamwerdens kündigen.
 
