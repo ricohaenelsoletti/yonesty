@@ -39,7 +39,9 @@ Die Preise der Pakete sind bei allen Anbietern gleich.
 
 Im Sinne einer fairen Partnerschaft zwischen den Vertragsparteien und den eingesetzten Unterauftragnehmern verpflichtet sich der Kunde, regelmäßig, mindestens alle 3 Monate, zu prüfen, ob seine Nutzung der yonesty App den Mietbedingungen entspricht und ob das gewählte Paket noch zur Größe und Nutzung seiner Organisation passt. Der Anbieter unterstützt ihn dabei.
 
-Wächst die Organisation über das gewählte Paket hinaus, wechselt der Vertrag zum nächsten Abrechnungsmonat in das passende Paket. Dieser Paketwechsel ist keine Preisanpassung und begründet kein Sonderkündigungsrecht. Das ordentliche Kündigungsrecht des Kunden bleibt unberührt.
+Maßgeblich für das passende Paket ist die Zahl der aktiven Personen in der yonesty App. Deaktivierte Personen zählen nicht. Die Grenzen der Pakete ergeben sich aus der aktuellen Paketübersicht. Gezählt wird bei der Prüfung.
+
+Übersteigt die Zahl der aktiven Personen die Grenze des gewählten Pakets, wechselt der Vertrag zum nächsten Abrechnungsmonat in das passende Paket. Sinkt sie unter die Grenze des nächstkleineren Pakets, kann der Kunde zum nächsten Abrechnungsmonat in dieses Paket wechseln. Dieser Paketwechsel ist keine Preisanpassung und begründet kein Sonderkündigungsrecht. Das ordentliche Kündigungsrecht des Kunden bleibt unberührt.
 
 Preisanpassungen müssen fair sein. Sie erfolgen nach billigem Ermessen (§ 315 BGB) und nur in dem Umfang, in dem sich die Kosten für die Bereitstellung der yonesty App verändert haben. Der Anbieter kündigt eine Preisanpassung mindestens 3 Monate vor ihrem Wirksamwerden in Textform an. Sie gilt frühestens ab der nächsten Vertragsverlängerung. Bei einer Preiserhöhung kann der Kunde den Vertrag zum Zeitpunkt ihres Wirksamwerdens kündigen.
 

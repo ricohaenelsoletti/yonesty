@@ -22,14 +22,16 @@ Jedes Paket enthält fünf Bausteine:
 
 ## Die Pakete
 
-| Paket | Für wen | Orientierungswert | Preis pro Monat |
+| Paket | Für wen | Aktive Personen | Preis pro Monat |
 |---|---|---|---:|
-| **S** | Kleine Unternehmen | rund 20 Mitarbeitende | 250 EUR |
-| **M** | Mittelstand | rund 50 Mitarbeitende | 650 EUR |
-| **L** | Größerer Mittelstand | rund 200 Mitarbeitende | 2.000 EUR |
-| **Custom** | Individuelle Vereinbarungen, zum Beispiel für große Organisationen, die yonesty Private Cloud oder yonesty On-Premises, siehe [Betriebsmodelle](Betriebsmodelle.md) | nach Bedarf | nach Vereinbarung |
+| **S** | Kleine Unternehmen | bis 20 | 250 EUR |
+| **M** | Mittelstand | 21 bis 50 | 650 EUR |
+| **L** | Größerer Mittelstand | 51 bis 200 | 2.000 EUR |
+| **Custom** | Individuelle Vereinbarungen, zum Beispiel für große Organisationen, die yonesty Private Cloud oder yonesty On-Premises, siehe [Betriebsmodelle](Betriebsmodelle.md) | ab 201 oder nach Bedarf | nach Vereinbarung |
 
-Die Pakete S, M und L gelten für die yonesty Cloud. Alle Preise netto zzgl. MwSt. Die Zahl der Mitarbeitenden ist ein Orientierungswert, keine Grenze pro Kopf. Die Preise gelten bei allen Partnern gleich.
+Die Pakete S, M und L gelten für die yonesty Cloud. Alle Preise netto zzgl. MwSt. Die Preise gelten bei allen Partnern gleich.
+
+**So einfach wird gezählt:** Das passende Paket richtet sich nach der Zahl der aktiven Personen in yonesty, egal ob sie sich anmelden oder nur verwaltet werden. Deaktivierte Personen zählen nicht. Gezählt wird bei der regelmäßigen Prüfung, mindestens alle 3 Monate. Wächst deine Organisation über ihr Paket hinaus, wechselt sie zum nächsten Abrechnungsmonat ins passende Paket. Wird sie kleiner, kann sie genauso ins kleinere Paket wechseln.
 
 Rechtlich ist yonesty ein Mietvertrag, den du mit deinem [yonesty Partner](Partner.md) oder direkt mit der RHB schließt. Die monatliche Pauschale deines Pakets ist die Miete für die App mit allen fünf Bausteinen, also Methoden und Standards, Sicherheit und Betrieb, Anbindung, Service und Support sowie Ergebnis im Alltag. Für die Menschen in deiner Organisation bleibt es dabei: 0 € pro Person. Die Details stehen in den [AGB und Mietbedingungen](AGB.md).
 
