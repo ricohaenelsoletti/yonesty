@@ -42,7 +42,7 @@
      "Systeme sind verbunden, Daten weitgehend aktuell, und KI wird gezielt genutzt.",
      "Verbundene Werkzeuge und aktuelle Daten machen Entscheidungen leicht, und alle nutzen KI sicher im Alltag."]
   ];
-  var KURZ = DIMS;
+  var KURZ = DIMS.map(function (d, i) { return (i + 1) + ". " + d; });
   var WARUM = "Mehr Organisationsreife heißt: Die sechs Erfolgsfähigkeiten wachsen. Deine Organisation erkennt Veränderungen, Kundenbedürfnisse und Risiken früher (Fast Detect) und reagiert schneller und klüger darauf (Clever React). Qualität, Produktivität und Innovation sind die Voraussetzung, um im Markt mitzuspielen. Anpassungsfähigkeit macht den Unterschied und gewinnt die Kunden. So sichert deine Organisation ihren Erfolg, ihre Arbeitsplätze und ihre Zukunft.";
   var MAX = DIMS.length * 5;
 
@@ -63,7 +63,7 @@
     var d = DIMS[i];
     var ticks = "";
     for (var t = 0; t <= 5; t++) ticks += "<span>" + t + "</span>";
-    return '<div class="bisy-row"><div class="bisy-dim">' + d + '<span class="bisy-val" id="val-' + i + '"></span></div>' +
+    return '<div class="bisy-row"><div class="bisy-dim">' + KURZ[i] + '<span class="bisy-val" id="val-' + i + '"></span></div>' +
       '<div class="bisy-slider"><div class="bisy-track"><div class="bisy-fill" id="fill-' + i + '"></div></div>' +
       '<input type="range" min="0" max="5" step="1" value="' + START[i][0] + '" id="Ist ' + d + '" class="bisy-ist" aria-label="Ist heute: ' + d + '">' +
       '<input type="range" min="0" max="5" step="1" value="' + START[i][1] + '" id="Ziel ' + d + '" class="bisy-ziel" aria-label="Ziel mit yonesty: ' + d + '">' +
@@ -93,7 +93,7 @@
       var e = pt(j, 5), l = pt(j, 6.1);
       s += '<line x1="' + cx + '" y1="' + cy + '" x2="' + e[0] + '" y2="' + e[1] + '" stroke="#ddd"/>';
       var anchor = Math.abs(l[0] - cx) < 10 ? "middle" : (l[0] > cx ? "start" : "end");
-      s += '<text x="' + l[0] + '" y="' + (l[1] + 4) + '" font-size="11" text-anchor="' + anchor + '" fill="' + color + '">' + DIMS[j] + "</text>";
+      s += '<text x="' + l[0] + '" y="' + (l[1] + 4) + '" font-size="11" text-anchor="' + anchor + '" fill="' + color + '">' + KURZ[j] + "</text>";
     }
     function poly(vals, fill, stroke) {
       var p = [];
@@ -122,7 +122,7 @@
     }
     var p = si ? Math.round((sz - si) / si * 100) : 0;
     var data = {
-      dims: DIMS, kurz: KURZ, max: MAX, ist: ist, ziel: ziel, si: si, sz: sz,
+      dims: KURZ, kurz: KURZ, max: MAX, ist: ist, ziel: ziel, si: si, sz: sz,
       score: document.getElementById("bisy-score").textContent, plus: document.getElementById("bisy-plus").textContent, warum: WARUM,
       einordnung: si ? einordnung(p) : "Setze mindestens einen Ist-Wert größer 0",
       istIntro: istIntro(si / DIMS.length), zielIntro: zielIntro(sz / DIMS.length),
@@ -149,7 +149,7 @@
       '<div class="bisy-sum">Summe (max. ' + MAX + '): Ist <strong id="bisy-ist"></strong> → Ziel <strong id="bisy-ziel"></strong></div>' +
       '<div class="bisy-result"><div class="bisy-label">Reifegrad deiner Organisation in Punkten (max. ' + MAX + ')</div><div class="bisy-score" id="bisy-score"></div><div class="bisy-plus" id="bisy-plus"></div><div id="bisy-text"></div></div>' +
       '<div id="bisy-radar"></div>' +
-      '<div class="bisy-download"><button type="button" class="md-button md-button--primary" id="bisy-dl">Report als PDF herunterladen</button><div class="bisy-dl-note">Du bekommst deinen Report mit Netzdiagramm, Ist-Zustand und Zielbild als PDF, zum Beispiel für den Führungskreis.</div></div>';
+      '<div class="bisy-download"><button type="button" class="md-button md-button--primary" id="bisy-dl">Report als PDF herunterladen</button><div class="bisy-dl-note">Du bekommst deinen Report mit Netzdiagramm, Ist-Zustand und Richtungsanzeige als PDF, zum Beispiel für den Führungskreis.</div></div>';
     function calc() {
       var ist = [], ziel = [], si = 0, sz = 0;
       for (var i = 0; i < DIMS.length; i++) {

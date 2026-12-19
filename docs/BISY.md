@@ -25,12 +25,12 @@ Grundlage sind die sechs Erfolgsfähigkeiten aus dem soletti-Hebel: Gute Führun
 
 | Dimension | Was wird bewertet | Leitfrage | yonesty-Feature |
 | --- | --- | --- | --- |
-| **Strategische Ausrichtung** | Klare Vision, Strategie und Ziele, die bis in die Teams reichen und mit Verantwortlichen verknüpft sind | Kann jede Person in einem Satz sagen, wohin die Organisation will? | Strategie, Ziele |
-| **Situative Führung** | Feedbackkultur, Führungskräfteentwicklung und gezielte Entwicklung der Mitarbeitenden über den Skill Gap | Haben deine Führungskräfte noch Zeit für Zukunft, oder löschen sie den ganzen Tag Feuer? | Feedback, Fähigkeiten |
-| **Klare Verantwortlichkeiten** | Definierte Rollen und klare Schnittstellen, ohne Lücken und Überschneidungen | Weiß bei jeder Aufgabe im Prozess eindeutig, wer entscheidet und wer umsetzt? | Rollen, RACI und Matrizen |
-| **Proaktives Denken** | Weiterbildung, Eigeninitiative und Anpassungsfähigkeit bei Veränderungen wie Rollenwechsel oder Reorganisation | Dürfen Mitarbeitende Ideen ausprobieren und Verbesserungen selbst anstoßen? | Aktivitäten, Weiterbildungskatalog, Gefühle |
-| **Effizientes Umsetzen** | Dokumentierte, schlanke Abläufe mit klarem Zweck und kurzen Entscheidungswegen | Wie lange dauert es von der Entscheidung bis zur ersten spürbaren Veränderung? | Prozesse, SIPOC |
-| **Digitale Fähigkeiten** | Verbundene digitale Werkzeuge, aktuelle Daten und der sichere Umgang mit KI | Unterstützen die digitalen Werkzeuge den Prozess, oder gibt es Insellösungen? | Yona, MCP und API, Entra-Sync |
+| **1. Strategische Ausrichtung** | Klare Vision, Strategie und Ziele, die bis in die Teams reichen und mit Verantwortlichen verknüpft sind | Kann jede Person in einem Satz sagen, wohin die Organisation will? | Strategie, Ziele |
+| **2. Situative Führung** | Feedbackkultur, Führungskräfteentwicklung und gezielte Entwicklung der Mitarbeitenden über den Skill Gap | Haben deine Führungskräfte noch Zeit für Zukunft, oder löschen sie den ganzen Tag Feuer? | Feedback, Fähigkeiten |
+| **3. Klare Verantwortlichkeiten** | Definierte Rollen und klare Schnittstellen, ohne Lücken und Überschneidungen | Weiß bei jeder Aufgabe im Prozess eindeutig, wer entscheidet und wer umsetzt? | Rollen, RACI und Matrizen |
+| **4. Proaktives Denken** | Weiterbildung, Eigeninitiative und Anpassungsfähigkeit bei Veränderungen wie Rollenwechsel oder Reorganisation | Dürfen Mitarbeitende Ideen ausprobieren und Verbesserungen selbst anstoßen? | Aktivitäten, Weiterbildungskatalog, Gefühle |
+| **5. Effizientes Umsetzen** | Dokumentierte, schlanke Abläufe mit klarem Zweck und kurzen Entscheidungswegen | Wie lange dauert es von der Entscheidung bis zur ersten spürbaren Veränderung? | Prozesse, SIPOC |
+| **6. Digitale Fähigkeiten** | Verbundene digitale Werkzeuge, aktuelle Daten und der sichere Umgang mit KI | Unterstützen die digitalen Werkzeuge den Prozess, oder gibt es Insellösungen? | Yona, MCP und API, Entra-Sync |
 
 ## 🧭 BISY Kompass: Berechne deinen Score
 
@@ -46,12 +46,12 @@ Schiebe für jede Dimension den grauen Punkt auf den Ist-Wert heute und den mage
 
 | Dimension | Vorher | Nachher |
 | --- | :---: | :---: |
-| Strategische Ausrichtung | 1 | 4 |
-| Situative Führung | 2 | 4 |
-| Klare Verantwortlichkeiten | 1 | 5 |
-| Proaktives Denken | 2 | 4 |
-| Effizientes Umsetzen | 2 | 4 |
-| Digitale Fähigkeiten | 2 | 4 |
+| 1. Strategische Ausrichtung | 1 | 4 |
+| 2. Situative Führung | 2 | 4 |
+| 3. Klare Verantwortlichkeiten | 1 | 5 |
+| 4. Proaktives Denken | 2 | 4 |
+| 5. Effizientes Umsetzen | 2 | 4 |
+| 6. Digitale Fähigkeiten | 2 | 4 |
 | **Summe** | **10** | **25** |
 
 **Ergebnis:**

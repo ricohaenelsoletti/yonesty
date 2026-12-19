@@ -110,19 +110,18 @@ window.bisyPdf = function (data) {
       font("bold", 9.5, INK); var lw = doc.getTextWidth(lab);
       font("normal", 9.5, INK);
       var words = txt.split(" "), first = "", k2 = 0;
-      while (k2 < words.length && doc.getTextWidth((first ? first + " " : "") + words[k2]) <= W - 4 - lw) { first = (first ? first + " " : "") + words[k2]; k2++; }
+      while (k2 < words.length && doc.getTextWidth((first ? first + " " : "") + words[k2]) <= W - lw) { first = (first ? first + " " : "") + words[k2]; k2++; }
       var rest = words.slice(k2).join(" ");
-      var more = rest ? doc.splitTextToSize(rest, W - 4) : [];
-      doc.setFillColor.apply(doc, color); doc.circle(L + 1.2, y - 1.2, 0.9, "F");
-      font("bold", 9.5, INK); doc.text(lab, L + 4, y);
-      font("normal", 9.5, INK); doc.text(first, L + 4 + lw, y);
-      for (var m = 0; m < more.length; m++) doc.text(more[m], L + 4, y + (m + 1) * 4.6);
+      var more = rest ? doc.splitTextToSize(rest, W - 5) : [];
+      font("bold", 9.5, INK); doc.text(lab, L, y);
+      font("normal", 9.5, INK); doc.text(first, L + lw, y);
+      for (var m = 0; m < more.length; m++) doc.text(more[m], L + 5, y + (m + 1) * 4.6);
       y += (1 + more.length) * 4.6 + 2.2;
     }
   }
   block("So steht deine Organisation heute", data.istIntro, data.istTexte, GREY);
   y += 5;
-  block("So sieht deine Organisation aus, wenn das Ziel erreicht ist", "Stell dir deine Organisation in 6 bis 12 Monaten vor:", data.zielTexte, MAG,
+  block("Richtungsanzeige: So kann deine Organisation aussehen", "Der BISY Kompass zeigt eine mögliche Richtung, in die deine Organisation steuern kann. Stell dir deine Organisation in 6 bis 12 Monaten vor, wenn sie diesen Kurs hält:", data.zielTexte, MAG,
         data.ziel.map(function (z, i) { return z - data.ist[i]; }));
   font("bold", 9.5, PLUM); var zi = doc.splitTextToSize(data.zielIntro, W); doc.text(zi, L, y + 1, { lineHeightFactor: 1.4 }); y += zi.length * 4.9 + 6;
 
@@ -131,7 +130,7 @@ window.bisyPdf = function (data) {
   doc.setFillColor.apply(doc, PLUM); doc.roundedRect(L, cy2, W, 48, 2.5, 2.5, "F");
   font("bold", 15, [255, 255, 255]); doc.text("Your next step: Erlebe yonesty in einer Demo", L + 8, cy2 + 11);
   font("normal", 9.8, [255, 255, 255]);
-  doc.text(doc.splitTextToSize("Sieh dir an, wie yonesty deine Organisation vom heutigen Stand zu diesem Zielbild führt. Buche eine persönliche Demo auf www.yonesty.cloud oder sprich deinen yonesty Partner an.", W - 16), L + 8, cy2 + 19, { lineHeightFactor: 1.4 });
+  doc.text(doc.splitTextToSize("Sieh dir an, wie yonesty deine Organisation vom heutigen Stand in diese Richtung führt. Buche eine persönliche Demo auf www.yonesty.cloud oder sprich deinen yonesty Partner an.", W - 16), L + 8, cy2 + 19, { lineHeightFactor: 1.4 });
   doc.setFillColor.apply(doc, MAG); doc.roundedRect(L + 8, cy2 + 32, 42, 10, 2, 2, "F");
   font("bold", 10.5, [255, 255, 255]); doc.text("Demo buchen", L + 29, cy2 + 38.6, { align: "center" });
   doc.link(L + 8, cy2 + 32, 42, 10, { url: DEMO });
