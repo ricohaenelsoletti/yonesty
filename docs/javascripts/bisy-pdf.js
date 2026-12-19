@@ -171,7 +171,7 @@ window.bisyPdf = function (data) {
   var QA = [["Warum handeln?", "Der Ist-Zustand zeigt, wo deine Organisation noch Luft nach oben hat."],
             ["Was ist zu tun?", "Zielzustand festlegen und daraus Maßnahmen ableiten."],
             ["Wie gehst du vor?", "Mit den Top 10 Schritten oben, Phase für Phase."],
-            ["Wozu das Ganze?", "Die sechs Erfolgsfähigkeiten ausbauen, für mehr Anpassungs- und Wettbewerbsfähigkeit."]];
+            ["Wozu das Ganze?", "Erfolgsfähigkeiten ausbauen, wettbewerbsfähig bleiben."]];
   var qh = 12 + QA.length * 7;
   doc.setFillColor(248, 236, 246); doc.roundedRect(L, y, W, qh, 2, 2, "F");
   doc.setFillColor.apply(doc, MAG); doc.rect(L, y, 1.5, qh, "F");
