@@ -4,6 +4,81 @@
               "Mitarbeiterentwicklung", "Führungsqualität", "Organisationsanpassungsfähigkeit"];
   var START = [[1, 4], [1, 5], [1, 4], [2, 4], [2, 4], [2, 4], [1, 4]];
 
+  var STUFEN = [
+    ["Ziele sind nicht greifbar, jeder arbeitet nach eigenem Verständnis.",
+     "Ziele existieren vor allem in den Köpfen einzelner Personen.",
+     "Ziele sind teilweise aufgeschrieben, aber verstreut und uneinheitlich.",
+     "Ziele sind dokumentiert, aber noch nicht mit Verantwortlichen und Prozessen verbunden.",
+     "Ziele sind dokumentiert, mit Verantwortlichen verbunden und weitgehend aktuell.",
+     "Alle kennen die Ziele, wissen, wer sie verantwortet, und sehen jederzeit den aktuellen Stand."],
+    ["Zuständigkeiten sind unklar, manches bleibt liegen oder wird doppelt gemacht.",
+     "Wer wofür zuständig ist, wissen nur einzelne Personen.",
+     "Rollen sind teilweise beschrieben, etwa in verteilten Listen, aber nicht einheitlich.",
+     "Rollen sind beschrieben, aber noch nicht mit Personen und Prozessen verbunden.",
+     "Rollen sind beschrieben, Personen zugeordnet und weitgehend aktuell.",
+     "Alle wissen ohne Rückfrage, wer wofür zuständig ist, auch bei Urlaub oder einem Wechsel."],
+    ["Abläufe sind nicht beschrieben und laufen je nach Person anders.",
+     "Abläufe stecken in den Köpfen erfahrener Kolleginnen und Kollegen.",
+     "Einige Abläufe sind dokumentiert, aber verstreut und uneinheitlich.",
+     "Zentrale Abläufe sind dokumentiert, aber noch nicht mit Rollen und Zielen verbunden.",
+     "Zentrale Abläufe sind dokumentiert, mit Rollen und Zielen verbunden und weitgehend aktuell.",
+     "Alle finden jeden Ablauf in Sekunden, mit Verantwortlichen, Zweck und aktuellem Stand."],
+    ["Feedback findet kaum statt.",
+     "Feedback gibt es eher zufällig, je nach Führungskraft.",
+     "Es gibt einzelne Gesprächsformate, aber ohne einheitliche Struktur.",
+     "Feedbackgespräche sind strukturiert, die Ergebnisse werden aber selten weiterverfolgt.",
+     "Feedbackgespräche finden regelmäßig und strukturiert statt, mit vereinbarten nächsten Schritten.",
+     "Ehrliches Feedback ist selbstverständlich, regelmäßig und endet immer mit einem nächsten Schritt."],
+    ["Weiterbildung passiert nicht oder rein zufällig.",
+     "Weiterbildung entsteht auf Zuruf einzelner Personen.",
+     "Weiterbildungen werden teilweise erfasst, aber nicht an Rollen und Ziele gekoppelt.",
+     "Weiterbildungen sind dokumentiert, aber noch nicht mit Fähigkeiten und Rollen verbunden.",
+     "Weiterbildungen sind gezielt an Rollen, Fähigkeiten und Ziele gekoppelt.",
+     "Jede Person kennt ihren nächsten Entwicklungsschritt, abgeleitet aus Rolle, Skill Gap und Zielen."],
+    ["Führungskräfte haben kaum Überblick über Verantwortung und Fähigkeiten im Team.",
+     "Den Überblick haben einzelne Führungskräfte im Kopf.",
+     "Führungskräfte werten verstreute Excel-Listen von Hand aus.",
+     "Übersichten gibt es, sie sind aber nicht verbunden und schnell veraltet.",
+     "Führungskräfte haben Matrizen und RACI weitgehend aktuell im Blick.",
+     "Führungskräfte sehen auf einen Blick, wer was kann, wer wofür verantwortlich ist und wo Lücken sind."],
+    ["Veränderungen wie Rollenwechsel oder Reorganisation bringen viel Unruhe.",
+     "Veränderungen hängen am Wissen einzelner Personen.",
+     "Veränderungen werden mit verstreuten Unterlagen mühsam umgesetzt.",
+     "Veränderungen sind planbar, ihre Auswirkungen aber schwer zu überblicken.",
+     "Veränderungen lassen sich weitgehend sauber planen und umsetzen.",
+     "Die Organisation reagiert schnell und sicher auf Veränderungen, weil alle Zusammenhänge sichtbar sind."]
+  ];
+  var KURZ = ["Zieltransparenz", "Rollenklärung", "Prozessklarheit", "Feedbackkultur",
+              "Mitarbeiterentwicklung", "Führungsqualität", "Anpassungsfähigkeit"];
+
+  function istIntro(avg) {
+    if (avg < 1.5) return "Heute steckt vieles in einzelnen Köpfen. Das ist ein guter Ausgangspunkt, denn genau hier ist der Hebel am größten.";
+    if (avg < 2.5) return "Heute ist schon einiges dokumentiert, aber verteilt und wenig verbunden. Die Grundlagen sind da, jetzt geht es ums Verbinden.";
+    if (avg < 3.5) return "Heute gibt es eine solide Basis. Der nächste Schritt ist, Ziele, Rollen und Abläufe miteinander zu verbinden und aktuell zu halten.";
+    return "Heute ist deine Organisation schon weit. Jetzt geht es darum, das Erreichte zu halten und gezielt weiterzuentwickeln.";
+  }
+
+  function zielIntro(avg) {
+    if (avg >= 4) return "So wird yonesty zum Navigationssystem deiner Organisation: Alle wissen, wohin es geht, wer wofür zuständig ist und was der nächste Schritt ist.";
+    if (avg >= 3) return "Deine Organisation hat dann ein verbundenes Bild von sich selbst und kann darauf weiter aufbauen.";
+    return "Jeder Schritt zählt. Auch kleine Fortschritte machen die Organisation spürbar klarer.";
+  }
+
+  function summary(ist, ziel, si, sz) {
+    var n = DIMS.length, h = "";
+    h += '<div class="bisy-state bisy-state-ist"><h3>So steht deine Organisation heute</h3><p>' + istIntro(si / n) + "</p><ul>";
+    for (var i = 0; i < n; i++) h += "<li><strong>" + KURZ[i] + ":</strong> " + STUFEN[i][ist[i]] + "</li>";
+    h += "</ul></div>";
+    h += '<div class="bisy-state bisy-state-ziel"><h3>So sieht deine Organisation aus, wenn das Ziel erreicht ist</h3><p>Stell dir deine Organisation in 6 bis 12 Monaten vor:</p><ul>';
+    for (var k = 0; k < n; k++) {
+      var t = STUFEN[k][ziel[k]];
+      if (ziel[k] > ist[k]) t += ' <span class="bisy-up">(+' + (ziel[k] - ist[k]) + ")</span>";
+      h += "<li><strong>" + KURZ[k] + ":</strong> " + t + "</li>";
+    }
+    h += "</ul><p>" + zielIntro(sz / n) + "</p></div>";
+    return h;
+  }
+
   function slider(i) {
     var d = DIMS[i];
     var ticks = "";
@@ -112,6 +187,7 @@
       '<div class="bisy-sum">Summe (max. 35): Ist <strong id="bisy-ist"></strong> → Ziel <strong id="bisy-ziel"></strong></div>' +
       '<div class="bisy-result"><div class="bisy-score" id="bisy-score"></div><div id="bisy-text"></div></div>' +
       '<div id="bisy-radar"></div>' +
+      '<div id="bisy-summary"></div>' +
       '<div class="bisy-download"><button type="button" class="md-button md-button--primary" id="bisy-dl">Ergebnis als Bild herunterladen</button></div>';
     function calc() {
       var ist = [], ziel = [], si = 0, sz = 0;
@@ -137,6 +213,7 @@
         text.textContent = "BISY-Score: von " + si + " auf " + sz + " Punkte. " + einordnung(p) + ".";
       }
       document.getElementById("bisy-radar").innerHTML = radar(ist, ziel);
+      document.getElementById("bisy-summary").innerHTML = summary(ist, ziel, si, sz);
     }
     box.addEventListener("input", calc);
     document.getElementById("bisy-dl").addEventListener("click", download);

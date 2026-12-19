@@ -289,3 +289,7 @@
 .md-typeset .bisy-ticks { display: flex; justify-content: space-between; font-size: .6rem; color: var(--md-default-fg-color--light); margin: 0 .3rem; }
 .md-typeset .bisy-sum { text-align: center; margin-top: 1rem; }
 .md-typeset .bisy-download { text-align: center; margin-top: 1rem; }
+.md-typeset .bisy-state { border-left: 4px solid #888; padding: .2rem 1rem; margin: 1.2rem 0; }
+.md-typeset .bisy-state-ziel { border-left-color: #B814A0; background: rgba(184,20,160,.05); }
+.md-typeset .bisy-state h3 { margin-top: .6rem; }
+.md-typeset .bisy-up { color: #B814A0; font-weight: 700; }
