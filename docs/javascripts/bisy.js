@@ -64,31 +64,6 @@
     return "Jeder Schritt zählt. Auch kleine Fortschritte machen die Organisation spürbar klarer.";
   }
 
-  function summary(ist, ziel, si, sz) {
-    var n = DIMS.length, h = "";
-    h += '<div class="bisy-state bisy-state-ist"><h3>So steht deine Organisation heute</h3><p>' + istIntro(si / n) + "</p><ul>";
-    for (var i = 0; i < n; i++) h += "<li><strong>" + KURZ[i] + ":</strong> " + STUFEN[i][ist[i]] + "</li>";
-    h += "</ul></div>";
-    h += '<div class="bisy-state bisy-state-ziel"><h3>So sieht deine Organisation aus, wenn das Ziel erreicht ist</h3><p>Stell dir deine Organisation in 6 bis 12 Monaten vor:</p><ul>';
-    for (var k = 0; k < n; k++) {
-      var t = STUFEN[k][ziel[k]];
-      if (ziel[k] > ist[k]) t += ' <span class="bisy-up">(+' + (ziel[k] - ist[k]) + ")</span>";
-      h += "<li><strong>" + KURZ[k] + ":</strong> " + t + "</li>";
-    }
-    h += "</ul><p>" + zielIntro(sz / n) + "</p></div>";
-    return h;
-  }
-
-  var FRAGEN = [
-    "Sind Ziele für alle sichtbar, verständlich und mit Verantwortlichen verknüpft?",
-    "Ist jederzeit klar, wer wofür zuständig ist, ohne Rückfragen?",
-    "Sind zentrale Abläufe dokumentiert und auffindbar statt nur im Kopf?",
-    "Gibt es strukturierte, wiederkehrende Feedbackgespräche statt Zufallsgesprächen?",
-    "Sind Weiterbildungen und Aktivitäten gezielt an Ziele, Rollen und Fähigkeiten gekoppelt?",
-    "Haben Führungskräfte einen Überblick über Matrizen und RACI statt manueller Excel-Auswertungen?",
-    "Wie schnell kann die Organisation auf Veränderungen wie Rollenwechsel oder Reorganisation reagieren?"
-  ];
-
   function slider(i) {
     var d = DIMS[i];
     var ticks = "";
@@ -97,7 +72,7 @@
       '<div class="bisy-slider"><div class="bisy-track"><div class="bisy-fill" id="fill-' + i + '"></div></div>' +
       '<input type="range" min="0" max="5" step="1" value="' + START[i][0] + '" id="Ist ' + d + '" class="bisy-ist" aria-label="Ist heute: ' + d + '">' +
       '<input type="range" min="0" max="5" step="1" value="' + START[i][1] + '" id="Ziel ' + d + '" class="bisy-ziel" aria-label="Ziel mit yonesty: ' + d + '">' +
-      '</div><div class="bisy-ticks">' + ticks + '</div><div class="bisy-frage">' + FRAGEN[i] + '</div></div>';
+      '</div><div class="bisy-ticks">' + ticks + '</div><div class="bisy-live"><div class="bisy-live-ist" id="live-ist-' + i + '"></div><div class="bisy-live-ziel" id="live-ziel-' + i + '"></div></div></div>';
   }
 
   function einordnung(p) {
@@ -179,7 +154,6 @@
       '<div class="bisy-sum">Summe (max. 35): Ist <strong id="bisy-ist"></strong> → Ziel <strong id="bisy-ziel"></strong></div>' +
       '<div class="bisy-result"><div class="bisy-score" id="bisy-score"></div><div id="bisy-text"></div></div>' +
       '<div id="bisy-radar"></div>' +
-      '<div id="bisy-summary"></div>' +
       '<div class="bisy-download"><button type="button" class="md-button md-button--primary" id="bisy-dl">Ergebnis als PDF herunterladen</button></div>';
     function calc() {
       var ist = [], ziel = [], si = 0, sz = 0;
@@ -188,6 +162,8 @@
         var b = +document.getElementById("Ziel " + DIMS[i]).value;
         ist.push(a); ziel.push(b); si += a; sz += b;
         document.getElementById("val-" + i).textContent = "Ist " + a + " → Ziel " + b;
+        document.getElementById("live-ist-" + i).innerHTML = "<strong>Heute:</strong> " + STUFEN[i][a];
+        document.getElementById("live-ziel-" + i).innerHTML = "<strong>Ziel:</strong> " + STUFEN[i][b] + (b > a ? ' <span class="bisy-up">(+' + (b - a) + ")</span>" : "");
         var lo = Math.min(a, b) * 20, hi = Math.max(a, b) * 20;
         var f = document.getElementById("fill-" + i);
         f.style.left = lo + "%"; f.style.width = (hi - lo) + "%";
@@ -205,7 +181,6 @@
         text.textContent = "BISY-Score: von " + si + " auf " + sz + " Punkte. " + einordnung(p) + ".";
       }
       document.getElementById("bisy-radar").innerHTML = radar(ist, ziel);
-      document.getElementById("bisy-summary").innerHTML = summary(ist, ziel, si, sz);
     }
     box.addEventListener("input", function (ev) {
       var el = ev.target;
