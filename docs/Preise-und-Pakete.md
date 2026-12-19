@@ -20,7 +20,7 @@ Jedes Servicepaket enthält fünf Bausteine:
 
 1. **Methoden und Standards:** die soletti-Methodik in yonesty, zum Beispiel Interviewleitfäden, der Ziele-Management-Prozess, SIPOC, RACI und der Digitale Diamant, sowie BISY als Reifegrad deiner Organisation.
 2. **Sicherheit und Betrieb:** KI schreibt heute schnell Code. Eine App professionell zu betreiben, bleibt trotzdem eine Daueraufgabe. Genau die übernimmt yonesty für dich:
-    - **Software-Entwicklung:** Das Entwicklerteam entwickelt yonesty laufend weiter.
+    - **Kontinuierliche Verbesserung und Feature-Erweiterungen:** Das Entwicklerteam entwickelt yonesty laufend weiter.
     - **Betrieb:** stabil und sicher in TÜV-zertifizierten Rechenzentren in Deutschland, mit Entra-Sync, Zugriffsrechten und Nachweisen für Audits, siehe [Governance](Governance.md).
     - **Bereitschaft:** Bei einem Ausfall reagiert das Team werktags während der Geschäftszeiten.
     - **Updates:** Sicherheitslücken werden kurzfristig geschlossen.
