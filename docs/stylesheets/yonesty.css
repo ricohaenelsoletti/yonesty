@@ -269,3 +269,22 @@
 .md-typeset #bisy-radar { text-align: center; }
 .md-typeset .bisy-legend { text-align: center; font-size: .7rem; }
 .md-typeset .bisy-dot { display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; margin: 0 .3rem 0 .8rem; vertical-align: middle; }
+
+/* BISY Analyzer: Doppel-Schieberegler */
+.md-typeset .bisy-row { margin: .9rem 0 1.1rem; }
+.md-typeset .bisy-dim { display: flex; justify-content: space-between; font-weight: 600; font-size: .75rem; }
+.md-typeset .bisy-val { font-weight: 400; color: var(--md-default-fg-color--light); }
+.md-typeset .bisy-slider { position: relative; height: 1.6rem; margin: 0 .55rem; }
+.md-typeset .bisy-track { position: absolute; left: 0; right: 0; top: 50%; height: .35rem; margin-top: -.175rem; background: #e3e3e3; border-radius: .2rem; }
+.md-typeset .bisy-fill { position: absolute; top: 0; bottom: 0; border-radius: .2rem; }
+.md-typeset .bisy-slider input[type=range] { position: absolute; left: -.55rem; width: calc(100% + 1.1rem); top: 0; height: 1.6rem; margin: 0; background: none; pointer-events: none; -webkit-appearance: none; appearance: none; }
+.md-typeset .bisy-slider input[type=range]::-webkit-slider-runnable-track { background: none; border: none; }
+.md-typeset .bisy-slider input[type=range]::-moz-range-track { background: none; border: none; }
+.md-typeset .bisy-slider input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; pointer-events: auto; width: 1.1rem; height: 1.1rem; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.25); cursor: grab; }
+.md-typeset .bisy-slider input[type=range]::-moz-range-thumb { pointer-events: auto; width: 1rem; height: 1rem; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.25); cursor: grab; }
+.md-typeset .bisy-ist::-webkit-slider-thumb { background: #888; }
+.md-typeset .bisy-ist::-moz-range-thumb { background: #888; }
+.md-typeset .bisy-ziel::-webkit-slider-thumb { background: #B814A0; }
+.md-typeset .bisy-ziel::-moz-range-thumb { background: #B814A0; }
+.md-typeset .bisy-ticks { display: flex; justify-content: space-between; font-size: .6rem; color: var(--md-default-fg-color--light); margin: 0 .3rem; }
+.md-typeset .bisy-sum { text-align: center; margin-top: 1rem; }

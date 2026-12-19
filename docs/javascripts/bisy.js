@@ -4,10 +4,15 @@
               "Mitarbeiterentwicklung", "Führungsqualität", "Organisationsanpassungsfähigkeit"];
   var START = [[1, 4], [1, 5], [1, 4], [2, 4], [2, 4], [2, 4], [1, 4]];
 
-  function sel(val, id) {
-    var h = '<select id="' + id + '" aria-label="' + id + '">';
-    for (var i = 0; i <= 5; i++) h += '<option value="' + i + '"' + (i === val ? " selected" : "") + ">" + i + "</option>";
-    return h + "</select>";
+  function slider(i) {
+    var d = DIMS[i];
+    var ticks = "";
+    for (var t = 0; t <= 5; t++) ticks += "<span>" + t + "</span>";
+    return '<div class="bisy-row"><div class="bisy-dim">' + d + '<span class="bisy-val" id="val-' + i + '"></span></div>' +
+      '<div class="bisy-slider"><div class="bisy-track"><div class="bisy-fill" id="fill-' + i + '"></div></div>' +
+      '<input type="range" min="0" max="5" step="1" value="' + START[i][0] + '" id="Ist ' + d + '" class="bisy-ist" aria-label="Ist heute: ' + d + '">' +
+      '<input type="range" min="0" max="5" step="1" value="' + START[i][1] + '" id="Ziel ' + d + '" class="bisy-ziel" aria-label="Ziel mit yonesty: ' + d + '">' +
+      '</div><div class="bisy-ticks">' + ticks + '</div></div>';
   }
 
   function einordnung(p) {
@@ -49,21 +54,24 @@
     if (!box || box.dataset.ready) return;
     box.dataset.ready = "1";
     var rows = "";
-    for (var i = 0; i < DIMS.length; i++) {
-      rows += "<tr><td>" + DIMS[i] + "</td><td>" + sel(START[i][0], "Ist " + DIMS[i]) +
-              "</td><td>" + sel(START[i][1], "Ziel " + DIMS[i]) + "</td></tr>";
-    }
+    for (var i = 0; i < DIMS.length; i++) rows += slider(i);
     box.innerHTML =
-      '<table><thead><tr><th>Dimension</th><th>Ist heute</th><th>Ziel mit yonesty</th></tr></thead><tbody>' +
-      rows + '</tbody><tfoot><tr><th>Summe (max. 35)</th><th id="bisy-ist"></th><th id="bisy-ziel"></th></tr></tfoot></table>' +
+      '<div class="bisy-legend"><span class="bisy-dot" style="background:#888"></span> Ist heute <span class="bisy-dot" style="background:#B814A0"></span> Ziel mit yonesty</div>' +
+      rows +
+      '<div class="bisy-sum">Summe (max. 35): Ist <strong id="bisy-ist"></strong> → Ziel <strong id="bisy-ziel"></strong></div>' +
       '<div class="bisy-result"><div class="bisy-score" id="bisy-score"></div><div id="bisy-text"></div></div>' +
-      '<div id="bisy-radar"></div><div class="bisy-legend"><span class="bisy-dot" style="background:#888"></span> Ist heute <span class="bisy-dot" style="background:#B814A0"></span> Ziel mit yonesty</div>';
+      '<div id="bisy-radar"></div>';
     function calc() {
       var ist = [], ziel = [], si = 0, sz = 0;
       for (var i = 0; i < DIMS.length; i++) {
         var a = +document.getElementById("Ist " + DIMS[i]).value;
         var b = +document.getElementById("Ziel " + DIMS[i]).value;
         ist.push(a); ziel.push(b); si += a; sz += b;
+        document.getElementById("val-" + i).textContent = "Ist " + a + " → Ziel " + b;
+        var lo = Math.min(a, b) * 20, hi = Math.max(a, b) * 20;
+        var f = document.getElementById("fill-" + i);
+        f.style.left = lo + "%"; f.style.width = (hi - lo) + "%";
+        f.style.background = b >= a ? "#B814A0" : "#888";
       }
       document.getElementById("bisy-ist").textContent = si;
       document.getElementById("bisy-ziel").textContent = sz;
@@ -78,7 +86,7 @@
       }
       document.getElementById("bisy-radar").innerHTML = radar(ist, ziel);
     }
-    box.addEventListener("change", calc);
+    box.addEventListener("input", calc);
     calc();
   }
 

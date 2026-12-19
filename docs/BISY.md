@@ -32,7 +32,7 @@ Analog zu den 7 Nutzenhebeln aus der ROI-Betrachtung:
 
 ## BISY Analyzer: Berechne deinen Score
 
-Wähle für jede Dimension den Ist-Wert heute und den Zielwert mit yonesty in 6 bis 12 Monaten. Der BISY-Score und das Netzdiagramm aktualisieren sich sofort. Vorbelegt ist die Beispielrechnung von unten. Deine Eingaben bleiben in deinem Browser, nichts wird gespeichert oder übertragen.
+Schiebe für jede Dimension den grauen Punkt auf den Ist-Wert heute und den magentafarbenen Punkt auf den Zielwert mit yonesty in 6 bis 12 Monaten. Der BISY-Score und das Netzdiagramm aktualisieren sich sofort. Vorbelegt ist die Beispielrechnung von unten. Deine Eingaben bleiben in deinem Browser, nichts wird gespeichert oder übertragen.
 
 <div id="bisy-analyzer" class="bisy-analyzer"></div>
 
