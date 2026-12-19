@@ -1,4 +1,4 @@
-/* BISY Ergebnis als PDF im yonesty CD. Wird erst beim Klick geladen. */
+/* BISY Report als PDF im yonesty CD. Wird erst beim Klick geladen. */
 window.bisyPdf = function (data) {
   var DEMO = "https://webforms.pipedrive.com/f/72xwRaWCia7uJ5VyrppImmJ08k0GkKNYUNahdGR2oKudbrHHwre46SoVJhAqdAD3aj";
   var A = window.BISY_ASSETS, J = window.jspdf.jsPDF;
@@ -139,5 +139,5 @@ window.bisyPdf = function (data) {
 
   var pages = doc.getNumberOfPages();
   for (var pg = 1; pg <= pages; pg++) { doc.setPage(pg); footer(pg, pages); }
-  doc.save("yonesty-BISY-Kompass.pdf");
+  doc.save("yonesty-BISY-Report.pdf");
 };
