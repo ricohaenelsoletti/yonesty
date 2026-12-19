@@ -37,7 +37,7 @@ Alle Preise verstehen sich netto zzgl. der jeweils gültigen gesetzlichen Mehrwe
 
 Die Preise der Pakete sind bei allen Anbietern gleich.
 
-Im Sinne einer fairen Partnerschaft zwischen den Vertragsparteien und den eingesetzten Unterauftragnehmern verpflichtet sich der Kunde, regelmäßig zu prüfen, ob seine Nutzung der yonesty App den Mietbedingungen entspricht und ob das gewählte Paket noch zur Größe und Nutzung seiner Organisation passt. Der Anbieter unterstützt ihn dabei.
+Im Sinne einer fairen Partnerschaft zwischen den Vertragsparteien und den eingesetzten Unterauftragnehmern verpflichtet sich der Kunde, regelmäßig, mindestens alle 3 Monate, zu prüfen, ob seine Nutzung der yonesty App den Mietbedingungen entspricht und ob das gewählte Paket noch zur Größe und Nutzung seiner Organisation passt. Der Anbieter unterstützt ihn dabei.
 
 Wächst die Organisation über das gewählte Paket hinaus, wechselt der Vertrag zum nächsten Abrechnungsmonat in das passende Paket. Dieser Paketwechsel ist keine Preisanpassung und begründet kein Sonderkündigungsrecht. Das ordentliche Kündigungsrecht des Kunden bleibt unberührt.
 
