@@ -137,9 +137,7 @@ window.bisyPdf = function (data) {
     ["Phase 1: Evaluieren mit Demo", [
       ["Persönliche Demo buchen auf www.yonesty.cloud oder beim yonesty Partner", ""],
       ["BISY Kompass im Führungskreis ausfüllen und Zielwerte festlegen", "1 bis 6"],
-      ["Einen Startpfad wählen: Think BIG, start small", "1"],
-      ["Betriebsrat früh einbinden, mit der Muster-Betriebsvereinbarung", ""],
-      ["Organisationspaket und Betriebsmodell wählen", ""]]],
+      ["Einen Startpfad wählen: Think BIG, start small", "1"]]],
     ["Phase 2: Einrichten und Vorbereiten", [
       ["Organisation anlegen und Unternehmensbeschreibung pflegen", "6"],
       ["Mitarbeitende über Microsoft Entra synchronisieren, mit Login und MFA", "6"],
@@ -150,7 +148,7 @@ window.bisyPdf = function (data) {
       ["Rollen beschreiben und Personen zuordnen", "3"],
       ["Prozesslandkarte anlegen, mit SIPOC an jedem Prozess", "5"],
       ["Rollen mit Prozessen (RACI) und Prozesse mit Zielen verbinden", "1, 3, 5"],
-      ["Fähigkeiten anlegen und Soll-Level an den Rollen hinterlegen", "2"],
+      ["Fähigkeiten von Rollen mit Soll-Level anlegen", "2"],
       ["Weiterbildungskatalog mit Aktivitätsvorlagen aufbauen", "4"],
       ["Yona aktivieren und über MCP oder API anbinden", "6"],
       ["yonesty Navigator ausbilden, die für aktuelle Daten sorgen", "6"]]],
@@ -159,6 +157,7 @@ window.bisyPdf = function (data) {
       ["Aus jedem Feedback einen nächsten Schritt als Aktivität ableiten", "2, 4"],
       ["News nutzen, um Veränderungen zu teilen", "4"],
       ["Matrizen und RACI regelmäßig prüfen, Lücken mit Yona finden", "3"],
+      ["Automatische Reports und Slides aus yonesty generieren, für gute Kommunikation und gute Führung", "1, 2"],
       ["BISY Kompass nach 6 bis 12 Monaten erneut ausfüllen und Fortschritt feiern", "1 bis 6"]]]
   ];
   for (var g = 0; g < CHECK.length; g++) {
@@ -167,10 +166,11 @@ window.bisyPdf = function (data) {
     for (var c = 0; c < CHECK[g][1].length; c++) {
       var it2 = CHECK[g][1][c];
       doc.setDrawColor.apply(doc, PLUM); doc.setLineWidth(0.35); doc.roundedRect(L, y - 3.4, 3.8, 3.8, 0.6, 0.6, "S");
-      font("normal", 9.5, INK); doc.text(it2[0], L + 6.5, y);
+      font("normal", 9.5, INK); var il = doc.splitTextToSize(it2[0], W - 24); doc.text(il, L + 6.5, y, { lineHeightFactor: 1.35 });
       font("bold", 8.5, MAG); doc.text(it2[1], R, y, { align: "right" });
-      doc.setDrawColor.apply(doc, LIGHT); doc.setLineWidth(0.2); doc.line(L + 6.5, y + 1.8, R, y + 1.8);
-      y += 5.3;
+      var ex = (il.length - 1) * 4.5;
+      doc.setDrawColor.apply(doc, LIGHT); doc.setLineWidth(0.2); doc.line(L + 6.5, y + 1.8 + ex, R, y + 1.8 + ex);
+      y += 5.3 + ex;
     }
   }
   font("normal", 8, GREY);

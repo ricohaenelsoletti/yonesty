@@ -149,7 +149,7 @@
       '<div class="bisy-sum">Summe (max. ' + MAX + '): Ist <strong id="bisy-ist"></strong> → Ziel <strong id="bisy-ziel"></strong></div>' +
       '<div class="bisy-result"><div class="bisy-label">Reifegrad deiner Organisation in Punkten (max. ' + MAX + ')</div><div class="bisy-score" id="bisy-score"></div><div class="bisy-plus" id="bisy-plus"></div><div id="bisy-text"></div></div>' +
       '<div id="bisy-radar"></div>' +
-      '<div class="bisy-download"><button type="button" class="md-button md-button--primary" id="bisy-dl">Report als PDF herunterladen</button><div class="bisy-dl-note">Du bekommst deinen Report mit Netzdiagramm, Ist-Zustand, Richtungsanzeige und einer Checkliste für die nächsten Schritte in yonesty als PDF, zum Beispiel für den Führungskreis.</div></div>';
+      '<div class="bisy-download"><button type="button" class="md-button md-button--primary" id="bisy-dl">Deinen Report als PDF herunterladen</button><div class="bisy-dl-note">Du bekommst deinen Report mit Netzdiagramm, Ist-Zustand, Richtungsanzeige und einer Checkliste für die nächsten Schritte in yonesty als PDF, zum Beispiel für den Führungskreis.</div></div>';
     function calc() {
       var ist = [], ziel = [], si = 0, sz = 0;
       for (var i = 0; i < DIMS.length; i++) {
