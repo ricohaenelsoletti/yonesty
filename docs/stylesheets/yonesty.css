@@ -259,8 +259,3 @@
 .md-typeset .yo-price-box .yo-price-unit { font-size: .9rem; font-weight: 700; margin-top: .5rem; }
 .md-typeset .yo-price-box .yo-price-note { font-size: .7rem; margin-top: .8rem; line-height: 1.4; }
 
-/* Bausteine-Liste mit Baustein-Symbol statt Aufzählungszeichen */
-.md-typeset .yo-bausteine > ul { list-style: none; margin-left: 0; }
-.md-typeset .yo-bausteine > ul > li { margin-left: 0; }
-.md-typeset .yo-bausteine > ul > li::marker { content: ""; }
-.md-typeset .yo-brick { color: #B814A0; margin-right: .2rem; }

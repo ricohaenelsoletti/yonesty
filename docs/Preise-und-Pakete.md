@@ -18,20 +18,16 @@ Du zahlst nicht für die Software, sondern für das, was sie wirksam macht. Als 
 
 Jedes Organisationspaket enthält fünf Bausteine:
 
-<div class="yo-bausteine" markdown>
-
-- :material-toy-brick:{ .yo-brick } **Baustein 1 – Methoden und Standards:** die soletti-Methodik in yonesty, zum Beispiel Interviewleitfäden, der Ziele-Management-Prozess, SIPOC, RACI und der Digitale Diamant, sowie BISY als Reifegrad deiner Organisation.
-- :material-toy-brick:{ .yo-brick } **Baustein 2 – Sicherheit und Betrieb:** KI schreibt heute schnell Code. Eine App professionell zu betreiben, bleibt trotzdem eine Daueraufgabe. Genau die übernimmt yonesty für dich:
+- **Baustein 1: Methoden und Standards.** Die soletti-Methodik in yonesty, zum Beispiel Interviewleitfäden, der Ziele-Management-Prozess, SIPOC, RACI und der Digitale Diamant, sowie BISY als Reifegrad deiner Organisation.
+- **Baustein 2: Sicherheit und Betrieb.** KI schreibt heute schnell Code. Eine App professionell zu betreiben, bleibt trotzdem eine Daueraufgabe. Genau die übernimmt yonesty für dich:
     - **Kontinuierliche Verbesserung und Feature-Erweiterungen:** Das Entwicklerteam entwickelt yonesty laufend weiter.
     - **Betrieb:** stabil und sicher in TÜV-zertifizierten Rechenzentren in Deutschland, mit Entra-Sync, Zugriffsrechten und Nachweisen für Audits, siehe [Governance](Governance.md).
     - **Bereitschaft:** Bei einem Ausfall reagiert das Team werktags während der Geschäftszeiten.
     - **Updates:** Sicherheitslücken werden kurzfristig geschlossen.
     - **Backups:** Deine Daten werden gesichert und bei Bedarf wiederhergestellt, siehe [Betriebsmodelle](Betriebsmodelle.md).
-- :material-toy-brick:{ .yo-brick } **Baustein 3 – Anbindung:** Yona über MCP in KI-Umgebungen wie Claude, ChatGPT oder Copilot und andere Systeme über die API, siehe [Yona, MCP und API](MCP.md).
-- :material-toy-brick:{ .yo-brick } **Baustein 4 – Service und Support:** dein yonesty Partner im Second Level und das Entwicklerteam im Third Level, siehe [Service und Support](Service-und-Support.md).
-- :material-toy-brick:{ .yo-brick } **Baustein 5 – Ergebnis im Alltag:** kostenlose Zertifikatskurse zum [yonesty Navigator und Navigator+](Zertifikate.md), damit deine Teams vom ersten Tag an sicher mit yonesty arbeiten.
-
-</div>
+- **Baustein 3: Anbindung.** Yona über MCP in KI-Umgebungen wie Claude, ChatGPT oder Copilot und andere Systeme über die API, siehe [Yona, MCP und API](MCP.md).
+- **Baustein 4: Service und Support.** Dein yonesty Partner im Second Level und das Entwicklerteam im Third Level, siehe [Service und Support](Service-und-Support.md).
+- **Baustein 5: Ergebnis im Alltag.** Kostenlose Zertifikatskurse zum [yonesty Navigator und Navigator+](Zertifikate.md), damit deine Teams vom ersten Tag an sicher mit yonesty arbeiten.
 
 ## Die Organisationspakete
 
