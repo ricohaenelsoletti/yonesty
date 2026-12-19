@@ -32,9 +32,13 @@ Grundlage sind die sechs Erfolgsfähigkeiten aus dem soletti-Hebel: Gute Führun
 | **Effizientes Umsetzen** | Dokumentierte, schlanke Abläufe mit klarem Zweck und kurzen Entscheidungswegen | Wie lange dauert es von der Entscheidung bis zur ersten spürbaren Veränderung? | Prozesse, SIPOC |
 | **Digitale Fähigkeiten** | Verbundene digitale Werkzeuge, aktuelle Daten und der sichere Umgang mit KI | Unterstützen die digitalen Werkzeuge den Prozess, oder gibt es Insellösungen? | Yona, MCP und API, Entra-Sync |
 
-## BISY Kompass: Berechne deinen Score
+## 🧭 BISY Kompass: Berechne deinen Score
 
-Der BISY Kompass ist ein einfaches Reifegradmodell zur Selbsteinschätzung. Er zeigt, wo deine Organisation heute steht und wohin sie mit yonesty kommen kann. Schiebe für jede Dimension den grauen Punkt auf den Ist-Wert heute und den magentafarbenen Punkt auf den Zielwert mit yonesty in 6 bis 12 Monaten. Unter jedem Regler siehst du sofort, was der gewählte Wert bedeutet: wie deine Organisation heute steht und wie sie aussieht, wenn das Ziel erreicht ist. BISY-Score und Netzdiagramm aktualisieren sich mit. Vorbelegt ist die Beispielrechnung von unten. Deine Eingaben bleiben in deinem Browser, nichts wird gespeichert oder übertragen. Mit „Ergebnis als PDF herunterladen“ bekommst du dein Ergebnis mit Netzdiagramm, Ist-Zustand und Zielbild als PDF, zum Beispiel für den Führungskreis.
+Der BISY Kompass ist ein einfaches Reifegradmodell zur Selbsteinschätzung. Er zeigt, wo deine Organisation heute steht und wohin sie mit yonesty kommen kann.
+
+Wie jeder Kompass zeigt er eine klare Richtung: vom heutigen Stand zu deinen neuen Impact-Werten. Unter jedem Regler siehst du, wie dieses Zielbild konkret aussieht. Den Weg dorthin geht deine Organisation Schritt für Schritt, mit yonesty als Navigationssystem. **Das braucht Disziplin. Disziplin ist die Fähigkeit, das Wichtige zu tun, bevor es dringend wird und brennt.**
+
+Schiebe für jede Dimension den grauen Punkt auf den Ist-Wert heute und den magentafarbenen Punkt auf den Zielwert mit yonesty in 6 bis 12 Monaten. Unter jedem Regler siehst du sofort, was der gewählte Wert bedeutet: wie deine Organisation heute steht und wie sie aussieht, wenn das Ziel erreicht ist. BISY-Score und Netzdiagramm aktualisieren sich mit. Vorbelegt ist die Beispielrechnung von unten. Deine Eingaben bleiben in deinem Browser, nichts wird gespeichert oder übertragen. Mit „Ergebnis als PDF herunterladen“ bekommst du dein Ergebnis mit Netzdiagramm, Ist-Zustand und Zielbild als PDF, zum Beispiel für den Führungskreis.
 
 <div id="bisy-analyzer" class="bisy-analyzer"></div>
 
