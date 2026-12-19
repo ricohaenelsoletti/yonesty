@@ -13,8 +13,8 @@ window.bisyPdf = function (data) {
 
   function header() {
     doc.addImage(A.logo, "PNG", L, 14, 11, 13.1);
-    font("bold", 18, PLUM); doc.text("Business Impact Score (BISY)", L + 16, 21.5);
-    font("normal", 9.5, GREY); doc.text("Selbsteinschätzung deiner Organisation · Stand " + heute, L + 16, 27);
+    font("bold", 18, PLUM); doc.text("Business Impact Score für yonesty (BISY)", L + 16, 21.5);
+    font("normal", 9.5, GREY); doc.text("BISY Kompass · Selbsteinschätzung deiner Organisation · Stand " + heute, L + 16, 27);
     doc.setDrawColor.apply(doc, MAG); doc.setLineWidth(0.8); doc.line(L, 32, R, 32);
   }
   function footer(p, n) {
@@ -136,5 +136,5 @@ window.bisyPdf = function (data) {
 
   var pages = doc.getNumberOfPages();
   for (var pg = 1; pg <= pages; pg++) { doc.setPage(pg); footer(pg, pages); }
-  doc.save("yonesty-BISY-Ergebnis.pdf");
+  doc.save("yonesty-BISY-Kompass.pdf");
 };

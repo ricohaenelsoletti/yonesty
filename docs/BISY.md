@@ -30,9 +30,9 @@ Analog zu den 7 Nutzenhebeln aus der ROI-Betrachtung:
 | **Führungsqualität / Überblick** | Haben Führungskräfte Matrizen-/RACI-Überblick statt manueller Excel-Auswertung? | Matrizen, RACI |
 | **Organisationsanpassungsfähigkeit** | Wie schnell kann die Organisation auf Veränderungen (Rollenwechsel, Reorg) reagieren? | Gesamtsystem + Yona |
 
-## BISY Analyzer: Berechne deinen Score
+## BISY Kompass: Berechne deinen Score
 
-Schiebe für jede Dimension den grauen Punkt auf den Ist-Wert heute und den magentafarbenen Punkt auf den Zielwert mit yonesty in 6 bis 12 Monaten. Der BISY-Score, das Netzdiagramm und die Beschreibung, wie deine Organisation heute steht und wie sie aussieht, wenn das Ziel erreicht ist, aktualisieren sich sofort. Vorbelegt ist die Beispielrechnung von unten. Deine Eingaben bleiben in deinem Browser, nichts wird gespeichert oder übertragen. Mit „Ergebnis als PDF herunterladen“ bekommst du dein Ergebnis mit Netzdiagramm, Ist-Zustand und Zielbild als PDF, zum Beispiel für den Führungskreis.
+Der BISY Kompass ist ein einfaches Reifegradmodell zur Selbsteinschätzung. Er zeigt, wo deine Organisation heute steht und wohin sie mit yonesty kommen kann. Schiebe für jede Dimension den grauen Punkt auf den Ist-Wert heute und den magentafarbenen Punkt auf den Zielwert mit yonesty in 6 bis 12 Monaten. Der BISY-Score, das Netzdiagramm und die Beschreibung, wie deine Organisation heute steht und wie sie aussieht, wenn das Ziel erreicht ist, aktualisieren sich sofort. Vorbelegt ist die Beispielrechnung von unten. Deine Eingaben bleiben in deinem Browser, nichts wird gespeichert oder übertragen. Mit „Ergebnis als PDF herunterladen“ bekommst du dein Ergebnis mit Netzdiagramm, Ist-Zustand und Zielbild als PDF, zum Beispiel für den Führungskreis.
 
 <div id="bisy-analyzer" class="bisy-analyzer"></div>
 

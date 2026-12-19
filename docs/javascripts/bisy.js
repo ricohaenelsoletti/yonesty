@@ -1,4 +1,4 @@
-/* BISY Analyzer: Ist- und Zielwerte je Dimension, Summe, Steigerung und Netzdiagramm */
+/* BISY Kompass: Ist- und Zielwerte je Dimension, Summe, Steigerung und Netzdiagramm */
 (function () {
   var DIMS = ["Zieltransparenz", "Rollenklärung", "Prozessklarheit", "Feedbackkultur",
               "Mitarbeiterentwicklung", "Führungsqualität", "Organisationsanpassungsfähigkeit"];
