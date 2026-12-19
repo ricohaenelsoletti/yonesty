@@ -35,7 +35,7 @@ window.bisyPdf = function (data) {
   font("x", 40, MAG); doc.text(data.score, L, y + 6);
   font("bold", 11, INK); doc.text("Organisationsreife (BISY-Score)", L, y + 14);
   font("normal", 10, INK);
-  doc.text(doc.splitTextToSize("Von " + data.si + " auf " + data.sz + " von 35 Punkten. " + data.einordnung + ".", 78), L, y + 20, { lineHeightFactor: 1.4 });
+  doc.text(doc.splitTextToSize("Von " + data.si + " auf " + data.sz + " von " + data.max + " Punkten, Reifegrad " + Math.round(data.si / data.max * 100) + "\u00a0% auf " + Math.round(data.sz / data.max * 100) + "\u00a0%. " + data.einordnung + ".", 78), L, y + 20, { lineHeightFactor: 1.4 });
 
   /* Tabelle */
   y = 138;
@@ -50,11 +50,11 @@ window.bisyPdf = function (data) {
   }
   var sy = y + 8 + data.dims.length * 8;
   doc.setDrawColor.apply(doc, GREY); doc.line(L, sy - 5.5, L + TW, sy - 5.5);
-  font("bold", 9.5, INK); doc.text("Summe (max. 35)", L, sy); doc.text(String(data.si), CI, sy, { align: "center" });
+  font("bold", 9.5, INK); doc.text("Summe (max. " + data.max + ")", L, sy); doc.text(String(data.si), CI, sy, { align: "center" });
   font("bold", 9.5, MAG); doc.text(String(data.sz), CZ, sy, { align: "center" });
 
   /* Netzdiagramm */
-  var cx = 152, cy = 78, rr = 24, n = data.dims.length;
+  var cx = 143, cy = 78, rr = 24, n = data.dims.length;
   function pt(k, v) { var a = -Math.PI / 2 + k * 2 * Math.PI / n; return [cx + Math.cos(a) * rr * v / 5, cy + Math.sin(a) * rr * v / 5]; }
   function poly(vals, fill, stroke, alpha) {
     var p0 = pt(0, vals[0]), segs = [];
@@ -80,8 +80,8 @@ window.bisyPdf = function (data) {
   }
   poly(data.ist, [136, 136, 136], [120, 120, 120], 0.35);
   poly(data.ziel, MAG, MAG, 0.2);
-  doc.setFillColor(136, 136, 136); doc.circle(130, 120, 1.6, "F"); font("normal", 8.5, INK); doc.text("Ist heute", 133.5, 121.2);
-  doc.setFillColor.apply(doc, MAG); doc.circle(153, 120, 1.6, "F"); doc.text("Ziel mit yonesty", 156.5, 121.2);
+  doc.setFillColor(136, 136, 136); doc.circle(121, 120, 1.6, "F"); font("normal", 8.5, INK); doc.text("Ist heute", 124.5, 121.2);
+  doc.setFillColor.apply(doc, MAG); doc.circle(144, 120, 1.6, "F"); doc.text("Ziel mit yonesty", 147.5, 121.2);
 
   /* Zielbild-Teaser auf Seite 1 */
   font("normal", 10, INK);

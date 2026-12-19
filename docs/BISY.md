@@ -16,19 +16,18 @@
 | 4 | Dokumentiert, verbunden, weitgehend aktuell |
 | 5 | Vollständig transparent, verbunden, in Echtzeit aktuell, für alle zugänglich |
 
-## Die 7 Bewertungsdimensionen
+## Die 6 Bewertungsdimensionen
 
-Analog zu den 7 Nutzenhebeln aus der ROI-Betrachtung:
+Grundlage sind die sechs Erfolgsfähigkeiten aus dem soletti-Hebel: Gute Führung entwickelt gute Mitarbeitende, sie gestalten gute Prozesse. Je zwei Fähigkeiten gehören zu Führung, Mitarbeitenden und Prozessen.
 
-| Dimension | Was wird bewertet | yonesty-Feature |
-| --- | --- | --- |
-| **Zieltransparenz** | Sind Ziele für alle sichtbar, verständlich und mit Verantwortlichen verknüpft? | Ziele |
-| **Rollenklärung** | Ist jederzeit klar, wer wofür zuständig ist, ohne Rückfragen? | Rollen |
-| **Prozessklarheit** | Sind zentrale Abläufe dokumentiert und auffindbar statt nur "im Kopf"? | Prozesse |
-| **Feedbackkultur** | Gibt es strukturierte, wiederkehrende Feedbackgespräche statt Zufallsgesprächen? | Feedback |
-| **Mitarbeiterentwicklung** | Sind Weiterbildung/Aktivitäten gezielt an Ziele, Rollen und Skills gekoppelt? | Aktivitäten, Fähigkeiten |
-| **Führungsqualität / Überblick** | Haben Führungskräfte Matrizen-/RACI-Überblick statt manueller Excel-Auswertung? | Matrizen, RACI |
-| **Organisationsanpassungsfähigkeit** | Wie schnell kann die Organisation auf Veränderungen (Rollenwechsel, Reorg) reagieren? | Gesamtsystem + Yona |
+| Dimension | Was wird bewertet | Leitfrage | yonesty-Feature |
+| --- | --- | --- | --- |
+| **Strategische Ausrichtung** | Klare Vision, Strategie und Ziele, die bis in die Teams reichen und mit Verantwortlichen verknüpft sind | Kann jede Person in einem Satz sagen, wohin die Organisation will? | Strategie, Ziele |
+| **Situative Führung** | Feedbackkultur, Führungskräfteentwicklung und gezielte Entwicklung der Mitarbeitenden über den Skill Gap | Haben deine Führungskräfte noch Zeit für Zukunft, oder löschen sie den ganzen Tag Feuer? | Feedback, Fähigkeiten |
+| **Klare Verantwortlichkeiten** | Definierte Rollen und klare Schnittstellen, ohne Lücken und Überschneidungen | Weiß bei jeder Aufgabe im Prozess eindeutig, wer entscheidet und wer umsetzt? | Rollen, RACI und Matrizen |
+| **Proaktives Denken** | Weiterbildung, Eigeninitiative und Anpassungsfähigkeit bei Veränderungen wie Rollenwechsel oder Reorganisation | Dürfen Mitarbeitende Ideen ausprobieren und Verbesserungen selbst anstoßen? | Aktivitäten, Weiterbildungskatalog, Gefühle |
+| **Effizientes Umsetzen** | Dokumentierte, schlanke Abläufe mit klarem Zweck und kurzen Entscheidungswegen | Wie lange dauert es von der Entscheidung bis zur ersten spürbaren Veränderung? | Prozesse, SIPOC |
+| **Digitale Fähigkeiten** | Verbundene digitale Werkzeuge, aktuelle Daten und der sichere Umgang mit KI | Unterstützen die digitalen Werkzeuge den Prozess, oder gibt es Insellösungen? | Yona, MCP und API, Entra-Sync |
 
 ## BISY Kompass: Berechne deinen Score
 
@@ -38,28 +37,21 @@ Der BISY Kompass ist ein einfaches Reifegradmodell zur Selbsteinschätzung. Er z
 
 ## Beispielrechnung
 
-| Bereich | Vorher | Nachher |
+| Dimension | Vorher | Nachher |
 | --- | :---: | :---: |
-| Zieltransparenz | 1 | 4 |
-| Rollenklärung | 1 | 5 |
-| Prozessklarheit | 1 | 4 |
-| Feedbackkultur | 2 | 4 |
-| Mitarbeiterentwicklung | 2 | 4 |
-| Führungsqualität | 2 | 4 |
-| Organisationsanpassungsfähigkeit | 1 | 4 |
-| **Summe** | **10** | **29** |
+| Strategische Ausrichtung | 1 | 4 |
+| Situative Führung | 2 | 4 |
+| Klare Verantwortlichkeiten | 1 | 5 |
+| Proaktives Denken | 2 | 4 |
+| Effizientes Umsetzen | 2 | 4 |
+| Digitale Fähigkeiten | 2 | 4 |
+| **Summe** | **10** | **25** |
 
 **Ergebnis:**
 
-- Vorher = 10 Punkte (von max. 35)
-- Nachher = 29 Punkte (von max. 35)
-- **=> +190 % Organisationsreife (BISY-Score)**
-
-<figure>
-    <img src="/screenshots/yonesty-BISY-Netzdiagramm.svg">
-    <figcaption>Das Netzdiagramm zeigt die fiktive Beispielbewertung: Vorher in Grau, nachher in Magenta. Je größer die Fläche, desto reifer die Organisation.</figcaption>
-</figure>
-
+- Vorher = 10 von 30 Punkten, also ein Reifegrad von 33 %
+- Nachher = 25 von 30 Punkten, also ein Reifegrad von 83 %
+- **=> +150 % Organisationsreife (BISY-Score)**
 
 ## Interpretationshilfe
 Was sagt der BISY-Score (Reifegrad in %) aus?

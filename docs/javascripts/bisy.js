@@ -1,55 +1,49 @@
 /* BISY Kompass: Ist- und Zielwerte je Dimension, Summe, Steigerung und Netzdiagramm */
 (function () {
-  var DIMS = ["Zieltransparenz", "Rollenklärung", "Prozessklarheit", "Feedbackkultur",
-              "Mitarbeiterentwicklung", "Führungsqualität", "Organisationsanpassungsfähigkeit"];
-  var START = [[1, 4], [1, 5], [1, 4], [2, 4], [2, 4], [2, 4], [1, 4]];
+  var DIMS = ["Strategische Ausrichtung", "Situative Führung", "Klare Verantwortlichkeiten",
+              "Proaktives Denken", "Effizientes Umsetzen", "Digitale Fähigkeiten"];
+  var START = [[1, 4], [2, 4], [1, 5], [2, 4], [2, 4], [2, 4]];
 
   var STUFEN = [
-    ["Ziele sind nicht greifbar, jeder arbeitet nach eigenem Verständnis.",
-     "Ziele existieren vor allem in den Köpfen einzelner Personen.",
-     "Ziele sind teilweise aufgeschrieben, aber verstreut und uneinheitlich.",
-     "Ziele sind dokumentiert, aber noch nicht mit Verantwortlichen und Prozessen verbunden.",
-     "Ziele sind dokumentiert, mit Verantwortlichen verbunden und weitgehend aktuell.",
-     "Alle kennen die Ziele, wissen, wer sie verantwortet, und sehen jederzeit den aktuellen Stand."],
+    ["Es gibt keine erkennbare Richtung, jeder arbeitet nach eigenem Verständnis.",
+     "Strategie und Ziele existieren vor allem in den Köpfen der Geschäftsführung.",
+     "Ziele sind teilweise aufgeschrieben, kommen aber nicht in allen Teams an.",
+     "Strategie und Ziele sind dokumentiert, aber noch nicht mit Verantwortlichen und Prozessen verbunden.",
+     "Strategie und Ziele sind bis in die Teams heruntergebrochen, mit Verantwortlichen verbunden und weitgehend aktuell.",
+     "Jede Person kann in einem Satz sagen, wohin die Organisation will, und sieht ihren Beitrag dazu."],
+    ["Führung bedeutet vor allem Feuer löschen, Feedback findet kaum statt.",
+     "Feedback und Entwicklung hängen vom Engagement einzelner Führungskräfte ab.",
+     "Es gibt einzelne Gesprächsformate, aber ohne einheitliche Struktur und ohne Bezug zu Fähigkeiten.",
+     "Feedbackgespräche sind strukturiert, Skill Gaps werden aber selten weiterverfolgt.",
+     "Feedbackgespräche finden regelmäßig statt, Skill Gaps sind sichtbar und führen zu vereinbarten nächsten Schritten.",
+     "Führungskräfte haben Zeit für Zukunft: Ehrliches Feedback ist selbstverständlich, und jede Person kennt ihren nächsten Entwicklungsschritt."],
     ["Zuständigkeiten sind unklar, manches bleibt liegen oder wird doppelt gemacht.",
      "Wer wofür zuständig ist, wissen nur einzelne Personen.",
      "Rollen sind teilweise beschrieben, etwa in verteilten Listen, aber nicht einheitlich.",
      "Rollen sind beschrieben, aber noch nicht mit Personen und Prozessen verbunden.",
-     "Rollen sind beschrieben, Personen zugeordnet und weitgehend aktuell.",
-     "Alle wissen ohne Rückfrage, wer wofür zuständig ist, auch bei Urlaub oder einem Wechsel."],
+     "Rollen sind Personen und Prozessen zugeordnet, die RACI ist weitgehend aktuell.",
+     "Bei jeder Aufgabe ist ohne Rückfrage klar, wer entscheidet und wer umsetzt, auch bei Urlaub oder einem Wechsel."],
+    ["Veränderungen bringen viel Unruhe, Weiterbildung passiert kaum.",
+     "Ideen und Weiterbildung entstehen auf Zuruf einzelner Personen.",
+     "Weiterbildungen werden teilweise erfasst, aber nicht an Rollen und Ziele gekoppelt.",
+     "Weiterbildungen sind dokumentiert, Veränderungen bleiben aber mühsam.",
+     "Mitarbeitende stoßen Verbesserungen selbst an, Weiterbildungen sind gezielt an Rollen und Ziele gekoppelt.",
+     "Die Organisation reagiert schnell und sicher auf Veränderungen, weil alle Zusammenhänge sichtbar sind und Mitarbeitende selbst gestalten."],
     ["Abläufe sind nicht beschrieben und laufen je nach Person anders.",
      "Abläufe stecken in den Köpfen erfahrener Kolleginnen und Kollegen.",
      "Einige Abläufe sind dokumentiert, aber verstreut und uneinheitlich.",
      "Zentrale Abläufe sind dokumentiert, aber noch nicht mit Rollen und Zielen verbunden.",
      "Zentrale Abläufe sind dokumentiert, mit Rollen und Zielen verbunden und weitgehend aktuell.",
-     "Alle finden jeden Ablauf in Sekunden, mit Verantwortlichen, Zweck und aktuellem Stand."],
-    ["Feedback findet kaum statt.",
-     "Feedback gibt es eher zufällig, je nach Führungskraft.",
-     "Es gibt einzelne Gesprächsformate, aber ohne einheitliche Struktur.",
-     "Feedbackgespräche sind strukturiert, die Ergebnisse werden aber selten weiterverfolgt.",
-     "Feedbackgespräche finden regelmäßig und strukturiert statt, mit vereinbarten nächsten Schritten.",
-     "Ehrliches Feedback ist selbstverständlich, regelmäßig und endet immer mit einem nächsten Schritt."],
-    ["Weiterbildung passiert nicht oder rein zufällig.",
-     "Weiterbildung entsteht auf Zuruf einzelner Personen.",
-     "Weiterbildungen werden teilweise erfasst, aber nicht an Rollen und Ziele gekoppelt.",
-     "Weiterbildungen sind dokumentiert, aber noch nicht mit Fähigkeiten und Rollen verbunden.",
-     "Weiterbildungen sind gezielt an Rollen, Fähigkeiten und Ziele gekoppelt.",
-     "Jede Person kennt ihren nächsten Entwicklungsschritt, abgeleitet aus Rolle, Skill Gap und Zielen."],
-    ["Führungskräfte haben kaum Überblick über Verantwortung und Fähigkeiten im Team.",
-     "Den Überblick haben einzelne Führungskräfte im Kopf.",
-     "Führungskräfte werten verstreute Excel-Listen von Hand aus.",
-     "Übersichten gibt es, sie sind aber nicht verbunden und schnell veraltet.",
-     "Führungskräfte haben Matrizen und RACI weitgehend aktuell im Blick.",
-     "Führungskräfte sehen auf einen Blick, wer was kann, wer wofür verantwortlich ist und wo Lücken sind."],
-    ["Veränderungen wie Rollenwechsel oder Reorganisation bringen viel Unruhe.",
-     "Veränderungen hängen am Wissen einzelner Personen.",
-     "Veränderungen werden mit verstreuten Unterlagen mühsam umgesetzt.",
-     "Veränderungen sind planbar, ihre Auswirkungen aber schwer zu überblicken.",
-     "Veränderungen lassen sich weitgehend sauber planen und umsetzen.",
-     "Die Organisation reagiert schnell und sicher auf Veränderungen, weil alle Zusammenhänge sichtbar sind."]
+     "Schlanke Abläufe mit klarem Zweck, kurzen Entscheidungswegen und für alle in Sekunden auffindbar."],
+    ["Informationen liegen in Insellösungen, vieles wird doppelt gepflegt.",
+     "Daten über Organisation und Fähigkeiten pflegen einzelne Personen von Hand.",
+     "Es gibt digitale Listen, aber verteilt, unverbunden und oft veraltet.",
+     "Daten sind digital vorhanden, aber nicht verbunden und nicht automatisch aktuell.",
+     "Systeme sind verbunden, Daten weitgehend aktuell, und KI wird gezielt genutzt.",
+     "Verbundene Werkzeuge und aktuelle Daten machen Entscheidungen leicht, und alle nutzen KI sicher im Alltag."]
   ];
-  var KURZ = ["Zieltransparenz", "Rollenklärung", "Prozessklarheit", "Feedbackkultur",
-              "Mitarbeiterentwicklung", "Führungsqualität", "Anpassungsfähigkeit"];
+  var KURZ = DIMS;
+  var MAX = DIMS.length * 5;
 
   function istIntro(avg) {
     if (avg < 1.5) return "Heute steckt vieles in einzelnen Köpfen. Das ist ein guter Ausgangspunkt, denn genau hier ist der Hebel am größten.";
@@ -98,7 +92,7 @@
       var e = pt(j, 5), l = pt(j, 6.1);
       s += '<line x1="' + cx + '" y1="' + cy + '" x2="' + e[0] + '" y2="' + e[1] + '" stroke="#ddd"/>';
       var anchor = Math.abs(l[0] - cx) < 10 ? "middle" : (l[0] > cx ? "start" : "end");
-      s += '<text x="' + l[0] + '" y="' + (l[1] + 4) + '" font-size="11" text-anchor="' + anchor + '" fill="' + color + '">' + (DIMS[j] === "Organisationsanpassungsfähigkeit" ? "Anpassungsfähigkeit" : DIMS[j]) + "</text>";
+      s += '<text x="' + l[0] + '" y="' + (l[1] + 4) + '" font-size="11" text-anchor="' + anchor + '" fill="' + color + '">' + DIMS[j] + "</text>";
     }
     function poly(vals, fill, stroke) {
       var p = [];
@@ -127,7 +121,7 @@
     }
     var p = si ? Math.round((sz - si) / si * 100) : 0;
     var data = {
-      dims: DIMS, kurz: KURZ, ist: ist, ziel: ziel, si: si, sz: sz,
+      dims: DIMS, kurz: KURZ, max: MAX, ist: ist, ziel: ziel, si: si, sz: sz,
       score: document.getElementById("bisy-score").textContent,
       einordnung: si ? einordnung(p) : "Setze mindestens einen Ist-Wert größer 0",
       istIntro: istIntro(si / DIMS.length), zielIntro: zielIntro(sz / DIMS.length),
@@ -151,7 +145,7 @@
     box.innerHTML =
       '<div class="bisy-legend"><span class="bisy-dot" style="background:#888"></span> Ist heute <span class="bisy-dot" style="background:#B814A0"></span> Ziel mit yonesty</div>' +
       rows +
-      '<div class="bisy-sum">Summe (max. 35): Ist <strong id="bisy-ist"></strong> → Ziel <strong id="bisy-ziel"></strong></div>' +
+      '<div class="bisy-sum">Summe (max. ' + MAX + '): Ist <strong id="bisy-ist"></strong> → Ziel <strong id="bisy-ziel"></strong></div>' +
       '<div class="bisy-result"><div class="bisy-score" id="bisy-score"></div><div id="bisy-text"></div></div>' +
       '<div id="bisy-radar"></div>' +
       '<div class="bisy-download"><button type="button" class="md-button md-button--primary" id="bisy-dl">Ergebnis als PDF herunterladen</button></div>';
@@ -178,7 +172,7 @@
       } else {
         var p = Math.round((sz - si) / si * 100);
         score.textContent = (p > 0 ? "+" : "") + p.toLocaleString("de-DE") + " %";
-        text.textContent = "BISY-Score: von " + si + " auf " + sz + " Punkte. " + einordnung(p) + ".";
+        text.textContent = "Von " + si + " auf " + sz + " von " + MAX + " Punkten, also ein Reifegrad von " + Math.round(si / MAX * 100) + " % auf " + Math.round(sz / MAX * 100) + " %. " + einordnung(p) + ".";
       }
       document.getElementById("bisy-radar").innerHTML = radar(ist, ziel);
     }
