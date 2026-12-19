@@ -31,12 +31,12 @@ Jedes Organisationspaket enthält fünf Bausteine:
 
 ## Die Organisationspakete
 
-| Organisationspaket | Für wen | Aktive Personen | Preis pro Monat |
-|---|---|---|---:|
-| **S** | Kleine Unternehmen | bis 20 | 250 EUR |
-| **M** | Mittelstand | 21 bis 50 | 650 EUR |
-| **L** | Größerer Mittelstand | 51 bis 200 | 2.000 EUR |
-| **Custom** | Individuelle Vereinbarungen, zum Beispiel für große Organisationen, die yonesty Private Cloud oder yonesty On-Premises, siehe [Betriebsmodelle](Betriebsmodelle.md) | ab 201 oder nach Bedarf | nach Vereinbarung |
+| Organisationspaket | Für wen | Aktive Personen | Preis pro Monat | Business Impact |
+|---|---|---|---:|---|
+| **S** | Kleine Unternehmen | bis 20 | 250 EUR | [Nutzen ermitteln](BISY.md) |
+| **M** | Mittelstand | 21 bis 50 | 650 EUR | [Nutzen ermitteln](BISY.md) |
+| **L** | Größerer Mittelstand | 51 bis 200 | 2.000 EUR | [Nutzen ermitteln](BISY.md) |
+| **Custom** | Individuelle Vereinbarungen, zum Beispiel für große Organisationen, die yonesty Private Cloud oder yonesty On-Premises, siehe [Betriebsmodelle](Betriebsmodelle.md) | ab 201 oder nach Bedarf | nach Vereinbarung | [Nutzen ermitteln](BISY.md) |
 
 Die Organisationspakete S, M und L gelten für die yonesty Cloud. Alle Preise netto zzgl. MwSt. Die Preise gelten bei allen Partnern gleich.
 
