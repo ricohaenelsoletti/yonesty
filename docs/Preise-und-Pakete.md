@@ -33,7 +33,7 @@ Die Pakete S, M und L gelten für die yonesty Cloud. Alle Preise netto zzgl. MwS
 
 **So einfach wird gezählt:** Das passende Paket richtet sich nach der Zahl der aktiven Personen in yonesty, egal ob sie sich anmelden oder nur verwaltet werden. Deaktivierte Personen zählen nicht. Gezählt wird bei der regelmäßigen Prüfung, mindestens alle 3 Monate.
 
-So prüfst du die Zahl selbst: Öffne in yonesty **Administration → Accounts**, setze den Filter auf **Status = aktiv** und zähle die Benutzer mit der E-Mail-Domain deiner Organisation, etwa @deine-firma.de.
+So prüfst du die Zahl selbst: Öffne in yonesty **Administration → Accounts**, setze den Filter auf **Status = aktiv** und ermittle die Anzahl der Benutzer über den Summenzähler in der Fußzeile.
 
 Wächst deine Organisation über ihr Paket hinaus, wechselt sie zum nächsten Abrechnungsmonat ins passende Paket. Wird sie kleiner, kann sie genauso ins kleinere Paket wechseln.
 
