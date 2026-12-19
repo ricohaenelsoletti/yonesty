@@ -157,7 +157,8 @@ window.bisyPdf = function (data) {
       ["Aus jedem Feedback einen nächsten Schritt als Aktivität ableiten", "2, 4"],
       ["News nutzen, um Veränderungen zu teilen", "4"],
       ["Matrizen und RACI regelmäßig prüfen, Lücken mit Yona finden", "3"],
-      ["Automatische Reports und Slides aus yonesty generieren, für gute Kommunikation und gute Führung", "1, 2"],
+      ["Fortschritte der Organisation über automatische Reports verfolgen", "1, 2"],
+      ["Aus yonesty Slides für gute Kommunikation generieren", "1"],
       ["BISY Kompass nach 6 bis 12 Monaten erneut ausfüllen und Fortschritt feiern", "1 bis 6"]]]
   ];
   for (var g = 0; g < CHECK.length; g++) {
