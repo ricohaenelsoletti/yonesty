@@ -33,7 +33,7 @@ Die Pakete S, M und L gelten für die yonesty Cloud. Alle Preise netto zzgl. MwS
 
 **So einfach wird gezählt:** Das passende Paket richtet sich nach der Zahl der aktiven Personen in yonesty, egal ob sie sich anmelden oder nur verwaltet werden. Deaktivierte Personen zählen nicht. Gezählt wird bei der regelmäßigen Prüfung, mindestens alle 3 Monate.
 
-So prüfst du die Zahl selbst: Öffne in yonesty **Administration → Accounts**, zum Beispiel in der [Demo](https://demo.yonesty.cloud/#/admin-area/accounts), und zähle die aktiven Benutzer mit der E-Mail-Domain deiner Organisation, etwa @deine-firma.de.
+So prüfst du die Zahl selbst: Öffne in yonesty **Administration → Accounts**, setze den Filter auf **Status = aktiv** und zähle die Benutzer mit der E-Mail-Domain deiner Organisation, etwa @deine-firma.de.
 
 Wächst deine Organisation über ihr Paket hinaus, wechselt sie zum nächsten Abrechnungsmonat ins passende Paket. Wird sie kleiner, kann sie genauso ins kleinere Paket wechseln.
 
@@ -41,8 +41,8 @@ Rechtlich ist yonesty ein Mietvertrag, den du mit deinem [yonesty Partner](Partn
 
 ## Was nicht im Paket steckt
 
-- **Yona:** Die Kosten für die KI werden separat betrachtet. Yona läuft entweder über Token bei einem KI-Anbieter deiner Wahl, zum Beispiel Anthropic, OpenAI oder Microsoft, über ein bestehendes Abo, etwa wenn ihr Claude, ChatGPT oder Copilot schon nutzt und Yona über MCP einbindet, siehe [Yona, MCP und API](MCP.md), oder über lokale Modelle im eigenen Haus. So behältst du die volle Kontrolle über Daten und Kosten. Bei Abrechnung über Token empfehlen wir ein festes Monatsbudget beim Anbieter.
-- **Beratung zur Einführung** durch soletti, wenn gewünscht.
+- **Yona:** Der MCP-Server für Yona ist im Paket enthalten. Separat fallen nur die Nutzungskosten der KI-Modelle an. Yona läuft entweder über Token bei einem KI-Anbieter deiner Wahl, zum Beispiel Anthropic, OpenAI oder Microsoft, über ein bestehendes Abo, etwa wenn ihr Claude, ChatGPT oder Copilot schon nutzt und Yona über MCP einbindet, siehe [Yona, MCP und API](MCP.md), oder über lokale Modelle im eigenen Haus. So behältst du die volle Kontrolle über Daten und Kosten. Bei Abrechnung über Token empfehlen wir ein festes Monatsbudget beim Anbieter.
+- **Beratung zur Einführung** durch einen [yonesty Partner](Partner.md), wenn gewünscht.
 - **Der Certified Digital Transformation Navigator**, siehe [Zertifikate](Zertifikate.md).
 
 Wie schnell sich ein Paket rechnet, zeigt die [Nutzen-Rechnung](Nutzen.md).
