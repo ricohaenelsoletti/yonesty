@@ -259,3 +259,13 @@
 .md-typeset .yo-price-box .yo-price-unit { font-size: .9rem; font-weight: 700; margin-top: .5rem; }
 .md-typeset .yo-price-box .yo-price-note { font-size: .7rem; margin-top: .8rem; line-height: 1.4; }
 
+
+/* BISY Analyzer */
+.md-typeset .bisy-analyzer { border: 1px solid #B814A0; border-radius: .4rem; padding: 1rem; margin: 1rem 0; }
+.md-typeset .bisy-analyzer select { font: inherit; padding: .1rem .4rem; border: 1px solid #ccc; border-radius: .2rem; background: transparent; color: inherit; }
+.md-typeset .bisy-analyzer td:nth-child(n+2), .md-typeset .bisy-analyzer th:nth-child(n+2) { text-align: center; }
+.md-typeset .bisy-result { text-align: center; margin: 1rem 0; }
+.md-typeset .bisy-score { font-size: 2.4rem; font-weight: 800; color: #B814A0; line-height: 1.2; }
+.md-typeset #bisy-radar { text-align: center; }
+.md-typeset .bisy-legend { text-align: center; font-size: .7rem; }
+.md-typeset .bisy-dot { display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; margin: 0 .3rem 0 .8rem; vertical-align: middle; }

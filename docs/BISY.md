@@ -30,6 +30,12 @@ Analog zu den 7 Nutzenhebeln aus der ROI-Betrachtung:
 | **Führungsqualität / Überblick** | Haben Führungskräfte Matrizen-/RACI-Überblick statt manueller Excel-Auswertung? | Matrizen, RACI |
 | **Organisationsanpassungsfähigkeit** | Wie schnell kann die Organisation auf Veränderungen (Rollenwechsel, Reorg) reagieren? | Gesamtsystem + Yona |
 
+## BISY Analyzer: Berechne deinen Score
+
+Wähle für jede Dimension den Ist-Wert heute und den Zielwert mit yonesty in 6 bis 12 Monaten. Der BISY-Score und das Netzdiagramm aktualisieren sich sofort. Vorbelegt ist die Beispielrechnung von unten. Deine Eingaben bleiben in deinem Browser, nichts wird gespeichert oder übertragen.
+
+<div id="bisy-analyzer" class="bisy-analyzer"></div>
+
 ## Beispielrechnung
 
 | Bereich | Vorher | Nachher |
