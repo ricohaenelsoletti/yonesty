@@ -147,7 +147,7 @@
       '<div class="bisy-legend"><span class="bisy-dot" style="background:#888"></span> Ist heute <span class="bisy-dot" style="background:#B814A0"></span> Ziel mit yonesty</div>' +
       rows +
       '<div class="bisy-sum">Summe (max. ' + MAX + '): Ist <strong id="bisy-ist"></strong> → Ziel <strong id="bisy-ziel"></strong></div>' +
-      '<div class="bisy-result"><div class="bisy-label">Reifegrad deiner Organisation</div><div class="bisy-score" id="bisy-score"></div><div class="bisy-plus" id="bisy-plus"></div><div id="bisy-text"></div></div>' +
+      '<div class="bisy-result"><div class="bisy-label">Reifegrad deiner Organisation in Punkten (max. ' + MAX + ')</div><div class="bisy-score" id="bisy-score"></div><div class="bisy-plus" id="bisy-plus"></div><div id="bisy-text"></div></div>' +
       '<div id="bisy-radar"></div>' +
       '<div class="bisy-download"><button type="button" class="md-button md-button--primary" id="bisy-dl">Ergebnis als PDF herunterladen</button></div>';
     function calc() {
@@ -167,15 +167,14 @@
       document.getElementById("bisy-ist").textContent = si;
       document.getElementById("bisy-ziel").textContent = sz;
       var score = document.getElementById("bisy-score"), plus = document.getElementById("bisy-plus"), text = document.getElementById("bisy-text");
-      var ri = Math.round(si / MAX * 100), rz = Math.round(sz / MAX * 100);
-      score.textContent = ri + "\u00a0% → " + rz + "\u00a0%";
+      score.textContent = si + " → " + sz;
       if (si === 0) {
         plus.textContent = "";
         text.textContent = "Setze mindestens einen Ist-Wert größer 0, damit sich der Zuwachs berechnen lässt.";
       } else {
         var p = Math.round((sz - si) / si * 100);
         plus.textContent = "+" + p.toLocaleString("de-DE") + "\u00a0% Organisationsreife, die Basis für mehr Anpassungsfähigkeit";
-        text.textContent = "Von " + si + " auf " + sz + " von " + MAX + " Punkten. " + einordnung(p) + ".";
+        text.textContent = einordnung(p) + ".";
       }
       document.getElementById("bisy-radar").innerHTML = radar(ist, ziel);
     }

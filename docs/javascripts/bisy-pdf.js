@@ -32,11 +32,11 @@ window.bisyPdf = function (data) {
   /* Seite 1: Ergebnis */
   header();
   var y = 50;
-  font("bold", 10, INK); doc.text("Reifegrad deiner Organisation", L, y - 6);
+  font("bold", 10, INK); doc.text("Reifegrad deiner Organisation in Punkten (max. " + data.max + ")", L, y - 6);
   font("x", 30, MAG); doc.text(data.score, L, y + 6);
   font("bold", 10, PLUM); doc.text(doc.splitTextToSize(data.plus, 68), L, y + 14, { lineHeightFactor: 1.35 });
   font("normal", 9.5, INK);
-  doc.text(doc.splitTextToSize("Von " + data.si + " auf " + data.sz + " von " + data.max + " Punkten. " + data.einordnung + ".", 68), L, y + 26, { lineHeightFactor: 1.4 });
+  doc.text(doc.splitTextToSize(data.einordnung + ".", 68), L, y + 26, { lineHeightFactor: 1.4 });
 
   /* Tabelle */
   y = 138;

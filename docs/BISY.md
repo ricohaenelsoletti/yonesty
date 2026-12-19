@@ -2,8 +2,11 @@
 
 **Alternative zur ROI-Rechnung:** Statt vermiedene Kosten in € zu schätzen, bewerten wir hier den **Reifegrad deiner Organisation** vorher/nachher auf einer Skala von 0–5, pro yonesty-Themenbereich. Das Ergebnis ist einfacher verständlich und ganz ohne Diskussion über falsche Stundensätze oder schräge Annahmen.
 
-**Prompt-Tipp, um den Business Impact Score für Deine Organisation zu berechnen**
-> Bitte nutze dieses BIS-Modell von https://docs.yonesty.cloud/BISY/ und bewerte für unsere Organisation jede Kategorie ehrlich mit 0–5 (Zustand heute ohne/mit wenig Tool-Unterstützung vs. Zielzustand mit yonesty in 6–12 Monaten).
+<div class="bisy-cta" markdown>
+<div class="bisy-cta-title">Welchen Business Impact kann yonesty in deiner Organisation erzielen?</div>
+
+[Hier deinen Business Impact Score ermitteln](#bisy-kompass-berechne-deinen-score){ .md-button .md-button--primary }
+</div>
 
 ## Die Bewertungsskala (0–5)
 
@@ -49,18 +52,18 @@ Der BISY Kompass ist ein einfaches Reifegradmodell zur Selbsteinschätzung. Er z
 
 **Ergebnis:**
 
-- Vorher = 10 von 30 Punkten, also ein Reifegrad von 33 %
-- Nachher = 25 von 30 Punkten, also ein Reifegrad von 83 %
+- Vorher = 10 von 30 Punkten
+- Nachher = 25 von 30 Punkten
 - **=> +150 % Organisationsreife (BISY-Score)**
 
 ## Warum der Reifezuwachs wichtig ist
 
-Der BISY-Score zeigt den **Reifegrad** deiner Organisation: wie viele der maximal 30 Punkte sie in den sechs Erfolgsfähigkeiten erreicht. Im Beispiel steigt er von 33 % auf 83 %. Die +150 % beschreiben den Zuwachs an Organisationsreife, gemessen am Ausgangspunkt.
+Der BISY-Score zeigt den **Reifegrad** deiner Organisation: wie viele der maximal 30 Punkte sie in den sechs Erfolgsfähigkeiten erreicht. Im Beispiel steigt er von 10 auf 25 Punkte. Die +150 % beschreiben den Zuwachs an Organisationsreife, gemessen am Ausgangspunkt.
 
 Mehr Organisationsreife heißt: Die sechs Erfolgsfähigkeiten wachsen. Deine Organisation erkennt Veränderungen, Kundenbedürfnisse und Risiken früher (**Fast Detect**) und reagiert schneller und klüger darauf (**Clever React**). Qualität, Produktivität und Innovation sind die Voraussetzung, um im Markt mitzuspielen. **Anpassungsfähigkeit** macht den Unterschied und gewinnt die Kunden. So sichert deine Organisation ihren Erfolg, ihre Arbeitsplätze und ihre Zukunft.
 
 ## Interpretationshilfe
-Was sagt der BISY-Score (Reifegrad in %) aus?
+Was sagt der Zuwachs an Organisationsreife in Prozent aus?
 
 | Score-Steigerung | Einordnung |
 | --- | --- |
