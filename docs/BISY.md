@@ -3,7 +3,7 @@
 **Alternative zur ROI-Rechnung:** Statt vermiedene Kosten in € zu schätzen, bewerten wir hier den **Reifegrad deiner Organisation** vorher/nachher auf einer Skala von 0–5, pro yonesty-Themenbereich. Das Ergebnis ist einfacher verständlich und ganz ohne Diskussion über falsche Stundensätze oder schräge Annahmen.
 
 <div class="bisy-cta" markdown>
-<div class="bisy-cta-title">Welchen Business Impact kann yonesty in deiner Organisation erzielen?</div>
+<div class="bisy-cta-title">Welchen Business Impact kannst du mit yonesty in deiner Organisation erzielen?</div>
 
 [Hier deinen Business Impact Score ermitteln](#bisy-kompass-berechne-deinen-score){ .md-button .md-button--primary }
 </div>
