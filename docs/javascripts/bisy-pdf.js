@@ -124,17 +124,68 @@ window.bisyPdf = function (data) {
   block("Richtungsanzeige: So wird deine Organisation aussehen", "Der BISY Kompass zeigt die Richtung, die du gewählt hast. Hält deine Organisation diesen Kurs, sieht sie in 6 bis 12 Monaten so aus:", data.zielTexte, MAG,
         data.ziel.map(function (z, i) { return z - data.ist[i]; }));
   font("bold", 9.5, PLUM); var zi = doc.splitTextToSize(data.zielIntro, W); doc.text(zi, L, y + 1, { lineHeightFactor: 1.4 }); y += zi.length * 4.9 + 6;
+  font("normal", 9.5, INK); doc.text("Wie du dorthin kommst, zeigt dein Fahrplan in yonesty auf der nächsten Seite.", L, y + 2);
+
+  /* Seite 3: Checkliste in yonesty */
+  doc.addPage(); header();
+  y = 44;
+  font("bold", 12.5, PLUM); doc.text("Dein Fahrplan in yonesty: Schritt für Schritt zum Ziel", L, y); y += 6.5;
+  font("normal", 9.5, INK);
+  var ci = doc.splitTextToSize("Diese Schritte in yonesty bringen deine Organisation in Richtung deiner Zielwerte. Hake ab, was erledigt ist. Die Zahlen rechts zeigen, auf welche der sechs Erfolgsfähigkeiten ein Schritt einzahlt. Tipp: Think BIG, start small. Du musst nicht alles auf einmal machen.", W);
+  doc.text(ci, L, y, { lineHeightFactor: 1.4 }); y += ci.length * 4.9 + 3;
+  var CHECK = [
+    ["Grundlagen schaffen", [
+      ["Organisation anlegen und Unternehmensbeschreibung pflegen", "6"],
+      ["Mitarbeitende über Microsoft Entra synchronisieren, mit Login und MFA", "6"],
+      ["Berechtigungen festlegen: so wenig wie möglich, so viele wie nötig", "3"],
+      ["Teams anlegen und Personen zuordnen", "3"]]],
+    ["Richtung festlegen", [
+      ["Strategie einpflegen, zum Beispiel Ergebnisse aus Co-Creation-Workshops", "1"],
+      ["Ziele anlegen und mit Verantwortlichen verbinden", "1"]]],
+    ["Verantwortung und Abläufe klären", [
+      ["Rollen beschreiben und Personen zuordnen", "3"],
+      ["Prozesslandkarte anlegen, mit SIPOC an jedem Prozess", "5"],
+      ["Rollen mit Prozessen verbinden (RACI)", "3, 5"],
+      ["Prozesse mit Zielen verbinden", "1, 5"]]],
+    ["Menschen entwickeln", [
+      ["Fähigkeiten anlegen und Soll-Level an den Rollen hinterlegen", "2"],
+      ["Feedbackgespräche führen und Ist-Level festlegen, so wird der Skill Gap sichtbar", "2"],
+      ["Weiterbildungskatalog mit Aktivitätsvorlagen aufbauen", "4"],
+      ["Aus jedem Feedback einen nächsten Schritt als Aktivität ableiten", "2, 4"]]],
+    ["Dranbleiben", [
+      ["Yona aktivieren und über MCP oder API anbinden", "6"],
+      ["News nutzen, um Veränderungen zu teilen", "4"],
+      ["Matrizen und RACI regelmäßig prüfen, Lücken mit Yona finden", "3"],
+      ["yonesty Navigator ausbilden, die für aktuelle Daten sorgen", "6"],
+      ["BISY Kompass nach 6 bis 12 Monaten erneut ausfüllen", "1 bis 6"]]]
+  ];
+  for (var g = 0; g < CHECK.length; g++) {
+    y += 2.5;
+    font("bold", 10.5, MAG); doc.text(CHECK[g][0], L, y); y += 5.6;
+    for (var c = 0; c < CHECK[g][1].length; c++) {
+      var it2 = CHECK[g][1][c];
+      doc.setDrawColor.apply(doc, PLUM); doc.setLineWidth(0.35); doc.roundedRect(L, y - 3.4, 3.8, 3.8, 0.6, 0.6, "S");
+      font("normal", 9.5, INK); doc.text(it2[0], L + 6.5, y);
+      font("bold", 8.5, MAG); doc.text(it2[1], R, y, { align: "right" });
+      doc.setDrawColor.apply(doc, LIGHT); doc.setLineWidth(0.2); doc.line(L + 6.5, y + 1.8, R, y + 1.8);
+      y += 5.5;
+    }
+  }
+  font("normal", 8, GREY);
+  var leg = doc.splitTextToSize("Erfolgsfähigkeiten: 1 Strategische Ausrichtung · 2 Situative Führung · 3 Klare Verantwortlichkeiten · 4 Proaktives Denken · 5 Effizientes Umsetzen · 6 Digitale Fähigkeiten", W);
+  doc.text(leg, L, y + 2, { lineHeightFactor: 1.4 });
+  y += leg.length * 4 + 7;
 
   /* Call to Action */
-  var cy2 = Math.max(y, 222);
-  doc.setFillColor.apply(doc, PLUM); doc.roundedRect(L, cy2, W, 48, 2.5, 2.5, "F");
-  font("bold", 15, [255, 255, 255]); doc.text("Your next step: Erlebe yonesty in einer Demo", L + 8, cy2 + 11);
+  var cy2 = Math.max(y, 226);
+  doc.setFillColor.apply(doc, PLUM); doc.roundedRect(L, cy2, W, 40, 2.5, 2.5, "F");
+  font("bold", 15, [255, 255, 255]); doc.text("Your next step: Erlebe yonesty in einer Demo", L + 8, cy2 + 10);
   font("normal", 9.8, [255, 255, 255]);
-  doc.text(doc.splitTextToSize("Sieh dir an, wie yonesty deine Organisation vom heutigen Stand in diese Richtung führt. Buche eine persönliche Demo auf www.yonesty.cloud oder sprich deinen yonesty Partner an.", W - 16), L + 8, cy2 + 19, { lineHeightFactor: 1.4 });
-  doc.setFillColor.apply(doc, MAG); doc.roundedRect(L + 8, cy2 + 32, 42, 10, 2, 2, "F");
-  font("bold", 10.5, [255, 255, 255]); doc.text("Demo buchen", L + 29, cy2 + 38.6, { align: "center" });
-  doc.link(L + 8, cy2 + 32, 42, 10, { url: DEMO });
-  font("normal", 9.5, [255, 255, 255]); doc.textWithLink("www.yonesty.cloud", L + 58, cy2 + 38.6, { url: "https://www.yonesty.cloud/" });
+  doc.text(doc.splitTextToSize("Sieh dir an, wie yonesty deine Organisation vom heutigen Stand in diese Richtung führt. Buche eine persönliche Demo auf www.yonesty.cloud oder sprich deinen yonesty Partner an.", W - 16), L + 8, cy2 + 17, { lineHeightFactor: 1.4 });
+  doc.setFillColor.apply(doc, MAG); doc.roundedRect(L + 8, cy2 + 27, 42, 9, 2, 2, "F");
+  font("bold", 10.5, [255, 255, 255]); doc.text("Demo buchen", L + 29, cy2 + 33.1, { align: "center" });
+  doc.link(L + 8, cy2 + 27, 42, 9, { url: DEMO });
+  font("normal", 9.5, [255, 255, 255]); doc.textWithLink("www.yonesty.cloud", L + 58, cy2 + 33.1, { url: "https://www.yonesty.cloud/" });
 
   var pages = doc.getNumberOfPages();
   for (var pg = 1; pg <= pages; pg++) { doc.setPage(pg); footer(pg, pages); }
