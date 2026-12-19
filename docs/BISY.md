@@ -1,4 +1,4 @@
-# Business Impact Score für yonesty (BISY) ;-)
+# Business Impact Score für yonesty (BISY)
 
 **Alternative zur ROI-Rechnung:** Statt vermiedene Kosten in € zu schätzen, bewerten wir hier den **Reifegrad deiner Organisation** vorher/nachher auf einer Skala von 0–5, pro yonesty-Themenbereich. Das Ergebnis ist einfacher verständlich und ganz ohne Diskussion über falsche Stundensätze oder schräge Annahmen.
 
@@ -32,7 +32,7 @@ Analog zu den 7 Nutzenhebeln aus der ROI-Betrachtung:
 
 ## BISY Analyzer: Berechne deinen Score
 
-Schiebe für jede Dimension den grauen Punkt auf den Ist-Wert heute und den magentafarbenen Punkt auf den Zielwert mit yonesty in 6 bis 12 Monaten. Der BISY-Score und das Netzdiagramm aktualisieren sich sofort. Vorbelegt ist die Beispielrechnung von unten. Deine Eingaben bleiben in deinem Browser, nichts wird gespeichert oder übertragen.
+Schiebe für jede Dimension den grauen Punkt auf den Ist-Wert heute und den magentafarbenen Punkt auf den Zielwert mit yonesty in 6 bis 12 Monaten. Der BISY-Score und das Netzdiagramm aktualisieren sich sofort. Vorbelegt ist die Beispielrechnung von unten. Deine Eingaben bleiben in deinem Browser, nichts wird gespeichert oder übertragen. Mit „Ergebnis als Bild herunterladen“ speicherst du dein Ergebnis als PNG, zum Beispiel für eine Präsentation.
 
 <div id="bisy-analyzer" class="bisy-analyzer"></div>
 

@@ -288,3 +288,4 @@
 .md-typeset .bisy-ziel::-moz-range-thumb { background: #B814A0; }
 .md-typeset .bisy-ticks { display: flex; justify-content: space-between; font-size: .6rem; color: var(--md-default-fg-color--light); margin: 0 .3rem; }
 .md-typeset .bisy-sum { text-align: center; margin-top: 1rem; }
+.md-typeset .bisy-download { text-align: center; margin-top: 1rem; }
