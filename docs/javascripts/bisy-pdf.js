@@ -129,55 +129,59 @@ window.bisyPdf = function (data) {
   /* Seite 3: Checkliste in yonesty */
   doc.addPage(); header();
   y = 44;
-  font("bold", 12.5, PLUM); doc.text("Dein Fahrplan in yonesty: Schritt für Schritt zum Ziel", L, y); y += 6.5;
+  font("bold", 12.5, PLUM); doc.text("Dein Fahrplan in yonesty: Top 10 Schritte zum Ziel", L, y); y += 6.5;
   font("normal", 9.5, INK);
   var ci = doc.splitTextToSize("In drei Phasen bringst du deine Organisation in Richtung deiner Zielwerte. Hake ab, was erledigt ist. Die Zahlen rechts zeigen, auf welche der sechs Erfolgsfähigkeiten ein Schritt einzahlt.", W);
   doc.text(ci, L, y, { lineHeightFactor: 1.4 }); y += ci.length * 4.9 + 3;
   var CHECK = [
     ["Phase 1: Evaluieren mit Demo", [
-      ["Persönliche Demo buchen auf www.yonesty.cloud oder beim yonesty Partner", ""],
+      ["Persönliche Demo buchen", ""],
       ["BISY Kompass im Führungskreis ausfüllen und Zielwerte festlegen", "1 bis 6"],
       ["Einen Startpfad wählen: Think BIG, start small", "1"]]],
     ["Phase 2: Einrichten und Vorbereiten", [
-      ["Organisation anlegen und Unternehmensbeschreibung pflegen", "6"],
-      ["Mitarbeitende über Microsoft Entra synchronisieren, mit Login und MFA", "6"],
-      ["Berechtigungen festlegen: so wenig wie möglich, so viele wie nötig", "3"],
-      ["Teams anlegen und Personen zuordnen", "3"],
-      ["Strategie einpflegen, zum Beispiel Ergebnisse aus Co-Creation-Workshops", "1"],
-      ["Ziele anlegen und mit Verantwortlichen verbinden", "1"],
-      ["Rollen beschreiben und Personen zuordnen", "3"],
-      ["Prozesslandkarte anlegen, mit SIPOC an jedem Prozess", "5"],
-      ["Rollen mit Prozessen (RACI) und Prozesse mit Zielen verbinden", "1, 3, 5"],
-      ["Fähigkeiten von Rollen mit Soll-Level anlegen", "2"],
-      ["Weiterbildungskatalog mit Aktivitätsvorlagen aufbauen", "4"],
-      ["Yona aktivieren und über MCP oder API anbinden", "6"],
-      ["yonesty Navigator ausbilden, die für aktuelle Daten sorgen", "6"]]],
+      ["Organisation anlegen und Mitarbeitende über Microsoft Entra synchronisieren", "6"],
+      ["Strategie und Ziele mit Verantwortlichen einpflegen", "1"],
+      ["Rollen und Prozesse anlegen und per RACI verbinden", "3, 5"],
+      ["Fähigkeiten von Rollen mit Soll-Level anlegen und yonesty Navigator ausbilden", "2, 6"]]],
     ["Phase 3: Profitieren und dranbleiben", [
-      ["Feedbackgespräche führen und Ist-Level festlegen, so wird der Skill Gap sichtbar", "2"],
-      ["Aus jedem Feedback einen nächsten Schritt als Aktivität ableiten", "2, 4"],
-      ["News nutzen, um Veränderungen zu teilen", "4"],
-      ["Matrizen und RACI regelmäßig prüfen, Lücken mit Yona finden", "3"],
-      ["Fortschritte der Organisation über automatische Reports verfolgen", "1, 2"],
-      ["Aus yonesty Slides für gute Kommunikation generieren", "1"],
+      ["Feedbackgespräche führen und nächste Schritte als Aktivitäten vereinbaren", "2, 4"],
+      ["Fortschritte über automatische Reports verfolgen und mit Slides kommunizieren", "1, 2"],
       ["BISY Kompass nach 6 bis 12 Monaten erneut ausfüllen und Fortschritt feiern", "1 bis 6"]]]
   ];
+  var nr = 0;
   for (var g = 0; g < CHECK.length; g++) {
     y += 2.5;
     font("bold", 10.5, MAG); doc.text(CHECK[g][0], L, y); y += 5.6;
     for (var c = 0; c < CHECK[g][1].length; c++) {
       var it2 = CHECK[g][1][c];
       doc.setDrawColor.apply(doc, PLUM); doc.setLineWidth(0.35); doc.roundedRect(L, y - 3.4, 3.8, 3.8, 0.6, 0.6, "S");
-      font("normal", 9.5, INK); var il = doc.splitTextToSize(it2[0], W - 24); doc.text(il, L + 6.5, y, { lineHeightFactor: 1.35 });
+      nr++; font("normal", 9.5, INK); var il = doc.splitTextToSize(nr + ". " + it2[0], W - 24); doc.text(il, L + 6.5, y, { lineHeightFactor: 1.35 });
       font("bold", 8.5, MAG); doc.text(it2[1], R, y, { align: "right" });
       var ex = (il.length - 1) * 4.5;
       doc.setDrawColor.apply(doc, LIGHT); doc.setLineWidth(0.2); doc.line(L + 6.5, y + 1.8 + ex, R, y + 1.8 + ex);
-      y += 5.3 + ex;
+      y += 6.4 + ex;
     }
   }
   font("normal", 8, GREY);
   var leg = doc.splitTextToSize("Erfolgsfähigkeiten: 1 Strategische Ausrichtung · 2 Situative Führung · 3 Klare Verantwortlichkeiten · 4 Proaktives Denken · 5 Effizientes Umsetzen · 6 Digitale Fähigkeiten", W);
   doc.text(leg, L, y + 2, { lineHeightFactor: 1.4 });
   y += leg.length * 4 + 7;
+
+  /* Auf einen Blick: Warum, Was, Wie, Wozu */
+  var QA = [["Warum handeln?", "Der Ist-Zustand zeigt, wo deine Organisation noch Luft nach oben hat."],
+            ["Was ist zu tun?", "Zielzustand festlegen und daraus Maßnahmen ableiten."],
+            ["Wie gehst du vor?", "Mit den Top 10 Schritten oben, Phase für Phase."],
+            ["Wozu das Ganze?", "Die sechs Erfolgsfähigkeiten ausbauen, für mehr Anpassungs- und Wettbewerbsfähigkeit."]];
+  var qh = 12 + QA.length * 7;
+  doc.setFillColor(248, 236, 246); doc.roundedRect(L, y, W, qh, 2, 2, "F");
+  doc.setFillColor.apply(doc, MAG); doc.rect(L, y, 1.5, qh, "F");
+  font("bold", 11.5, PLUM); doc.text("Dein BISY Report auf einen Blick", L + 6, y + 8);
+  for (var q = 0; q < QA.length; q++) {
+    var qy = y + 15 + q * 7;
+    font("bold", 9.5, PLUM); doc.text(QA[q][0], L + 6, qy);
+    font("normal", 9.5, INK); doc.text(QA[q][1], L + 40, qy);
+  }
+  y += qh + 8;
 
   /* Call to Action */
   var cy2 = Math.max(y, 228);
