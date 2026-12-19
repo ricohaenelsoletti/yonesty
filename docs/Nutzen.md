@@ -28,7 +28,7 @@ Wir nutzen das Demounternehmen Hammer und Nagel GmbH für die Berechnung.
 
 ### Die Kosten
 
-* Paket S: 250 €/Monat = 3.000 €/Jahr, für alle 16 Mitarbeitenden, siehe [Preise und Pakete](Preise-und-Pakete.md)
+* Servicepaket S: 250 €/Monat = 3.000 €/Jahr, für alle 16 Mitarbeitenden, siehe [Preise und Servicepakete](Preise-und-Pakete.md)
 
 ### Die eigentliche Frage: Was kostet es OHNE yonesty?
 
@@ -93,12 +93,12 @@ Kompetenzmatrizen ersetzen Excel-Pflege und schaffen Planungssicherheit.
 | Yona KI-Suche                | 6.500 € |
 | **Summe messbarer Nutzen**   | **≈ 60.700 €/Jahr** |
 
-**Kosten Paket S:** 3.000 €/Jahr
+**Kosten Servicepaket S:** 3.000 €/Jahr
 
 #### Ergebnis
 
 * ROI = (60.700 − 3.000) / 3.000 ≈ 1.923 %
-* Amortisation: das Paket ist nach ca. 18 Kalendertagen eingespielt
+* Amortisation: das Servicepaket ist nach ca. 18 Kalendertagen eingespielt
 * Nutzen je 1 € Paketpreis: ca. 20 € Gegenwert
 
 ## Rechnung 2: Nutzen für größere Organisation (200 Personen, 120 Prozesse)
@@ -116,9 +116,9 @@ Annahme: 200 Personen, davon ~20 Führungskräfte, 120 Prozesse, ~150 Rollen. Gl
 | **G) Suchzeit / Yona** | 200 × 12 Std. × 50 € | **120.000 €** |
 | **Summe „Kosten ohne yonesty"** |  | **813.000 €/Jahr** |
 
-Kosten yonesty: Paket L, 2.000 €/Monat = 24.000 €/Jahr, für alle 200 Personen
+Kosten yonesty: Servicepaket L, 2.000 €/Monat = 24.000 €/Jahr, für alle 200 Personen
 
-| Szenario (Wirkungsgrad yonesty) | Realisierter Nutzen | Netto-Nutzen (– Paket) | ROI |
+| Szenario (Wirkungsgrad yonesty) | Realisierter Nutzen | Netto-Nutzen (– Servicepaket) | ROI |
 |---------------------------------|--------------------:|------------------------:|----:|
 | **Sehr konservativ (30 %)** | 243.900 € | 219.900 € | **916 %** |
 | **Konservativ (50 %)** | 406.500 € | 382.500 € | **1.594 %** |
@@ -142,7 +142,7 @@ Kosten yonesty: Paket L, 2.000 €/Monat = 24.000 €/Jahr, für alle 200 Person
 | 6 | Überblick durch Matrizen (manuelle Auswertungen) | FK-Std/Mon × 12 × 60 € | 1.440 € | 4.320 € |
 | 7 | Schnelles Finden mit KI-Chatbot Yona | MA × 0,5 Std/Mon × 12 × 34 € | 3.264 € | 40.800 € |
 | **A** | **Summe Reibungskosten OHNE yonesty** | Summe 1–7 | **≈ 39.948 €** | **≈ 304.920 €** |
-| **B** | **yonesty-Paket** | Paketpreis × 12 (S bzw. L) | **3.000 €** | **24.000 €** |
+| **B** | **yonesty-Servicepaket** | Paketpreis × 12 (S bzw. L) | **3.000 €** | **24.000 €** |
 | **C** | **Netto-Nutzen p.a.** | A − B | **≈ 36.948 €** | **≈ 280.920 €** |
 | **D** | **ROI** | (A − B) / B | **≈ 1.232 %** | **≈ 1.171 %** |
 | **E** | **Nutzen je Mitarbeitendem/Jahr** | A / Personen | **≈ 2.497 €** | **≈ 1.525 €** |

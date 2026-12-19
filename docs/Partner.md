@@ -50,7 +50,7 @@ Auch wenn das Projekt längst vorbei ist. yonesty ist das digitale Navigationssy
 - **Du startest klein und wächst mit.** Du administrierst das System deines Kunden selbst und aktivierst Features nach Bedarf. Der Kunde beginnt mit einem übersichtlichen [Startpfad](Getting-Started-Typische-Startpfade.md), und du bestimmst das Tempo. Mit CONFIDENTIAL schützt du sensible Inhalte, gerade bei Organisationen unter Druck.
 - **Du bist der Ansprechpartner, wir stehen hinter dir.** Du bist Second Level und bleibst die Person, an die sich dein Kunde wendet. Das yonesty-Team unterstützt dich im Third Level bei technischen Fragen und im seltenen Fall von Problemen.
 - **Du probierst risikolos aus.** Du bekommst ein eigenes Demo-System zum Experimentieren, bevor du es einem Kunden zeigst. Als Partner prägst du die Weiterentwicklung mit.
-- **Die Abrechnung bleibt in deiner Hand.** Du rechnest die yonesty Pakete selbst mit deinem Kunden ab. Die Kundenbeziehung bleibt deine.
+- **Die Abrechnung bleibt in deiner Hand.** Du rechnest die yonesty Servicepakete selbst mit deinem Kunden ab. Die Kundenbeziehung bleibt deine.
 
 ## Transparente News
 
@@ -65,4 +65,4 @@ Dabei unterstützen wir dich mit Onboarding und Dokumentation, damit du dich in 
 
 ## Faire Preise bei allen Partnern
 
-Die [Preise und Pakete](Preise-und-Pakete.md) gelten bei allen Partnern gleich. Die RHB prüft regelmäßig, ob das gewählte Paket noch zur Größe und zum Bedarf deiner Organisation passt. So wächst dein Paket mit, wenn deine Organisation wächst.
+Die [Preise und Servicepakete](Preise-und-Pakete.md) gelten bei allen Partnern gleich. Gemeinsam wird regelmäßig geprüft, ob das gewählte Servicepaket noch zur Größe und zum Bedarf deiner Organisation passt. So wächst dein Servicepaket mit, wenn deine Organisation wächst.

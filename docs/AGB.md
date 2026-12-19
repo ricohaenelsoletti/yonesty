@@ -31,17 +31,17 @@ Ist ein yonesty Partner Anbieter, setzt der Vertrag die vorherige Freigabe des K
 
 Kann ein yonesty Partner den Vertrag nicht fortführen, kann der Kunde ihn direkt mit der RHB fortsetzen, zu den dann geltenden Bedingungen der RHB. Die Daten und Einstellungen des Kunden bleiben dabei erhalten.
 
-## 4. Preise, Pakete und Preisanpassung
+## 4. Preise, Servicepakete und Preisanpassung
 
 Alle Preise verstehen sich netto zzgl. der jeweils gültigen gesetzlichen Mehrwertsteuer. Die Rechnungsstellung erfolgt monatlich im Voraus. Der Kunde ist verpflichtet, den Rechnungsbetrag innerhalb von 14 Tagen nach Zugang der Rechnung und spätestens zum 1. des jeweiligen Nutzungsmonats ohne Abzüge zu begleichen.
 
-Die Preise der Pakete sind bei allen Anbietern gleich.
+Die Preise der Servicepakete sind bei allen Anbietern gleich.
 
-Im Sinne einer fairen Partnerschaft zwischen den Vertragsparteien und den eingesetzten Unterauftragnehmern verpflichtet sich der Kunde, regelmäßig, mindestens alle 3 Monate, zu prüfen, ob seine Nutzung der yonesty App den Mietbedingungen entspricht und ob das gewählte Paket noch zur Größe und Nutzung seiner Organisation passt. Der Anbieter unterstützt ihn dabei.
+Im Sinne einer fairen Partnerschaft zwischen den Vertragsparteien und den eingesetzten Unterauftragnehmern verpflichtet sich der Kunde, regelmäßig, mindestens alle 3 Monate, zu prüfen, ob seine Nutzung der yonesty App den Mietbedingungen entspricht und ob das gewählte Servicepaket noch zur Größe und Nutzung seiner Organisation passt. Der Anbieter unterstützt ihn dabei.
 
-Maßgeblich für das passende Paket ist die Zahl der aktiven Personen in der yonesty App. Deaktivierte Personen zählen nicht. Die Grenzen der Pakete ergeben sich aus der aktuellen Paketübersicht. Gezählt wird bei der Prüfung.
+Maßgeblich für das passende Servicepaket ist die Zahl der aktiven Personen in der yonesty App. Deaktivierte Personen zählen nicht. Die Grenzen der Servicepakete ergeben sich aus der aktuellen Paketübersicht. Gezählt wird bei der Prüfung.
 
-Übersteigt die Zahl der aktiven Personen die Grenze des gewählten Pakets, wechselt der Vertrag zum nächsten Abrechnungsmonat in das passende Paket. Sinkt sie unter die Grenze des nächstkleineren Pakets, kann der Kunde zum nächsten Abrechnungsmonat in dieses Paket wechseln. Dieser Paketwechsel ist keine Preisanpassung und begründet kein Sonderkündigungsrecht. Das ordentliche Kündigungsrecht des Kunden bleibt unberührt.
+Übersteigt die Zahl der aktiven Personen die Grenze des gewählten Servicepakets, wechselt der Vertrag zum nächsten Abrechnungsmonat in das passende Servicepaket. Sinkt sie unter die Grenze des nächstkleineren Servicepakets, kann der Kunde zum nächsten Abrechnungsmonat in dieses Servicepaket wechseln. Dieser Paketwechsel ist keine Preisanpassung und begründet kein Sonderkündigungsrecht. Das ordentliche Kündigungsrecht des Kunden bleibt unberührt.
 
 Preisanpassungen müssen fair sein. Sie erfolgen nach billigem Ermessen (§ 315 BGB) und nur in dem Umfang, in dem sich die Kosten für die Bereitstellung der yonesty App verändert haben. Der Anbieter kündigt eine Preisanpassung mindestens 3 Monate vor ihrem Wirksamwerden in Textform an. Sie gilt frühestens ab der nächsten Vertragsverlängerung. Bei einer Preiserhöhung kann der Kunde den Vertrag zum Zeitpunkt ihres Wirksamwerdens kündigen.
 
@@ -59,7 +59,7 @@ In der yonesty Cloud und der yonesty Private Cloud stellt der Anbieter regelmä�
 
 ## 7. Yona und KI-Anbieter
 
-Die Nutzung von Yona ist optional und standardmäßig deaktiviert. Aktiviert der Kunde Yona, wählt er den KI-Anbieter oder das KI-Modell selbst, etwa über eigene Token, ein bestehendes Abonnement oder ein lokales Modell. Für diese Auswahl, die damit verbundene Datenverarbeitung beim KI-Anbieter und die Prüfung der von Yona erzeugten Ergebnisse ist der Kunde verantwortlich. Die Kosten für den KI-Anbieter sind nicht im Paket enthalten.
+Die Nutzung von Yona ist optional und standardmäßig deaktiviert. Aktiviert der Kunde Yona, wählt er den KI-Anbieter oder das KI-Modell selbst, etwa über eigene Token, ein bestehendes Abonnement oder ein lokales Modell. Für diese Auswahl, die damit verbundene Datenverarbeitung beim KI-Anbieter und die Prüfung der von Yona erzeugten Ergebnisse ist der Kunde verantwortlich. Die Kosten für den KI-Anbieter sind nicht im Servicepaket enthalten.
 
 ## 8. Haftung
 
