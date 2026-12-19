@@ -293,3 +293,4 @@
 .md-typeset .bisy-state-ziel { border-left-color: #B814A0; background: rgba(184,20,160,.05); }
 .md-typeset .bisy-state h3 { margin-top: .6rem; }
 .md-typeset .bisy-up { color: #B814A0; font-weight: 700; }
+.md-typeset .bisy-frage { font-size: .65rem; font-style: italic; color: var(--md-default-fg-color--light); margin: .25rem .3rem 0; }

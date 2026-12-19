@@ -79,6 +79,16 @@
     return h;
   }
 
+  var FRAGEN = [
+    "Sind Ziele für alle sichtbar, verständlich und mit Verantwortlichen verknüpft?",
+    "Ist jederzeit klar, wer wofür zuständig ist, ohne Rückfragen?",
+    "Sind zentrale Abläufe dokumentiert und auffindbar statt nur im Kopf?",
+    "Gibt es strukturierte, wiederkehrende Feedbackgespräche statt Zufallsgesprächen?",
+    "Sind Weiterbildungen und Aktivitäten gezielt an Ziele, Rollen und Fähigkeiten gekoppelt?",
+    "Haben Führungskräfte einen Überblick über Matrizen und RACI statt manueller Excel-Auswertungen?",
+    "Wie schnell kann die Organisation auf Veränderungen wie Rollenwechsel oder Reorganisation reagieren?"
+  ];
+
   function slider(i) {
     var d = DIMS[i];
     var ticks = "";
@@ -87,7 +97,7 @@
       '<div class="bisy-slider"><div class="bisy-track"><div class="bisy-fill" id="fill-' + i + '"></div></div>' +
       '<input type="range" min="0" max="5" step="1" value="' + START[i][0] + '" id="Ist ' + d + '" class="bisy-ist" aria-label="Ist heute: ' + d + '">' +
       '<input type="range" min="0" max="5" step="1" value="' + START[i][1] + '" id="Ziel ' + d + '" class="bisy-ziel" aria-label="Ziel mit yonesty: ' + d + '">' +
-      '</div><div class="bisy-ticks">' + ticks + '</div></div>';
+      '</div><div class="bisy-ticks">' + ticks + '</div><div class="bisy-frage">' + FRAGEN[i] + '</div></div>';
   }
 
   function einordnung(p) {
