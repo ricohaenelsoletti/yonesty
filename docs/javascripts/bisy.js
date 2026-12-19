@@ -181,7 +181,7 @@
         var lo = Math.min(a, b) * 20, hi = Math.max(a, b) * 20;
         var f = document.getElementById("fill-" + i);
         f.style.left = lo + "%"; f.style.width = (hi - lo) + "%";
-        f.style.background = b >= a ? "#B814A0" : "#888";
+        f.style.background = "#B814A0";
       }
       document.getElementById("bisy-ist").textContent = si;
       document.getElementById("bisy-ziel").textContent = sz;
@@ -197,7 +197,15 @@
       document.getElementById("bisy-radar").innerHTML = radar(ist, ziel);
       document.getElementById("bisy-summary").innerHTML = summary(ist, ziel, si, sz);
     }
-    box.addEventListener("input", calc);
+    box.addEventListener("input", function (ev) {
+      var el = ev.target;
+      if (el && el.type === "range") {
+        var d = el.id.replace(/^(Ist|Ziel) /, ""), ist = document.getElementById("Ist " + d), ziel = document.getElementById("Ziel " + d);
+        /* Das Ziel liegt nie unter dem Ist: Ist schiebt das Ziel mit, das Ziel stoppt am Ist */
+        if (+ziel.value < +ist.value) { if (el === ist) ziel.value = ist.value; else ziel.value = ist.value; }
+      }
+      calc();
+    });
     document.getElementById("bisy-dl").addEventListener("click", downloadPdf);
     calc();
   }
