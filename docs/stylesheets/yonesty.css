@@ -253,7 +253,7 @@
 /* Footer: RHB mit Info-Hinweis */
 .rhb-info { cursor: help; border-bottom: 1px dotted currentColor; }
 
-/* 0-EUR-Kasten auf Preise und Servicepakete */
+/* 0-EUR-Kasten auf Preise und Organisationspakete */
 .md-typeset .yo-price-box { width: 15rem; aspect-ratio: 1 / 1; margin: 1.5rem auto; border: 3px solid #B814A0; border-radius: .4rem; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 1.2rem; box-sizing: border-box; }
 .md-typeset .yo-price-box .yo-price { font-size: 4rem; font-weight: 800; line-height: 1; color: #B814A0; }
 .md-typeset .yo-price-box .yo-price-unit { font-size: .9rem; font-weight: 700; margin-top: .5rem; }

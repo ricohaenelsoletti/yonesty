@@ -22,7 +22,7 @@ Eine eigene Instanz nur für deine Organisation gibt es also in zwei Varianten: 
 
 ## Preise je Betriebsmodell
 
-Die Servicepakete S, M und L gelten für die yonesty Cloud. yonesty Private Cloud und yonesty On-Premises laufen über das **Custom-Servicepaket** und werden fair kalkuliert, weil die regelmäßigen Updates dort etwas mehr Aufwand machen. Siehe [Preise und Servicepakete](Preise-und-Pakete.md).
+Die Organisationspakete S, M und L gelten für die yonesty Cloud. yonesty Private Cloud und yonesty On-Premises laufen über das **Custom-Organisationspaket** und werden fair kalkuliert, weil die regelmäßigen Updates dort etwas mehr Aufwand machen. Siehe [Preise und Organisationspakete](Preise-und-Pakete.md).
 
 ## Verfügbarkeit, Backups und Wiederherstellung
 
