@@ -125,54 +125,36 @@
     return '<svg viewBox="-80 0 580 380" role="img" aria-label="Netzdiagramm Ist und Ziel" style="width:100%;max-width:560px">' + s + "</svg>";
   }
 
-  function esc(t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
+  function loadScript(src) {
+    return new Promise(function (ok, fail) {
+      var el = document.createElement("script"); el.src = src; el.onload = ok; el.onerror = fail; document.head.appendChild(el);
+    });
+  }
 
-  function download() {
+  function downloadPdf() {
+    var btn = document.getElementById("bisy-dl"), old = btn.textContent;
+    btn.textContent = "PDF wird erstellt …"; btn.disabled = true;
+    var base = document.querySelector('script[src*="javascripts/bisy.js"]').src.replace(/bisy\.js.*$/, "");
     var ist = [], ziel = [], si = 0, sz = 0;
     for (var i = 0; i < DIMS.length; i++) {
       var a = +document.getElementById("Ist " + DIMS[i]).value, b = +document.getElementById("Ziel " + DIMS[i]).value;
       ist.push(a); ziel.push(b); si += a; sz += b;
     }
-    var W = 1200, H = 760, F = 'font-family="Inter, Arial, Helvetica, sans-serif"';
-    var g = '<rect width="' + W + '" height="' + H + '" fill="#fff"/>';
-    g += '<text x="50" y="70" ' + F + ' font-size="34" font-weight="700" fill="#632C5B">Business Impact Score (BISY)</text>';
-    g += '<text x="50" y="105" ' + F + ' font-size="18" fill="#666">Selbsteinschätzung: Ist heute und Ziel mit yonesty in 6 bis 12 Monaten</text>';
-    g += '<text x="50" y="150" ' + F + ' font-size="16" font-weight="700" fill="#222">Dimension</text>';
-    g += '<text x="450" y="150" ' + F + ' font-size="16" font-weight="700" fill="#222" text-anchor="middle">Ist</text>';
-    g += '<text x="520" y="150" ' + F + ' font-size="16" font-weight="700" fill="#B814A0" text-anchor="middle">Ziel</text>';
-    for (var k = 0; k < DIMS.length; k++) {
-      var y = 190 + k * 42;
-      g += '<line x1="50" y1="' + (y - 28) + '" x2="560" y2="' + (y - 28) + '" stroke="#eee"/>';
-      g += '<text x="50" y="' + y + '" ' + F + ' font-size="17" fill="#222">' + esc(DIMS[k]) + '</text>';
-      g += '<text x="450" y="' + y + '" ' + F + ' font-size="17" fill="#222" text-anchor="middle">' + ist[k] + '</text>';
-      g += '<text x="520" y="' + y + '" ' + F + ' font-size="17" font-weight="700" fill="#B814A0" text-anchor="middle">' + ziel[k] + '</text>';
-    }
-    var ys = 190 + DIMS.length * 42;
-    g += '<line x1="50" y1="' + (ys - 28) + '" x2="560" y2="' + (ys - 28) + '" stroke="#999"/>';
-    g += '<text x="50" y="' + ys + '" ' + F + ' font-size="17" font-weight="700" fill="#222">Summe (max. 35)</text>';
-    g += '<text x="450" y="' + ys + '" ' + F + ' font-size="17" font-weight="700" fill="#222" text-anchor="middle">' + si + '</text>';
-    g += '<text x="520" y="' + ys + '" ' + F + ' font-size="17" font-weight="700" fill="#B814A0" text-anchor="middle">' + sz + '</text>';
-    var sc = document.getElementById("bisy-score").textContent;
-    g += '<text x="305" y="' + (ys + 95) + '" ' + F + ' font-size="64" font-weight="800" fill="#B814A0" text-anchor="middle">' + esc(sc) + '</text>';
-    g += '<text x="305" y="' + (ys + 130) + '" ' + F + ' font-size="17" fill="#222" text-anchor="middle">Organisationsreife (BISY-Score)</text>';
-    var r = radar(ist, ziel, "#222").replace(/<svg[^>]*>/, "").replace("</svg>", "");
-    g += '<g transform="translate(640,150) scale(1.05)" ' + F + '>' + r + '</g>';
-    g += '<circle cx="760" cy="' + (H - 45) + '" r="8" fill="#888"/><text x="775" y="' + (H - 39) + '" ' + F + ' font-size="16" fill="#222">Ist heute</text>';
-    g += '<circle cx="890" cy="' + (H - 45) + '" r="8" fill="#B814A0"/><text x="905" y="' + (H - 39) + '" ' + F + ' font-size="16" fill="#222">Ziel mit yonesty</text>';
-    g += '<text x="50" y="' + (H - 39) + '" ' + F + ' font-size="14" fill="#999">docs.yonesty.cloud/BISY · Selbsteinschätzung, kein zertifiziertes Reifegradmodell</text>';
-    var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '">' + g + '</svg>';
-    var img = new Image();
-    img.onload = function () {
-      var c = document.createElement("canvas"); c.width = W * 2; c.height = H * 2;
-      var ctx = c.getContext("2d"); ctx.scale(2, 2); ctx.drawImage(img, 0, 0);
-      c.toBlob(function (blob) {
-        var a = document.createElement("a");
-        a.href = URL.createObjectURL(blob); a.download = "yonesty-BISY-Ergebnis.png";
-        document.body.appendChild(a); a.click(); a.remove();
-        setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
-      }, "image/png");
+    var p = si ? Math.round((sz - si) / si * 100) : 0;
+    var data = {
+      dims: DIMS, kurz: KURZ, ist: ist, ziel: ziel, si: si, sz: sz,
+      score: document.getElementById("bisy-score").textContent,
+      einordnung: si ? einordnung(p) : "Setze mindestens einen Ist-Wert größer 0",
+      istIntro: istIntro(si / DIMS.length), zielIntro: zielIntro(sz / DIMS.length),
+      istTexte: ist.map(function (v, k) { return STUFEN[k][v]; }),
+      zielTexte: ziel.map(function (v, k) { return STUFEN[k][v]; })
     };
-    img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+    var chain = window.jspdf ? Promise.resolve() : loadScript(base + "vendor/jspdf.umd.min.js");
+    chain.then(function () { return window.BISY_ASSETS ? null : loadScript(base + "vendor/bisy-assets.js"); })
+      .then(function () { return window.bisyPdf ? null : loadScript(base + "bisy-pdf.js"); })
+      .then(function () { window.bisyPdf(data); })
+      .catch(function (e) { alert("Das PDF konnte nicht erstellt werden."); console.error(e); })
+      .then(function () { btn.textContent = old; btn.disabled = false; });
   }
 
   function init() {
@@ -188,7 +170,7 @@
       '<div class="bisy-result"><div class="bisy-score" id="bisy-score"></div><div id="bisy-text"></div></div>' +
       '<div id="bisy-radar"></div>' +
       '<div id="bisy-summary"></div>' +
-      '<div class="bisy-download"><button type="button" class="md-button md-button--primary" id="bisy-dl">Ergebnis als Bild herunterladen</button></div>';
+      '<div class="bisy-download"><button type="button" class="md-button md-button--primary" id="bisy-dl">Ergebnis als PDF herunterladen</button></div>';
     function calc() {
       var ist = [], ziel = [], si = 0, sz = 0;
       for (var i = 0; i < DIMS.length; i++) {
@@ -216,7 +198,7 @@
       document.getElementById("bisy-summary").innerHTML = summary(ist, ziel, si, sz);
     }
     box.addEventListener("input", calc);
-    document.getElementById("bisy-dl").addEventListener("click", download);
+    document.getElementById("bisy-dl").addEventListener("click", downloadPdf);
     calc();
   }
 
