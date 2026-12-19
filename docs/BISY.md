@@ -34,7 +34,7 @@ Grundlage sind die sechs Erfolgsfähigkeiten aus dem soletti-Hebel: Gute Führun
 
 ## 🧭 BISY Kompass: Berechne deinen Score
 
-Der BISY Kompass ist ein einfaches Reifegradmodell zur Selbsteinschätzung. Er zeigt, wo deine Organisation heute steht und wohin sie mit yonesty kommen kann.
+Der BISY Kompass ist ein einfaches Reifegradmodell zur Selbsteinschätzung. Er zeigt, wo deine Organisation heute steht und wohin sie mit yonesty steuert.
 
 Wie jeder Kompass zeigt er eine klare Richtung: vom heutigen Stand zu deinen neuen Impact-Werten. Unter jedem Regler siehst du, wie dieses Zielbild konkret aussieht. Den Weg dorthin geht deine Organisation Schritt für Schritt, mit yonesty als Navigationssystem. **Das braucht Disziplin. Disziplin ist die Fähigkeit, das Wichtige zu tun, bevor es dringend wird und brennt.**
 

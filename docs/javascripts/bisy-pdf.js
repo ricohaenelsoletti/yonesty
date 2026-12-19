@@ -121,7 +121,7 @@ window.bisyPdf = function (data) {
   }
   block("So steht deine Organisation heute", data.istIntro, data.istTexte, GREY);
   y += 5;
-  block("Richtungsanzeige: So kann deine Organisation aussehen", "Der BISY Kompass zeigt eine mögliche Richtung, in die deine Organisation steuern kann. Stell dir deine Organisation in 6 bis 12 Monaten vor, wenn sie diesen Kurs hält:", data.zielTexte, MAG,
+  block("Richtungsanzeige: So wird deine Organisation aussehen", "Der BISY Kompass zeigt die Richtung, die du gewählt hast. Hält deine Organisation diesen Kurs, sieht sie in 6 bis 12 Monaten so aus:", data.zielTexte, MAG,
         data.ziel.map(function (z, i) { return z - data.ist[i]; }));
   font("bold", 9.5, PLUM); var zi = doc.splitTextToSize(data.zielIntro, W); doc.text(zi, L, y + 1, { lineHeightFactor: 1.4 }); y += zi.length * 4.9 + 6;
 
