@@ -131,33 +131,35 @@ window.bisyPdf = function (data) {
   y = 44;
   font("bold", 12.5, PLUM); doc.text("Dein Fahrplan in yonesty: Schritt für Schritt zum Ziel", L, y); y += 6.5;
   font("normal", 9.5, INK);
-  var ci = doc.splitTextToSize("Diese Schritte in yonesty bringen deine Organisation in Richtung deiner Zielwerte. Hake ab, was erledigt ist. Die Zahlen rechts zeigen, auf welche der sechs Erfolgsfähigkeiten ein Schritt einzahlt. Tipp: Think BIG, start small. Du musst nicht alles auf einmal machen.", W);
+  var ci = doc.splitTextToSize("In drei Phasen bringst du deine Organisation in Richtung deiner Zielwerte. Hake ab, was erledigt ist. Die Zahlen rechts zeigen, auf welche der sechs Erfolgsfähigkeiten ein Schritt einzahlt.", W);
   doc.text(ci, L, y, { lineHeightFactor: 1.4 }); y += ci.length * 4.9 + 3;
   var CHECK = [
-    ["Grundlagen schaffen", [
+    ["Phase 1: Evaluieren mit Demo", [
+      ["Persönliche Demo buchen auf www.yonesty.cloud oder beim yonesty Partner", ""],
+      ["BISY Kompass im Führungskreis ausfüllen und Zielwerte festlegen", "1 bis 6"],
+      ["Einen Startpfad wählen: Think BIG, start small", "1"],
+      ["Betriebsrat früh einbinden, mit der Muster-Betriebsvereinbarung", ""],
+      ["Organisationspaket und Betriebsmodell wählen", ""]]],
+    ["Phase 2: Einrichten und Vorbereiten", [
       ["Organisation anlegen und Unternehmensbeschreibung pflegen", "6"],
       ["Mitarbeitende über Microsoft Entra synchronisieren, mit Login und MFA", "6"],
       ["Berechtigungen festlegen: so wenig wie möglich, so viele wie nötig", "3"],
-      ["Teams anlegen und Personen zuordnen", "3"]]],
-    ["Richtung festlegen", [
+      ["Teams anlegen und Personen zuordnen", "3"],
       ["Strategie einpflegen, zum Beispiel Ergebnisse aus Co-Creation-Workshops", "1"],
-      ["Ziele anlegen und mit Verantwortlichen verbinden", "1"]]],
-    ["Verantwortung und Abläufe klären", [
+      ["Ziele anlegen und mit Verantwortlichen verbinden", "1"],
       ["Rollen beschreiben und Personen zuordnen", "3"],
       ["Prozesslandkarte anlegen, mit SIPOC an jedem Prozess", "5"],
-      ["Rollen mit Prozessen verbinden (RACI)", "3, 5"],
-      ["Prozesse mit Zielen verbinden", "1, 5"]]],
-    ["Menschen entwickeln", [
+      ["Rollen mit Prozessen (RACI) und Prozesse mit Zielen verbinden", "1, 3, 5"],
       ["Fähigkeiten anlegen und Soll-Level an den Rollen hinterlegen", "2"],
-      ["Feedbackgespräche führen und Ist-Level festlegen, so wird der Skill Gap sichtbar", "2"],
       ["Weiterbildungskatalog mit Aktivitätsvorlagen aufbauen", "4"],
-      ["Aus jedem Feedback einen nächsten Schritt als Aktivität ableiten", "2, 4"]]],
-    ["Dranbleiben", [
       ["Yona aktivieren und über MCP oder API anbinden", "6"],
+      ["yonesty Navigator ausbilden, die für aktuelle Daten sorgen", "6"]]],
+    ["Phase 3: Profitieren und dranbleiben", [
+      ["Feedbackgespräche führen und Ist-Level festlegen, so wird der Skill Gap sichtbar", "2"],
+      ["Aus jedem Feedback einen nächsten Schritt als Aktivität ableiten", "2, 4"],
       ["News nutzen, um Veränderungen zu teilen", "4"],
       ["Matrizen und RACI regelmäßig prüfen, Lücken mit Yona finden", "3"],
-      ["yonesty Navigator ausbilden, die für aktuelle Daten sorgen", "6"],
-      ["BISY Kompass nach 6 bis 12 Monaten erneut ausfüllen", "1 bis 6"]]]
+      ["BISY Kompass nach 6 bis 12 Monaten erneut ausfüllen und Fortschritt feiern", "1 bis 6"]]]
   ];
   for (var g = 0; g < CHECK.length; g++) {
     y += 2.5;
@@ -168,7 +170,7 @@ window.bisyPdf = function (data) {
       font("normal", 9.5, INK); doc.text(it2[0], L + 6.5, y);
       font("bold", 8.5, MAG); doc.text(it2[1], R, y, { align: "right" });
       doc.setDrawColor.apply(doc, LIGHT); doc.setLineWidth(0.2); doc.line(L + 6.5, y + 1.8, R, y + 1.8);
-      y += 5.5;
+      y += 5.3;
     }
   }
   font("normal", 8, GREY);
@@ -177,7 +179,7 @@ window.bisyPdf = function (data) {
   y += leg.length * 4 + 7;
 
   /* Call to Action */
-  var cy2 = Math.max(y, 226);
+  var cy2 = Math.max(y, 228);
   doc.setFillColor.apply(doc, PLUM); doc.roundedRect(L, cy2, W, 40, 2.5, 2.5, "F");
   font("bold", 15, [255, 255, 255]); doc.text("Your next step: Erlebe yonesty in einer Demo", L + 8, cy2 + 10);
   font("normal", 9.8, [255, 255, 255]);
