@@ -38,7 +38,7 @@ Der BISY Kompass ist ein einfaches Reifegradmodell zur Selbsteinschätzung. Er z
 
 Wie jeder Kompass zeigt er eine klare Richtung: vom heutigen Stand zu deinen neuen Impact-Werten. Unter jedem Regler siehst du, wie dieses Zielbild konkret aussieht. Den Weg dorthin geht deine Organisation Schritt für Schritt, mit yonesty als Navigationssystem. **Das braucht Disziplin. Disziplin ist die Fähigkeit, das Wichtige zu tun, bevor es dringend wird und brennt.**
 
-Schiebe für jede Dimension den grauen Punkt auf den Ist-Wert heute und den magentafarbenen Punkt auf den Zielwert mit yonesty in 6 bis 12 Monaten. Unter jedem Regler siehst du sofort, was der gewählte Wert bedeutet: wie deine Organisation heute steht und wie sie aussieht, wenn das Ziel erreicht ist. BISY-Score und Netzdiagramm aktualisieren sich mit. Vorbelegt ist die Beispielrechnung von unten. Deine Eingaben bleiben in deinem Browser, nichts wird gespeichert oder übertragen. Mit „Report als PDF herunterladen“ bekommst du deinen Report mit Netzdiagramm, Ist-Zustand und Zielbild als PDF, zum Beispiel für den Führungskreis.
+Schiebe für jede Dimension den grauen Punkt auf den Ist-Wert heute und den magentafarbenen Punkt auf den Zielwert mit yonesty in 6 bis 12 Monaten. Unter jedem Regler siehst du sofort, was der gewählte Wert bedeutet: wie deine Organisation heute steht und wie sie aussieht, wenn das Ziel erreicht ist. BISY-Score und Netzdiagramm aktualisieren sich mit. Vorbelegt ist die Beispielrechnung von unten. Deine Eingaben bleiben in deinem Browser, nichts wird gespeichert oder übertragen.
 
 <div id="bisy-analyzer" class="bisy-analyzer"></div>
 

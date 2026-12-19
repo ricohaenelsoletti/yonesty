@@ -299,3 +299,4 @@
 .md-typeset .bisy-cta { border: 2px solid #B814A0; border-radius: .4rem; background: rgba(184,20,160,.05); padding: 1.2rem; margin: 1.2rem 0; text-align: center; }
 .md-typeset .bisy-cta-title { font-size: 1rem; font-weight: 700; color: #632C5B; margin-bottom: .8rem; }
 .md-typeset .bisy-cta p { margin: 0; }
+.md-typeset .bisy-dl-note { font-size: .7rem; color: var(--md-default-fg-color--light); margin-top: .5rem; }
