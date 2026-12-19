@@ -131,7 +131,7 @@
     };
     var chain = window.jspdf ? Promise.resolve() : loadScript(base + "vendor/jspdf.umd.min.js");
     chain.then(function () { return window.BISY_ASSETS ? null : loadScript(base + "vendor/bisy-assets.js"); })
-      .then(function () { return window.bisyPdf ? null : loadScript(base + "bisy-pdf.js"); })
+      .then(function () { return loadScript(base + "bisy-pdf.js?v=" + Date.now()); })
       .then(function () { window.bisyPdf(data); })
       .catch(function (e) { alert("Das PDF konnte nicht erstellt werden."); console.error(e); })
       .then(function () { btn.textContent = old; btn.disabled = false; });
