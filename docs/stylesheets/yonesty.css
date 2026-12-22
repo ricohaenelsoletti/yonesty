@@ -311,3 +311,9 @@
 .md-typeset .yo-logos img { border: none !important; box-shadow: none !important; border-radius: 0 !important; }
 .md-typeset .yo-logos figcaption { text-align: center; }
 .md-typeset .yo-logos figcaption::before { content: none; }
+
+/* Farbfelder auf der Seite Marke */
+.md-typeset .yo-swatches { display: flex; flex-direction: column; gap: .5rem; max-width: 22rem; margin: 1.2rem 0; }
+.md-typeset .yo-swatch { color: #fff; padding: .8rem 1rem; display: flex; justify-content: space-between; align-items: baseline; }
+.md-typeset .yo-hex { font-size: 1rem; font-weight: 700; letter-spacing: .02em; }
+.md-typeset .yo-rgb { font-size: .7rem; opacity: .9; }

@@ -55,6 +55,16 @@ Es gibt zwei Varianten des yonesty-Logos:
   </figure>
 </div>
 
+## Farben
+
+Das Corporate Design von yonesty nutzt diese drei Farben:
+
+<div class="yo-swatches">
+  <div class="yo-swatch" style="background:#1B0819"><span class="yo-hex">#1B0819</span><span class="yo-rgb">RGB 27, 8, 25</span></div>
+  <div class="yo-swatch" style="background:#632C5B"><span class="yo-hex">#632C5B</span><span class="yo-rgb">RGB 99, 44, 91</span></div>
+  <div class="yo-swatch" style="background:#B814A0"><span class="yo-hex">#B814A0</span><span class="yo-rgb">RGB 184, 20, 160</span></div>
+</div>
+
 ## Fragen zur Marke
 
 Bist du unsicher, ob eine Nutzung passt? Frag einfach nach, am besten über deinen [yonesty Partner](Partner.md) oder das Kontaktformular. Wir helfen gern weiter.
