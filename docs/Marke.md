@@ -42,6 +42,19 @@ Immer gilt: Die Nutzung bezieht sich auf yonesty selbst und erweckt nicht den Ei
 
 ## Logo-Dateien
 
+Es gibt zwei Varianten des yonesty-Logos:
+
+<div class="yo-logos">
+  <figure>
+    <img src="../assets/marke/yonesty-Wort-Bildmarke.png" alt="yonesty Wort-Bildmarke">
+    <figcaption>Wort-Bildmarke</figcaption>
+  </figure>
+  <figure>
+    <img src="../assets/marke/yonesty-Bildmarke.png" alt="yonesty Bildmarke">
+    <figcaption>Bildmarke</figcaption>
+  </figure>
+</div>
+
 Du brauchst das Logo als Datei, zum Beispiel für eine Präsentation oder einen Artikel? Schreib uns über das Kontaktformular auf [yonesty.cloud](https://yonesty.cloud/kontakt.html). Wir schicken dir die passenden Dateien.
 
 ## Fragen zur Marke

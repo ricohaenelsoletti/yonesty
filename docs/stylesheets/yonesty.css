@@ -300,3 +300,14 @@
 .md-typeset .bisy-cta-title { font-size: 1rem; font-weight: 700; color: #632C5B; margin-bottom: .8rem; }
 .md-typeset .bisy-cta p { margin: 0; }
 .md-typeset .bisy-dl-note { font-size: .7rem; color: var(--md-default-fg-color--light); margin-top: .5rem; }
+
+/* Logos auf der Seite Marke */
+.md-typeset .yo-logos { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: center; gap: 3rem; margin: 1.5rem 0; }
+.md-typeset .yo-logos figure { margin: 0; }
+.md-typeset .yo-logos img { display: block; margin: 0 auto; }
+.md-typeset .yo-logos figure:first-child img { width: 22rem; max-width: 100%; }
+.md-typeset .yo-logos figure:last-child img { width: 6rem; }
+.md-typeset .yo-logos figure { width: auto; }
+.md-typeset .yo-logos img { border: none !important; box-shadow: none !important; border-radius: 0 !important; }
+.md-typeset .yo-logos figcaption { text-align: center; }
+.md-typeset .yo-logos figcaption::before { content: none; }
