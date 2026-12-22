@@ -55,8 +55,6 @@ Es gibt zwei Varianten des yonesty-Logos:
   </figure>
 </div>
 
-Du brauchst das Logo als Datei, zum Beispiel für eine Präsentation oder einen Artikel? Schreib uns über das Kontaktformular auf [yonesty.cloud](https://yonesty.cloud/kontakt.html). Wir schicken dir die passenden Dateien.
-
 ## Fragen zur Marke
 
 Bist du unsicher, ob eine Nutzung passt? Frag einfach nach, am besten über deinen [yonesty Partner](Partner.md) oder das Kontaktformular. Wir helfen gern weiter.
