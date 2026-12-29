@@ -26,6 +26,8 @@ yonesty ist das **Backend**: Hier liegen Strategie, Ziele, Prozesse, Rollen, Fä
     <figcaption>yonesty als Navigationssystem neben ERP, CRM, HR, MIS und M365 oder Google: direkt in der Anwendung oder zentral mit deinem KI-Agenten arbeiten</figcaption>
 </figure>
 
+Mehr zum Zusammenspiel der Anwendungen findest du unter [Architektur](Architektur.md).
+
 ## Warum MCP?
 
 yonesty ist das Navigationssystem für Organisationen: Rollen, Prozesse, Ziele, Fähigkeiten, Teams und Aktivitäten sind dort zu einem lebendigen Modell verbunden. Mit Yona lassen sich diese Zusammenhänge per Frage sichtbar machen.

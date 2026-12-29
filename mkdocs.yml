@@ -81,6 +81,7 @@ nav:
       - Governance: Governance.md
 
   - Administration:
+      - Architektur: Architektur.md
       - Organisation: Organisation.md
       - News: News.md
       - Berechtigungen: Berechtigungen.md
