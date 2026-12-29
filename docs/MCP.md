@@ -10,6 +10,15 @@ description: "Wie Yona technisch arbeitet: lesen und verstehen über den MCP-Ser
 
 ---
 
+## Auf einen Blick
+
+yonesty ist das **Backend**: Hier liegen Strategie, Ziele, Prozesse, Rollen, Fähigkeiten, Feedback und Aktivitäten. Zugegriffen wird auf zwei Wegen: über die **API** von Oberflächen und Programmen, zum Beispiel dem yonesty Frontend oder externen Tools, und über **MCP** von KI-Assistenten wie Claude, ChatGPT, Copilot oder Mistral.
+
+<figure>
+    <img src="/screenshots/yonesty-Backend-API-MCP.svg">
+    <figcaption>yonesty als Backend: Zugriff über API und MCP</figcaption>
+</figure>
+
 ## Warum MCP?
 
 yonesty ist das Navigationssystem für Organisationen: Rollen, Prozesse, Ziele, Fähigkeiten, Teams und Aktivitäten sind dort zu einem lebendigen Modell verbunden. Mit Yona lassen sich diese Zusammenhänge per Frage sichtbar machen.
