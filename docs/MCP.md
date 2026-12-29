@@ -19,11 +19,11 @@ yonesty ist das **Backend**: Hier liegen Strategie, Ziele, Prozesse, Rollen, Fä
     <figcaption>yonesty als Backend: Zugriff über API und MCP</figcaption>
 </figure>
 
-**yonesty ersetzt keine Anwendung, sondern kommt als Navigationssystem dazu.** ERP, CRM, MIS und alle weiteren Anwendungen bleiben wichtig. Du arbeitest mit deinem KI-Agenten, und der spricht über API und MCP mit allen Anwendungen. yonesty zeigt ihm dabei, wohin die Organisation will.
+**yonesty ersetzt keine Anwendung, sondern kommt als Navigationssystem dazu.** ERP, CRM, MIS und alle weiteren Anwendungen bleiben wichtig. Du arbeitest wie gewohnt direkt in der jeweiligen Anwendung, oder zentral mit deinem KI-Agenten. Der spricht über API und MCP mit allen Anwendungen, und yonesty zeigt ihm dabei, wohin die Organisation will.
 
 <figure>
     <img src="/screenshots/yonesty-Navigationssystem-Anwendungen.svg">
-    <figcaption>yonesty als Navigationssystem neben ERP, CRM und MIS: Du arbeitest mit deinem KI-Agenten</figcaption>
+    <figcaption>yonesty als Navigationssystem neben ERP, CRM und MIS: direkt in der Anwendung oder zentral mit deinem KI-Agenten arbeiten</figcaption>
 </figure>
 
 ## Warum MCP?
