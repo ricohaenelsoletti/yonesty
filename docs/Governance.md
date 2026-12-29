@@ -33,8 +33,8 @@ Genau das verlangen Normen und Auditoren als Nachweis. yonesty liefert den belas
 ## Zuordnung zu relevanten Normen und Regelwerken
 
 * ISO 9001: Prozesslandschaft, RACI-Matrix, Kompetenzen, Ziele, Kontinuierliche Verbesserung
-* ISO 27001 / NIS2: Klare Verantwortlichkeiten für Informationssicherheit, Accountable-Rollen, Prozessnachweise, Rollenbasierte Zuständigkeiten
-* DSGVO: Dokumentierte Verantwortlichkeiten, Transparente Entscheidungswege, Prozesse mit definierten In-/Outputs
+* ISO 27001 / [NIS2](https://de.wikipedia.org/wiki/NIS-2-Richtlinie): Klare Verantwortlichkeiten für Informationssicherheit, Accountable-Rollen, Prozessnachweise, Rollenbasierte Zuständigkeiten
+* [DSGVO](https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung): Dokumentierte Verantwortlichkeiten, Transparente Entscheidungswege, Prozesse mit definierten In-/Outputs
 * Betriebsvereinbarungen und interne Richtlinien: Als Erwartungen und Rollenbeschreibungen hinterlegt, eindeutig den Beteiligten zugeordnet
 
 ## Der entscheidende Vorteil: Offenes System

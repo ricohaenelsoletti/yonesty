@@ -64,11 +64,11 @@ Das Schutzschild in der Grafik steht für alle Anwendungen: **Rollen und Rechtek
 
 ## Souveräne und sichere KI
 
-Der KI-Agent arbeitet mit den Rechten der jeweiligen Person und nach dem **EU AI Act** (Verordnung (EU) 2024/1689). Souverän bleibt deine Organisation, wenn sie selbst entscheidet, wo ihre KI läuft: bei einem Anbieter, der die Daten in Europa verarbeitet, oder mit lokalen KI-Modellen im eigenen Netz. Mehr dazu unter [Datenschutz und Betriebsrat](Datenschutz-und-Betriebsrat.md).
+Der KI-Agent arbeitet mit den Rechten der jeweiligen Person und nach dem **[EU AI Act](https://de.wikipedia.org/wiki/Verordnung_%C3%BCber_k%C3%BCnstliche_Intelligenz)** (Verordnung (EU) 2024/1689). Souverän bleibt deine Organisation, wenn sie selbst entscheidet, wo ihre KI läuft: bei einem Anbieter, der die Daten in Europa verarbeitet, oder mit lokalen KI-Modellen im eigenen Netz. Mehr dazu unter [Datenschutz und Betriebsrat](Datenschutz-und-Betriebsrat.md).
 
 ## Rechtlicher Rahmen für alle Anwendungen
 
-Nicht nur für die KI, sondern für alle Anwendungen gelten die **DSGVO**, der **Data Act** (Verordnung (EU) 2023/2854), der unter anderem den Zugang zu eigenen Daten und den Wechsel zwischen Cloud-Diensten stärkt, und je nach Branche und Unternehmensgröße **NIS2** (Richtlinie (EU) 2022/2555) für die Cybersicherheit.
+Nicht nur für die KI, sondern für alle Anwendungen gelten die **[DSGVO](https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung)**, der **[Data Act](https://de.wikipedia.org/wiki/Datenverordnung)** (Verordnung (EU) 2023/2854), der unter anderem den Zugang zu eigenen Daten und den Wechsel zwischen Cloud-Diensten stärkt, und je nach Branche und Unternehmensgröße **[NIS2](https://de.wikipedia.org/wiki/NIS-2-Richtlinie)** (Richtlinie (EU) 2022/2555) für die Cybersicherheit. Die Links führen zu Wikipedia als verständlicher Einstieg, verbindlich ist der jeweilige Gesetzestext.
 
 ## Professioneller Betrieb
 

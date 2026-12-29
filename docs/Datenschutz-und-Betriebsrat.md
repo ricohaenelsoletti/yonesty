@@ -6,7 +6,7 @@ description: "Datenschutz und Betriebsrat bei yonesty: Fragenkatalog mit Antwort
 
 **Offen, ehrlich und vorbereitet.** yonesty verarbeitet Daten über Menschen in deiner Organisation. Deshalb stellen Datenschutzbeauftragte und Betriebsräte zu Recht genaue Fragen. Hier findest du die wichtigsten Fragen mit unseren Antworten. Du kannst diesen Katalog intern vorlegen und als Grundlage für deine eigene Prüfung nutzen.
 
-Verantwortlicher im Sinne der DSGVO ist immer die Organisation, die yonesty einsetzt. Die RHB verarbeitet Daten im Auftrag. Diese Seite ersetzt keine Rechtsberatung.
+Verantwortlicher im Sinne der [DSGVO](https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung) ist immer die Organisation, die yonesty einsetzt. Die RHB verarbeitet Daten im Auftrag. Diese Seite ersetzt keine Rechtsberatung.
 
 ## A. Welche Daten?
 
@@ -77,9 +77,9 @@ Nein. Yona ist standardmäßig aus und muss bewusst aktiviert werden.
 **17. Wohin gehen Daten, wenn Yona aktiv ist?**
 Die Inhalte einer Anfrage gehen an das KI-Modell, das die Organisation wählt: über einen eigenen API-Schlüssel, ein bestehendes Abo oder ein lokales Modell. Mit lokalen Modellen bleiben die Daten im eigenen Netz. Bei öffentlichen Anbietern kann eine Übermittlung in Drittländer wie die USA stattfinden. Das regelt die Organisation im Vertrag mit dem Anbieter.
 
-Bei öffentlichen KI-Anbietern empfehlen wir einen Anbieter, der die Daten in Europa verarbeitet und nicht verpflichtet ist, sie trotz Speicherung in Europa an Behörden seines Heimatstaates herauszugeben, wie es etwa der US CLOUD Act vorsieht. Zu beachten sind außerdem der EU AI Act (Verordnung (EU) 2024/1689 über künstliche Intelligenz) und, für Unternehmen der Finanzbranche, DORA (Digital Operational Resilience Act, Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor).
+Bei öffentlichen KI-Anbietern empfehlen wir einen Anbieter, der die Daten in Europa verarbeitet und nicht verpflichtet ist, sie trotz Speicherung in Europa an Behörden seines Heimatstaates herauszugeben, wie es etwa der US [CLOUD Act](https://de.wikipedia.org/wiki/CLOUD_Act) vorsieht. Zu beachten sind außerdem der [EU AI Act](https://de.wikipedia.org/wiki/Verordnung_%C3%BCber_k%C3%BCnstliche_Intelligenz) (Verordnung (EU) 2024/1689 über künstliche Intelligenz) und, für Unternehmen der Finanzbranche, [DORA](https://de.wikipedia.org/wiki/Digital_Operational_Resilience_Act) (Digital Operational Resilience Act, Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor).
 
-Für alle Anwendungen, nicht nur für die KI, gelten außerdem die DSGVO, der Data Act und je nach Branche und Unternehmensgröße NIS2, siehe [Architektur](Architektur.md).
+Für alle Anwendungen, nicht nur für die KI, gelten außerdem die DSGVO, der [Data Act](https://de.wikipedia.org/wiki/Datenverordnung) und je nach Branche und Unternehmensgröße [NIS2](https://de.wikipedia.org/wiki/NIS-2-Richtlinie), siehe [Architektur](Architektur.md).
 
 **18. Werden Daten zum Training von KI genutzt?**
 yonesty selbst nutzt Kundendaten nicht zum Training von KI-Modellen. Ob ein KI-Anbieter Daten zum Training nutzt, hängt von dessen Vertrag ab. Bei Business- und API-Verträgen ist das bei den gängigen Anbietern in der Regel ausgeschlossen. Die Organisation sollte es prüfen.
