@@ -1,10 +1,10 @@
 ---
-description: "Architektur von yonesty: yonesty als Navigationssystem neben ERP, CRM, HR, MIS und Microsoft 365 oder Google. Zugriff direkt oder zentral über deinen KI-Agenten per API und MCP, mit Rollen und Rechten."
+description: "Architektur von yonesty: yonesty als Navigationssystem in der Anwendungslandschaft mit ERP, CRM, HR, MIS, M365 oder Google, DMS, Tickets und Produktdaten. Zugriff direkt oder über KI-Agenten per API und MCP, souverän und sicher."
 ---
 
 # Architektur
 
-**yonesty ersetzt keine Anwendung, sondern kommt als Navigationssystem dazu.** ERP, CRM, HR und alle anderen Anwendungen bleiben, wie sie sind. yonesty gibt ihnen Orientierung: wohin die Organisation will, wer wofür verantwortlich ist und was der nächste Schritt ist. Du arbeitest direkt in jeder Anwendung oder zentral mit deinem KI-Agenten.
+**yonesty ersetzt keine Anwendung, sondern kommt als Navigationssystem dazu.** ERP, CRM, HR und alle anderen Anwendungen bleiben, wie sie sind. yonesty gibt ihnen Orientierung: wohin die Organisation will, wer wofür verantwortlich ist und was der nächste Schritt ist. Du arbeitest direkt in jeder Anwendung oder zentral mit KI-Agenten.
 
 <figure>
     <img src="/screenshots/yonesty-Navigationssystem-Anwendungen.svg">
@@ -34,7 +34,7 @@ yonesty ergänzt diese Anwendungen um das, was ihnen fehlt: **Orientierung.** yo
 
 **Direkt in der jeweiligen Anwendung.** Du arbeitest wie gewohnt über die Oberfläche der Anwendung, zum Beispiel im ERP oder in yonesty selbst.
 
-**Zentral mit deinem KI-Agenten.** Du arbeitest mit einem KI-Agenten wie Claude, ChatGPT, Copilot oder Mistral. Der Agent spricht über **API und MCP** mit allen Anwendungen, holt sich, was er braucht, und yonesty zeigt ihm dabei, wohin die Organisation will.
+**Zentral mit KI-Agenten.** Du arbeitest mit KI-Agenten wie Claude, ChatGPT, Copilot oder Mistral. Der Agent spricht über **API und MCP** mit allen Anwendungen, holt sich, was er braucht, und yonesty zeigt ihm dabei, wohin die Organisation will.
 
 Beide Wege lassen sich frei kombinieren. Niemand muss umlernen, und wer mag, arbeitet zentral über ein KI-Frontend.
 
@@ -50,13 +50,29 @@ Beide Wege lassen sich frei kombinieren. Niemand muss umlernen, und wer mag, arb
 
 Mehr dazu unter [Yona, MCP und API](MCP.md) und [Yona in Claude einrichten](Claude-Einrichtung.md).
 
+## Daten zwischen den Anwendungen
+
+Die Anwendungen tauschen auch untereinander Daten aus, zum Beispiel Personen aus dem HR-System über Microsoft Entra nach yonesty oder Aufträge aus dem CRM ins ERP. Wichtig ist dabei: **Jedes Datenobjekt hat ein führendes System.** Kunden pflegst du zum Beispiel an einer Stelle, alle anderen Anwendungen und auch der KI-Agent greifen darauf zu. So gibt es nur eine Wahrheit.
+
+## Externe Partner
+
+Viele Geschäftsprozesse enden nicht an der eigenen Organisation. Kunden, Lieferanten, Händler und Marktplätze sowie Dienstleister arbeiten über API, EDI und Portale mit den Anwendungen zusammen, zum Beispiel bei Bestellungen, Produktkatalogen oder Service-Anfragen. Auch dafür gelten Rollen und Rechte.
+
 ## Sicherheit mit Rollen und Berechtigungen
 
 Das Schutzschild in der Grafik steht für alle Anwendungen: **Rollen und Rechtekonzepte gelten weiter.** Nicht jeder darf auf alle Daten zugreifen, und daran ändert auch ein KI-Agent nichts. Er sieht nur, was die jeweilige Person sehen darf. In yonesty regeln das die [Berechtigungen](Berechtigungen.md), die Anmeldung läuft über Microsoft Entra mit MFA.
 
+## Souveräne und sichere KI
+
+Der KI-Agent arbeitet mit den Rechten der jeweiligen Person und nach dem **EU AI Act** (Verordnung (EU) 2024/1689). Souverän bleibt deine Organisation, wenn sie selbst entscheidet, wo ihre KI läuft: bei einem Anbieter, der die Daten in Europa verarbeitet, oder mit lokalen KI-Modellen im eigenen Netz. Mehr dazu unter [Datenschutz und Betriebsrat](Datenschutz-und-Betriebsrat.md).
+
+## Rechtlicher Rahmen für alle Anwendungen
+
+Nicht nur für die KI, sondern für alle Anwendungen gelten die **DSGVO**, der **Data Act** (Verordnung (EU) 2023/2854), der unter anderem den Zugang zu eigenen Daten und den Wechsel zwischen Cloud-Diensten stärkt, und je nach Branche und Unternehmensgröße **NIS2** (Richtlinie (EU) 2022/2555) für die Cybersicherheit.
+
 ## Professioneller Betrieb
 
-Jede Anwendung braucht einen professionellen Betrieb mit Sicherheit, Updates, Backups, Bereitschaft sowie Service und Support. Für yonesty findest du die Details unter [Betriebsmodelle](Betriebsmodelle.md) und [Service und Support](Service-und-Support.md).
+Jede Anwendung braucht einen professionellen Betrieb, in der Cloud oder im eigenen Rechenzentrum, mit Sicherheit, Updates, Backups, Bereitschaft sowie Service und Support. Für yonesty findest du die Details unter [Betriebsmodelle](Betriebsmodelle.md) und [Service und Support](Service-und-Support.md).
 
 ## Deine Daten gehören dir
 

@@ -79,6 +79,8 @@ Die Inhalte einer Anfrage gehen an das KI-Modell, das die Organisation wählt: �
 
 Bei öffentlichen KI-Anbietern empfehlen wir einen Anbieter, der die Daten in Europa verarbeitet und nicht verpflichtet ist, sie trotz Speicherung in Europa an Behörden seines Heimatstaates herauszugeben, wie es etwa der US CLOUD Act vorsieht. Zu beachten sind außerdem der EU AI Act (Verordnung (EU) 2024/1689 über künstliche Intelligenz) und, für Unternehmen der Finanzbranche, DORA (Digital Operational Resilience Act, Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor).
 
+Für alle Anwendungen, nicht nur für die KI, gelten außerdem die DSGVO, der Data Act und je nach Branche und Unternehmensgröße NIS2, siehe [Architektur](Architektur.md).
+
 **18. Werden Daten zum Training von KI genutzt?**
 yonesty selbst nutzt Kundendaten nicht zum Training von KI-Modellen. Ob ein KI-Anbieter Daten zum Training nutzt, hängt von dessen Vertrag ab. Bei Business- und API-Verträgen ist das bei den gängigen Anbietern in der Regel ausgeschlossen. Die Organisation sollte es prüfen.
 

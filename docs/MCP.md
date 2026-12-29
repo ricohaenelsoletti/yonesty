@@ -19,11 +19,11 @@ yonesty ist das **Backend**: Hier liegen Strategie, Ziele, Prozesse, Rollen, Fä
     <figcaption>yonesty als Backend: Zugriff über API und MCP</figcaption>
 </figure>
 
-**yonesty ersetzt keine Anwendung, sondern kommt als Navigationssystem dazu.** ERP, CRM, HR, MIS, Microsoft 365 oder Google Workspace und alle weiteren Anwendungen bleiben wichtig. Jede liefert ihren eigenen Nutzen mit ihren eigenen Daten, und jede braucht einen professionellen Betrieb mit Sicherheit durch Rollen und Berechtigungen. Auch der KI-Agent sieht nur, was die jeweilige Person sehen darf. Dazu gehören außerdem Updates, Backups, Bereitschaft sowie Service und Support. Du arbeitest wie gewohnt direkt in der jeweiligen Anwendung, oder zentral mit deinem KI-Agenten. Der spricht über API und MCP mit allen Anwendungen, und yonesty zeigt ihm dabei, wohin die Organisation will.
+**yonesty ersetzt keine Anwendung, sondern kommt als Navigationssystem dazu.** ERP, CRM, HR, MIS, Microsoft 365 oder Google Workspace, DMS, Tickets, Produktdaten und alle weiteren Anwendungen bleiben wichtig. Jede liefert ihren eigenen Nutzen mit ihren eigenen Daten, und jede braucht einen professionellen Betrieb mit Sicherheit durch Rollen und Berechtigungen. Auch der KI-Agent sieht nur, was die jeweilige Person sehen darf. Dazu gehören außerdem Updates, Backups, Bereitschaft sowie Service und Support. Du arbeitest wie gewohnt direkt in der jeweiligen Anwendung, oder zentral mit KI-Agenten. Der Agent spricht über API und MCP mit allen Anwendungen, und yonesty zeigt ihm dabei, wohin die Organisation will.
 
 <figure>
     <img src="/screenshots/yonesty-Navigationssystem-Anwendungen.svg">
-    <figcaption>yonesty als Navigationssystem in der Anwendungslandschaft: direkt in der Anwendung oder zentral mit deinem KI-Agenten arbeiten</figcaption>
+    <figcaption>yonesty als Navigationssystem in der Anwendungslandschaft: direkt in der Anwendung oder zentral mit KI-Agenten arbeiten</figcaption>
 </figure>
 
 Mehr zum Zusammenspiel der Anwendungen findest du unter [Architektur](Architektur.md).
