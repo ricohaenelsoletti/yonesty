@@ -8,7 +8,7 @@ description: "Architektur von yonesty: yonesty als Navigationssystem neben ERP, 
 
 <figure>
     <img src="/screenshots/yonesty-Navigationssystem-Anwendungen.svg">
-    <figcaption>Die Anwendungslandschaft: yonesty als Navigationssystem neben ERP, CRM, HR, MIS, M365 oder Google, DMS, Tickets und Produktdaten</figcaption>
+    <figcaption>Die Anwendungslandschaft: yonesty als Navigationssystem neben ERP, CRM, HR, MIS, M365 oder Google, DMS und Wissen, Tickets und Produktdaten</figcaption>
 </figure>
 
 ## Jede Anwendung hat ihre Aufgabe
@@ -17,15 +17,15 @@ In jeder Organisation arbeiten mehrere Anwendungen zusammen. Jede liefert ihren 
 
 | Anwendung | Nutzen | Typische Inhalte |
 |---|---|---|
-| **yonesty** | Orientierung geben | Strategie, Ziele-Management, Prozesse, Rollen und Verantwortlichkeiten, Fähigkeiten, Feedbackgespräche, Aktivitäten |
+| **yonesty** | Orientierung geben | Strategie, Ziele-Management, Prozesse, Rollen, Verantwortlichkeiten, Fähigkeiten, Feedbackgespräche, Aktivitäten |
 | **ERP** | Wertschöpfung steuern | Angebote und Aufträge, Einkauf und Material, Lager und Logistik, Produktion, Finanzbuchhaltung, Controlling, Stammdaten |
 | **CRM** | Kunden gewinnen | Kunden und Kontakte, Verkaufschancen, Pipeline und Prognose, Termine und Aufgaben, Marketing und Kampagnen, Service-Anfragen |
 | **HR** | Personal verwalten | Personalstammdaten, Zeiterfassung und Urlaub, Lohn und Gehalt, Bewerbungen, Verträge und Personalakte, Ein- und Austritte |
 | **MIS** | Fakten liefern | Kennzahlen und KPIs, Berichte, Dashboards, Planung und Forecast, Datenanalysen |
 | **M365 / Google** | Zusammenarbeiten | Anmeldung und Identität, E-Mail und Kalender, Dokumente und Dateien, Chat und Meetings, Aufgaben |
-| **DMS** | Wissen sichern | Dokumente und Akten, Versionen, Freigaben und Workflows, Archivierung, Suche |
-| **Tickets** | Anfragen lösen | Tickets und Anfragen, Störungen, Service-Level, Wissensdatenbank, Eskalationen |
-| **Produktdaten** | Produkte präsentieren | Produktinformationen (PIM), Bilder und Medien (DAM), Webinhalte (CMS), Varianten, Kataloge |
+| **DMS und Wissen** | Wissen sichern | Dokumente und Akten, Versionen und Freigaben, Archivierung, Wissensdatenbanken zum Beispiel in SharePoint oder Confluence, Suche |
+| **Tickets** | Anfragen lösen | Tickets und Anfragen, Störungen, Service-Level, Lösungen und FAQ, Eskalationen |
+| **Produktdaten** | Produkte präsentieren | Produktinformationen (PIM), Bilder und Medien (DAM), Webinhalte (CMS), Varianten und Kataloge, Lieferkettendaten, Nachhaltigkeitsdaten |
 | **weitere** | je nach Organisation | zum Beispiel PLM, MES oder Branchenlösungen |
 
 yonesty ergänzt diese Anwendungen um das, was ihnen fehlt: **Orientierung.** yonesty zeigt, wohin die Organisation will, wer wofür verantwortlich ist und was der nächste Schritt ist.
