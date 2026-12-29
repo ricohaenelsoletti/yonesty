@@ -1,0 +1,36 @@
+# docs.yonesty.cloud
+# Suchmaschinen und KI-Assistenten, die für Nutzer suchen, sind willkommen.
+# Die Nutzung der Inhalte zum Training von KI-Modellen (Text- und Data-Mining
+# nach § 44b UrhG und Art. 4 Richtlinie (EU) 2019/790) behält sich die RHB vor.
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: cohere-training-data-crawler
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://docs.yonesty.cloud/sitemap.xml
