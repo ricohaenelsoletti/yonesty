@@ -4,7 +4,7 @@ description: "Architektur von yonesty: yonesty als Navigationssystem neben ERP, 
 
 # Architektur
 
-**yonesty ersetzt keine Anwendung, sondern kommt als Navigationssystem dazu.**
+**yonesty ersetzt keine Anwendung, sondern kommt als Navigationssystem dazu.** ERP, CRM, HR und alle anderen Anwendungen bleiben, wie sie sind. yonesty gibt ihnen Orientierung: wohin die Organisation will, wer wofür verantwortlich ist und was der nächste Schritt ist. Du arbeitest direkt in jeder Anwendung oder zentral mit deinem KI-Agenten.
 
 <figure>
     <img src="/screenshots/yonesty-Navigationssystem-Anwendungen.svg">
