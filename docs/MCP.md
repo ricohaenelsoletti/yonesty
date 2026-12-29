@@ -23,7 +23,7 @@ yonesty ist das **Backend**: Hier liegen Strategie, Ziele, Prozesse, Rollen, Fä
 
 <figure>
     <img src="/screenshots/yonesty-Navigationssystem-Anwendungen.svg">
-    <figcaption>yonesty als Navigationssystem neben ERP, CRM, HR, MIS und M365 oder Google: direkt in der Anwendung oder zentral mit deinem KI-Agenten arbeiten</figcaption>
+    <figcaption>yonesty als Navigationssystem in der Anwendungslandschaft: direkt in der Anwendung oder zentral mit deinem KI-Agenten arbeiten</figcaption>
 </figure>
 
 Mehr zum Zusammenspiel der Anwendungen findest du unter [Architektur](Architektur.md).

@@ -8,7 +8,7 @@ description: "Architektur von yonesty: yonesty als Navigationssystem neben ERP, 
 
 <figure>
     <img src="/screenshots/yonesty-Navigationssystem-Anwendungen.svg">
-    <figcaption>yonesty als Navigationssystem neben ERP, CRM, HR, MIS und M365 oder Google</figcaption>
+    <figcaption>Die Anwendungslandschaft: yonesty als Navigationssystem neben ERP, CRM, HR, MIS, M365 oder Google, DMS, Tickets und Produktdaten</figcaption>
 </figure>
 
 ## Jede Anwendung hat ihre Aufgabe
@@ -23,7 +23,10 @@ In jeder Organisation arbeiten mehrere Anwendungen zusammen. Jede liefert ihren 
 | **HR** | Personal verwalten | Personalstammdaten, Zeiterfassung und Urlaub, Lohn und Gehalt, Bewerbungen, Verträge und Personalakte, Ein- und Austritte |
 | **MIS** | Fakten liefern | Kennzahlen und KPIs, Berichte, Dashboards, Planung und Forecast, Datenanalysen |
 | **M365 / Google** | Zusammenarbeiten | Anmeldung und Identität, E-Mail und Kalender, Dokumente und Dateien, Chat und Meetings, Aufgaben |
-| **weitere** | je nach Organisation | zum Beispiel Dokumente (DMS), Tickets, Produktdaten (PLM) |
+| **DMS** | Wissen sichern | Dokumente und Akten, Versionen, Freigaben und Workflows, Archivierung, Suche |
+| **Tickets** | Anfragen lösen | Tickets und Anfragen, Störungen, Service-Level, Wissensdatenbank, Eskalationen |
+| **Produktdaten** | Produkte präsentieren | Produktinformationen (PIM), Bilder und Medien (DAM), Webinhalte (CMS), Varianten, Kataloge |
+| **weitere** | je nach Organisation | zum Beispiel PLM, MES oder Branchenlösungen |
 
 yonesty ergänzt diese Anwendungen um das, was ihnen fehlt: **Orientierung.** yonesty zeigt, wohin die Organisation will, wer wofür verantwortlich ist und was der nächste Schritt ist.
 
